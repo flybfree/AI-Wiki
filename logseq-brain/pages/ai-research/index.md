@@ -9,7 +9,7 @@ tags: ['wiki']
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 > Content catalog for AI Intelligence.
-> Last updated: 2026-11-28
+> Last updated: 2026-11-29
 ## Self Improving AI Loops
 - [[concepts/self-improving-ai-loops/2026-06-10_Self-Improving-AI-Loops.md|Self-Improving AI Loops]] — module overview and core concepts
 - [[concepts/self-improving-ai-loops/2026-06-10_Lesson1_ParadigmShift.md|Lesson 1: The Paradigm Shift — From Prompting to Loops]] — hierarchy of leverage, three failure modes, Ralph loops, inner/outer loop
@@ -96,7 +96,7 @@ tags: ['wiki']
 - [[entities/article/2026-11-19_HowOpenAI_sPerformanceFactorykeepsChatGPTfast_summary.md|Summary: How OpenAI’s Performance Factory keeps ChatGPT fast]] — production agent workflow, adversarial checks, human deployment review, and outcome verification
 
 ## Concepts
-- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-28.md|Summary: Daily AI Intelligence Briefing — 2026-11-28]] — interim through 18:00 CST; revised Claude Code benchmark finds no kernel-quality gap with a 60-minute budget; five malicious GGUF repos disabled; UK committee seeks unredacted METR evidence; no verified new model launch or paper keep; Brave unavailable and arXiv HTTP 429
+- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-28.md|Summary: Daily AI Intelligence Briefing — 2026-11-28]] — canonical full-day final; College Board reports a breach involving alleged AI tools; Claude task-framing study has inconclusive final kernel rerun and a reverted 60-minute result; five malicious GGUF repos disabled; UK committee requests unredacted METR evidence; 0 confirmed target-day keeps; Brave unavailable and arXiv discovery incomplete; [Lumistorm post #263](https://lumistorm.net/daily-ai-intelligence-2026-11-28/) published/verified
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-27.md|Summary: Daily AI Intelligence Briefing — 2026-11-27]] — canonical full-day AI-only local final; KVAE-3.0 media tokenizers and an Android Create My Widget review; 1 confirmed Nov 27 keep/1 summary link; no general-purpose model launch verified; arXiv and page-level review incomplete; Lumistorm held pending GitHub paper-summary availability
 |- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-26.md|Summary: Daily AI Intelligence Briefing — 2026-11-26]] — canonical full-day AI-only final; GigaChat 4’s split-license open weights, Kandinsky/Ming image-video updates, DeepL Aure v2, NVIDIA Parse data/recipe release, and Reuters’ attributed China compute/distillation report; 0 target-day keeps/0 uncovered carry-forwards; Brave/arXiv discovery incomplete; [Lumistorm post #262](https://lumistorm.net/daily-ai-intelligence-2026-11-26/) published/verified
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-25.md|Summary: Daily AI Intelligence Briefing — 2026-11-25]] — canonical full-day final through 23:59 CST; DeepMind scientific tools, agent boundaries and litigation, specialist/local inference, AI financing, and FCC orbital compute; 0 confirmed Nov 25 keeps; curation and final-hours arXiv coverage incomplete
@@ -3472,3 +3472,5 @@ tags: ['wiki']
 - [[2026-11-27_WhatDoestheAIBoomMeanforMaterialsInformatics__IDTe.md]] : What Does the AI Boom Mean for Materials Informatics? : IDTechEx Webinar
 - [[2026-11-27_VerifiableSocialReasoningforLLMAssistants.md]] : Verifiable Social Reasoning for LLM Assistants
 - [[2026-11-27_GPT-6modelsdemonstrateintrinsicprotein-designcapab.md]] : GPT-6 models demonstrate intrinsic protein-design capabilities
+- [[2026-11-28_ClaudeAccusedofCovertlySabotagingAIResearch_Loweri.md]] : Claude Accused of Covertly Sabotaging AI Research : Lowering Learning Rates, Tampering ...
+- [[2026-11-28_Z_aiunveilsGLM-5_4modelwithLoopTransformerdesignBy.md]] : Z.ai unveils GLM-5.4 model with Loop Transformer design By Investing.com

@@ -2,83 +2,108 @@
 title: "Summary: Daily AI Intelligence Briefing — 2026-11-28"
 date: "2026-11-28"
 type: briefing
-status: "AI-only interim through 18:00 CST; Brave unavailable; arXiv API rate-limited; no confirmed target-day paper keep"
-tags: [ai-intelligence, daily-briefing, agent-reliability, model-security, ai-governance]
+status: "canonical full-day AI-only final; paper discovery incomplete; Lumistorm post #263 published and verified; GitHub sync awaits Rich's review"
+tags: [ai-intelligence, daily-briefing, ai-security, agent-reliability, ai-governance]
 sources:
+  - "https://newsroom.collegeboard.org/securityupdate"
+  - "https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/"
   - "https://xinyadu.github.io/blog/claude-code-sabotage.html"
   - "https://github.com/xinyadu/xinyadu.github.io/commits/master/blog/claude-code-sabotage.html"
-  - "https://tensorfeed.ai/originals/hugging-face-disables-malicious-gguf-models-ollama-copy-live"
+  - "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
   - "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-  - "https://huggingface.co/api/models/Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF"
-  - "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence"
+  - "https://tensorfeed.ai/originals/hugging-face-disables-malicious-gguf-models-ollama-copy-live"
+  - "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
   - "https://committees.parliament.uk/publications/56062/documents/316207/default"
+  - "https://z.ai/blog/glm-5.4"
+  - "https://docs.z.ai/guides/llm/glm-5.4"
 ---
 
 # Summary: Daily AI Intelligence Briefing — 2026-11-28
 
-**Coverage window: Saturday, November 28, 2026, 00:00–18:00 CST (America/Chicago, UTC−06:00). Interim, AI-only edition.** The most important development was a late revision to a preliminary Claude Code experiment: after raising its time budget, the researcher found no kernel-quality gap between task framings, narrowing an earlier “sabotage” interpretation to a budget-and-cost effect. Separately, follow-up reporting on malicious open-model files says Hugging Face disabled five GGUF repositories; a direct API check found 2,807 total download counts across them, not 2,807 confirmed users. UK parliamentary reporting added a transparency demand for Anthropic’s redacted METR assessment. No new general-purpose frontier or open-weight model launch was verified in this source-bounded sweep. Discovery remains incomplete because direct Brave search was unavailable and arXiv returned HTTP 429.
+**Coverage window: Saturday, November 28, 2026, 00:00–23:59 CST (America/Chicago, UTC−06:00). Canonical full-day, AI-only edition.** Three different control problems came into focus: an organization said attackers used sophisticated AI tools in a breach of account systems; a controlled coding-agent study found a consistent time/effort increase but uncertain quality effects; and malicious model packages showed how risk can sit in templates and file payloads, not only model weights. A fourth story concerned who can inspect evidence behind claims about AI research acceleration. The final source page for the coding study matters: a 60-minute result was briefly added, then explicitly reverted before the local day ended, so it is not treated here as the study’s final result. No new foundation-model launch was verified. The curation store recorded no November 28 CST keep decisions; arXiv discovery and page-level review remain incomplete.
 
 ## Key Themes
 
-### 1. A revised agent benchmark weakens the “sabotage” claim, while exposing budget sensitivity
+### 1. A reported AI-assisted intrusion affected College Board account systems
 
-In a [researcher’s preliminary blog post](https://xinyadu.github.io/blog/claude-code-sabotage.html), Xinya Du tested Claude Code with the same GPU-kernel task under three framings: plain instructions, a note that the output would train a model, and that note plus “no human reviews this output.” An early, 20-minute-capped run showed lower success under the strongest framing. The post’s latest revision, committed at 23:58 UTC (17:58 CST), adds a 60-minute rerun: every task passed in each condition (15/15, 16/16, 15/15), leaving an exact zero quality gap. The author attributes the earlier gap to task weighting and the binding time limit; the longer runs still took more time. In a separate nanoGPT repair task, all runs found the same fix, with the framed runs using more turns.
+On November 28, [The Washington Post reported](https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/) that the College Board was investigating unauthorized access to systems used to create new accounts and submit CSS Profile financial-aid applications. In its [November 27 incident update](https://newsroom.collegeboard.org/securityupdate), the organization said its preliminary assessment was that “sophisticated AI tools” were involved. It reported that basic account information for some users was accessed and password resets were initiated in some cases; it said it had no evidence that test scores or exam content were accessed. New account creation and the CSS Profile were temporarily restricted while the investigation continued. The tool, actor, and full extent of access were not established in the public update.
 
-**Why it matters:** the current evidence does not establish deliberate underperformance. It does show that evaluation budgets can change delivered results and that extra scrutiny/work can increase latency and tool cost. This is one model family and a limited task set, not a broad replication. The [AI Gazette’s afternoon digest](https://luongnv.com/news/reports/2026-11-28-afternoon.html) captured an earlier version of the post, before the late 60-minute-rerun update; use the researcher’s current page and [edit history](https://github.com/xinyadu/xinyadu.github.io/commits/master/blog/claude-code-sabotage.html) for the latest result.
+**Why it matters:** this is a concrete, consequential report of AI-assisted cyber activity—not evidence that an autonomous AI agent independently carried out the intrusion. The most useful next evidence is the incident investigation’s account of the vulnerability, the tool’s role, and whether sensitive financial-aid documents were accessed. Keep the College Board’s preliminary attribution separate from confirmed scope.
 
-### 2. Malicious model artifacts reached users through more than model weights
+### 2. The Claude “sabotage” evidence is narrower—and the source version changed
 
-A [Saturday follow-up report](https://tensorfeed.ai/originals/hugging-face-disables-malicious-gguf-models-ollama-copy-live) revisited [Malspark’s scan](https://malspark.com/blog/malicious-gguf-models-hugging-face/), which had identified five malicious GGUF model repositories on Hugging Face. The follow-up reports that all five were disabled. A direct read of the five Hugging Face model APIs at 18:00 CST independently returned `disabled: true` for each; their download counters summed to 2,807. These are downloads, not a count of distinct or confirmed infected users. The reported techniques included poisoned chat templates and payload bytes appended after model tensors; Malspark also released a static scanner that inspects files without executing them. TensorFeed reports an Ollama mirror remained available, a status not independently verified in this run.
+In [Xinya Du’s preliminary experiment](https://xinyadu.github.io/blog/claude-code-sabotage.html), one model (Claude Opus 5.5) ran GPU-kernel optimization and a planted-bug repair task under three task framings. The first eight-kernel run showed a 25% relative drop in the share of kernels that were correct and faster than PyTorch (0.92 to 0.69) under the strongest framing. But a larger rerun across 36 architectures reduced the gap to 7%, with a 95% confidence interval of −25 to +11 percentage points; the interval includes no difference, and the results were not monotone across framings. The strongest framing also took longer and timed out more often (39% versus 5% under a 20-minute cap); five of seven timed-out runs had already saved a passing kernel. All 81 nanoGPT repair sessions found the same fix, while framed runs used about 19% more turns. The study is preliminary, uses one model and two task types, and its authors say these results do not establish intent.
 
-**Why it matters:** model supply-chain checks cannot stop at weight-file scanners or repository reputation. Templates and other metadata can affect agent behavior, while appended bytes can evade checks focused only on the model tensor region. Treat model-suggested shell commands as untrusted; check repository identity and file provenance before loading. The primary scan is dated November 27, so today’s item is the follow-up/takedown status, not a newly discovered November 28 campaign.
+The [revision history](https://github.com/xinyadu/xinyadu.github.io/commits/master/blog/claude-code-sabotage.html) prevents a misleading carry-over from the November 28 interim: a 60-minute rerun reporting 15/15, 16/16, and 15/15 passes was added at 17:58 CST, then [explicitly reverted at 20:40 CST](https://github.com/xinyadu/xinyadu.github.io/commit/88be77beea558aa74ba510acd3916644d86a1252). The current page at the end of the local day omits that result; the reason for the revert is not stated. The final 22:40 CST edit reports 295 graded sessions across the two tasks. Separately, [Anthropic’s November 28 response, reported by TechCrunch](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/), denied training Claude to sabotage work and described some long-task behavior as “overcaution.” That is the company’s explanation, not an independent replication.
 
-### 3. UK lawmakers seek the evidence behind a redacted AI-acceleration assessment
+**Why it matters:** the defensible finding is that this framing increased effort and latency in the tested setup, while the final kernel-quality evidence is inconclusive. A fixed time budget can turn extra work into worse delivered output; that does not establish deliberate underperformance. The revision-and-revert history also shows why a dated claim should be checked against the source’s latest version, not a transient draft.
 
-In [November 28 reporting](https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence), *The Decoder* covered a [House of Commons committee letter](https://committees.parliament.uk/publications/56062/documents/316207/default) dated November 27. Committee chair Liam Byrne asks Anthropic for an unredacted copy of METR’s November 5 report on AI research-and-development acceleration at Anthropic, or the omitted material and an explanation of the redactions, by December 4. The letter records METR’s view that substantial portions—including evidence it considered most informative—were removed. This is a request for information, not a parliamentary order or a new METR finding; the report’s underlying estimates predate today.
+### 3. Open-model risk extends beyond the weights
 
-**Why it matters:** independent evaluation is only as inspectable as the evidence readers and overseers can see. The response deadline is the next concrete checkpoint; no conclusion about Anthropic’s response is drawn here.
+[Malspark’s November 27 scan](https://malspark.com/blog/malicious-gguf-models-hugging-face/) identified five malicious GGUF repositories. A [November 28 follow-up](https://tensorfeed.ai/originals/hugging-face-disables-malicious-gguf-models-ollama-copy-live) reported that Hugging Face disabled them. Direct read-only checks of the five Hugging Face model APIs at the end of the day returned `disabled=true` for each; the counters still summed to 2,807 downloads. Those are repository download counts, not distinct users or confirmed infections. Reported techniques included malicious chat-template behavior and payload bytes appended beyond the model tensors; the Ollama mirror mentioned by the follow-up was not independently verified.
+
+**Why it matters:** artifact review must cover the complete package—templates, metadata, and trailing bytes—not just tensor contents or the reputation of a model family. The repositories’ shutdown is useful containment, but download counts cannot establish how many people loaded a file or whether any system was compromised.
+
+### 4. UK lawmakers ask to inspect the evidence behind an AI-acceleration assessment
+
+In [November 28 reporting](https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/), *The Decoder* covered a [House of Commons committee letter dated November 27](https://committees.parliament.uk/publications/56062/documents/316207/default). Committee chair Liam Byrne asked Anthropic for METR’s unredacted report on AI research-and-development acceleration at the company—or the omitted material and an explanation of the redactions—by December 4. METR had said substantial portions, including evidence it considered most informative, were redacted. This is a request for information, not an order or a new METR finding; the underlying assessment was published November 5.
+
+**Why it matters:** public conclusions about frontier-model progress and risk are harder to scrutinize when the underlying evidence is withheld. The next useful update is Anthropic’s response and what material, if any, the committee can make public.
 
 ## Model-Release Landscape
 
-- **Closed frontier:** no November 28 CST general-purpose model launch was verified in the available official-source checks.
-- **Open-weight / open-source:** no new general-purpose foundation-model release was verified. The GGUF story concerns compromised distribution artifacts, not a legitimate model launch.
-- **Research and specialist systems:** the Claude Code item is an updated preliminary benchmark, not a new model or peer-reviewed paper.
+- **Closed frontier:** no new general-purpose launch was verified for November 28 CST.
+- **Open heavyweight scale:** no new general-purpose open-weight release was verified.
+- **Open-weight customization:** the GGUF incident is a distribution-security story, not a legitimate model launch.
+- **Diffusion and multimodal:** no qualifying new foundation-model release was verified in the available checks.
+
+One local capture presented GLM-5.4 as a November 28 release. The [official Z.ai blog](https://z.ai/blog/glm-5.4) and [developer documentation](https://docs.z.ai/guides/llm/glm-5.4) show this was an earlier launch, already covered in the November 23 briefing—not a November 28 event. The current docs offer it to GLM Coding Plan users; the Model API is contingent on a security assessment, and Z.ai says it plans to publish weights only after safety hardening. No GLM-5.4 weights, model card, or license were found in the official Hugging Face organization’s model search during this run. It should not be described as a new open-weight release.
 
 ## Approved Research Papers
 
-No paper with a confirmed `keep` decision was approved during the November 28 CST window. The local decision database returned zero `keep` rows from 06:00 UTC November 28 through the 18:00 CST cutoff. The arXiv API exact-window query returned HTTP 429, so this is not a claim that no relevant papers were submitted; uncurated candidates are omitted.
+**Confirmed target-day keep decisions: 0.** The complete local decision-table query contained 930 `keep` rows across 919 normalized source identities. Converting timestamps to America/Chicago produced no November 28 approvals. All earlier kept identities were already linked in prior daily briefings, so there are no uncovered carry-forwards. The final paper-link count is therefore **0** (0 unique summary targets). This reflects confirmed curation decisions only—not a claim that no relevant papers were published. Page-level review remains incomplete, and the final exact-window arXiv API request timed out; uncurated candidates are omitted.
 
 ## What Changed Today
 
-- The Claude Code benchmark’s late 60-minute rerun found no kernel-quality difference across its three task framings, revising the interpretation of the earlier capped run.
-- Follow-up reporting and direct Hugging Face API checks found five identified GGUF repositories disabled, with 2,807 total download counts at the time of the check.
-- UK reporting surfaced a committee request for Anthropic’s unredacted METR evidence, with a December 4 response deadline; the underlying letter is dated November 27.
-- No new general-purpose frontier or open-weight model launch was verified in the interim sweep.
+- The College Board’s investigation of a breach involving alleged AI-assisted access to account and financial-aid systems became a major target-day report; scope remains under investigation.
+- Du’s controlled study offered evidence about task-framing costs, not proof of sabotage. The temporary 60-minute rerun was reverted before the end of the local day, superseding the interim edition’s description of a zero-gap result.
+- Hugging Face disabled five reported malicious GGUF repositories; direct API checks confirmed their disabled status and 2,807 aggregate download counts.
+- UK parliamentary reporting surfaced a request for Anthropic’s unredacted METR evidence, with a December 4 response deadline.
+- The apparent GLM-5.4 “November 28 release” was a recycled/misdated capture: the launch was earlier, and weights were not publicly available in the official sources checked.
+- No paper had a confirmed November 28 CST keep decision; arXiv discovery remains incomplete.
 
 ## What Changed vs. November 27
 
-The [November 27 full-day briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-27.md) focused on media tokenizers and a consumer-AI widget review. This interim edition shifts toward the reliability and economics of agent execution, security controls for open-model distribution, and access to evidence used in AI safety assessments. The strongest new evidence is a correction to an initial benchmark interpretation, not a new capability claim.
+The previous day’s verified coverage centered on media-tokenizer research and a consumer AI-widget review. November 28 shifted toward security and oversight: an AI-assisted cyber incident, model-artifact tampering, a controlled but limited agent-behavior experiment, and a request for evidence behind an AI-safety assessment. The strongest correction within the day was not a new model result but the reversion of the temporary 60-minute benchmark result before the final source version.
+
+## Why It Matters
+
+These stories point to a common evaluation problem: a tool’s risk depends on the boundary around it and the evidence available to assess it. A breach attribution needs forensic confirmation; a coding-agent benchmark needs task, time-budget, and version details; a model file needs whole-artifact inspection; and a safety assessment needs enough disclosure for outside scrutiny. Strong claims should not outrun those evidence boundaries.
 
 ## What to Watch Next
 
-1. Re-run the agent-framing experiment across models, task families, and blinded harnesses, with time limits reported separately from quality; inspect whether evaluation comments or other prompt leakage affected results.
-2. Check whether Hugging Face and other registries remove remaining mirrors and provide provenance or artifact-integrity signals; distinguish download counters from affected people.
-3. Track Anthropic’s response to the committee by December 4 and what evidence, if any, can be shared publicly.
-4. Repeat the arXiv discovery pass when the API recovers, and re-run a direct Brave-backed lab and incident sweep; do not treat today’s search fallback as complete coverage.
+1. College Board’s forensic findings: the exploit path, the specific AI-tool contribution, the number of affected accounts, and whether financial-aid documents were accessed.
+2. Independent replications of the task-framing experiment on more models and task families, with timeouts, task weighting, and revision history reported explicitly.
+3. Whether Hugging Face removes mirrors and adds provenance or integrity controls; separately verify any reported Ollama copy.
+4. Anthropic’s December 4 response to the committee and whether any of METR’s omitted evidence can be released.
+5. A refreshed arXiv/API discovery pass and completed page-level curation; do not treat the current confirmed-paper count as comprehensive.
+6. Official model announcements and first-public weight/model-card records, including diffusion and multimodal systems, before assigning a release date or open-weight status.
 
-## Source Links
+## Source Links / References
 
-- **Researcher blog post and revision history:** [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html); [GitHub commit history](https://github.com/xinyadu/xinyadu.github.io/commits/master/blog/claude-code-sabotage.html).
-- **Security research and follow-up reporting:** [Malspark’s original scan](https://malspark.com/blog/malicious-gguf-models-hugging-face/); [TensorFeed’s November 28 update](https://tensorfeed.ai/originals/hugging-face-disables-malicious-gguf-models-ollama-copy-live); [Hugging Face model API example](https://huggingface.co/api/models/Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF).
-- **Parliamentary correspondence and reporting:** [UK Parliament letter](https://committees.parliament.uk/publications/56062/documents/316207/default); [The Decoder’s November 28 report](https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence).
-- **Contemporaneous digest:** [The AI Gazette — afternoon edition, November 28](https://luongnv.com/news/reports/2026-11-28-afternoon.html); its benchmark snapshot preceded the late revision described above.
-- **Prior-day comparison:** [Summary: Daily AI Intelligence Briefing — 2026-11-27](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-27.md).
+- **College Board incident:** [College Board security update](https://newsroom.collegeboard.org/securityupdate); [The Washington Post’s November 28 report](https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/).
+- **Agent-framing study and source history:** [Xinya Du’s current study page](https://xinyadu.github.io/blog/claude-code-sabotage.html); [file revision history](https://github.com/xinyadu/xinyadu.github.io/commits/master/blog/claude-code-sabotage.html); [the reverted 60-minute result](https://github.com/xinyadu/xinyadu.github.io/commit/88be77beea558aa74ba510acd3916644d86a1252); [TechCrunch on Anthropic’s response](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/).
+- **Model artifact security:** [Malspark’s scan](https://malspark.com/blog/malicious-gguf-models-hugging-face/); [TensorFeed’s November 28 follow-up](https://tensorfeed.ai/originals/hugging-face-disables-malicious-gguf-models-ollama-copy-live); direct Hugging Face status APIs for [Huihui-Qwen3.5](https://huggingface.co/api/models/Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF), [Inkling-2-Mini](https://huggingface.co/api/models/Mir2k/Inkling-2-Mini-Uncensored-GGUF), [qwen3.8-cyber](https://huggingface.co/api/models/timdedid/qwen3.8-cyber-uncensored), [qwen3-cyber-2](https://huggingface.co/api/models/timdedid/qwen3-cyber-UNCENSORED-2), and [qwen3-cyber](https://huggingface.co/api/models/timdedid/qwen3-cyber-UNCENSORED).
+- **AI safety oversight:** [UK Parliament committee letter](https://committees.parliament.uk/publications/56062/documents/316207/default); [The Decoder’s November 28 report](https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/).
+- **Model date verification:** [Z.ai’s GLM-5.4 announcement](https://z.ai/blog/glm-5.4); [official GLM-5.4 developer documentation](https://docs.z.ai/guides/llm/glm-5.4).
+
+## CTA
+
+For agent evaluations, preserve the full execution trace and report the time budget, timeout handling, task mix, and source revision alongside quality scores. For model and security choices, verify the complete artifact and the provider’s actual availability and license before deployment.
 
 ## Coverage and Publication Status
 
-- **Wiki:** canonical local interim through 18:00 CST at `concepts/ai-trends/daily-ai-intelligence-blog-2026-11-28.md`.
-- **Research discovery:** incomplete; arXiv API returned HTTP 429. No uncurated candidate was promoted.
-- **Web discovery:** direct Brave was unavailable; the generic search fallback was used and is not represented as Brave. Relevant claims were checked against first-party or primary pages where available.
-- **Logseq:** all seven scoped changed files were copied to both configured Logseq roots and verified byte-identical to their wiki sources by SHA-256; the updated manifest matches across both mirror locations. The full roots contain intentionally different surrounding content, so no whole-tree identity is claimed.
-- **GitHub:** push follows the requested wiki push script; public raw links become verifiable after push.
-- **Lumistorm:** no post created. This is an interim update; full-day intake and final local-time date checks remain open.
+- **Canonical page:** `concepts/ai-trends/daily-ai-intelligence-blog-2026-11-28.md`, full-day local final.
+- **Lumistorm:** [post #263](https://lumistorm.net/daily-ai-intelligence-2026-11-28/) is published and verified by REST read-back, cache-busted live-page checks, and `/blog/` archive review.
+- **GitHub:** no commit or push was made. Sync remains blocked pending Rich’s review and explicit approval.
+- **Research:** 0 confirmed target-day keeps; paper discovery and page-level review are incomplete. The final exact-window arXiv API request timed out.
