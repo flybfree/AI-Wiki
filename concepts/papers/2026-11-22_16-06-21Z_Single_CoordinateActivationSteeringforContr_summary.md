@@ -29,3 +29,6 @@ This research matters because it addresses the fragility and nonspecificity of m
 - Neuron identification and contrasting activations
 - Conversational style shifting
 - Qwen3.5 4B model
+
+## Original Paper
+[arXiv:2611.29578v1](https://arxiv.org/abs/2611.29578v1)

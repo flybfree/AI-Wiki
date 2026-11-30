@@ -31,3 +31,6 @@ As the use of AI agents among the general public grows, users often struggle to 
 - Token Cost Efficiency
 - Safety and Correctness Grading
 - Pass@1 Metric
+
+## Original Paper
+[arXiv:2611.32946v1](https://arxiv.org/abs/2611.32946v1)

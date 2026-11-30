@@ -30,3 +30,6 @@ This research highlights a fundamental security flaw in how LLM agents manage co
 - Attribution and Authenticated Text
 - AgentDojo (evaluation benchmark)
 - Frontier Compactors (Claude Code, Codex)
+
+## Original Paper
+[arXiv:2611.32194v1](https://arxiv.org/abs/2611.32194v1)

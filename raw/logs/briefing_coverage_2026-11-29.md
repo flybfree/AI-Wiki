@@ -1,0 +1,40 @@
+# Briefing coverage audit — 2026-11-29
+
+- **Coverage window:** Sunday, November 29, 2026, 00:00–23:59 CST (America/Chicago, UTC−06:00). Canonical full-day AI-only local final.
+- **Canonical briefing:** `/home/rich/wiki/ai-research/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-29.md`.
+- **Repository check:** `/home/rich/wiki/ai-research` existed at startup.
+
+## Corpus, dates, and discovery
+
+- Read the complete target-day local intake: one raw article capture and its generated summary, the 13 raw generated paper-summary candidates named for Nov 29, the complete Nov 29 arXiv scout log, the Nov 28 canonical final and coverage audit, and prior daily briefings used for paper-coverage reconciliation.
+- Local article: [36Kr’s English article](https://eu.36kr.com/en/p/4091428217141893) displays a China-time publication timestamp of Nov 30 at 08:13. Converted from China Standard Time to America/Chicago, this is Nov 29 at 18:13 CST, within the target window. Its broad claims were not treated as verified facts; they were compared against [The Decoder’s Nov 29 report](https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/), Anthropic’s official model announcement, and the linked preliminary experiment.
+- The Neuron Atom feed returned HTTP 200 and contained nine recent entries; one, [“Schools are hiding Google’s AI search answers”](https://www.theneuron.ai/newsletter/schools-are-hiding-google-s-ai-search-answers/), was published Nov 29 at 12:30 CST. The story itself cites the [Los Angeles Times Nov 27 report](https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search), so the briefing explicitly dates the LAUSD action to Nov 27 rather than claiming it happened Nov 29. The other target-article roundup items were classified by their cited source dates and not promoted as Nov 29 releases.
+- Direct Brave-backed searches succeeded using the configured Brave API integration. The sweep covered OpenAI, Anthropic, Google/DeepMind, Meta, xAI, Qwen, Z.ai, Mistral, DeepSeek, Microsoft, NVIDIA, Cohere, Perplexity, Hugging Face, AI21, release types, and incident terms. No qualifying Nov 29 general-purpose model release was found. A Financial Times result surfaced the Nov 29 interview with Koray Kavukcuoglu; direct FT page retrieval returned HTTP 403, so the exact article was cross-checked against indexed FT results and [MLQ.ai’s attributed interview recap](https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run/). The claim is presented as an executive attribution, not independently measured causality.
+- Verified date-qualified product/model recirculation rather than counting it as target-day news: LlamaIndex’s [OCRia-nano-1 post](https://www.llamaindex.ai/blog/introducing-ocria-nano-1) is dated Nov 23; the NVIDIA Nemotron-Labs-Image Hugging Face record was last modified Nov 25 and identifies available weights, the NVIDIA license, and a custom-code tag; AWS [Transcribe Turbo](https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/) was a prior announcement. The brief distinguishes closed frontier, open heavyweight, open-weight customization, and diffusion/multimodal classes and records no verified qualifying Nov 29 launch.
+- The local arXiv scout (`raw/logs/arxiv_scout_2026-11-29_21-17.md`) reported 14 queries and 850 entries, but the newest item in every listed family stopped on Nov 26 UTC, before the target window. A supplemental exact-window pass attempted nine category/topic queries against the arXiv API; all nine returned HTTP 429. **Research discovery is incomplete.** All 13 generated summaries were read in full; their `source_paper` identifiers matched zero keep rows in the decision store and remain uncurated, so none was presented as approved.
+
+## Curation and paper-link audit
+
+- Read-only full query of `/home/rich/wiki/ai-research/.curation/review.sqlite3` returned **936** `keep` rows and **925** normalized source identities. Approval timestamps were converted to America/Chicago before bucketing.
+- **Nov 29 CST approvals:** 6 rows and 6 distinct normalized identities (stored timestamps around 18:12 UTC, which convert to 12:12 CST on Nov 29).
+- The prior Nov 28 coverage audit had reconciled the earlier 930 rows/919 identities and found no uncovered older keep carry-forward. The current comparison scanned all 110 earlier dated daily-briefing pages for exact canonical summary basenames, prefix variants, and GitHub raw-link targets. None of these six target-paper identities appeared in an earlier dated briefing. No other previously kept identity became an uncovered carry-forward in this run.
+- All six mutable curation paths resolved to existing canonical files under `/home/rich/wiki/ai-research/concepts/papers/`. Their stable summary filename stems were normalized before matching. The paired raw paper records yielded six original arXiv IDs; all six canonical `https://arxiv.org/abs/<id>` pages returned HTTP 200.
+- Updated the six local canonical summaries with a visible `Original Paper` link. The briefing links each approved title once to a unique canonical summary target. Local chain verification is **6 retained papers → 6 distinct local summary targets → 6 visible canonical arXiv URLs**.
+- Before the local edits, all six public raw GitHub summary URLs returned HTTP 200 but lacked the original-paper links. No GitHub commit or push is permitted by this job. The remote pages therefore remain stale until Rich reviews and explicitly approves synchronization; the public summary-to-original-paper chain does not yet pass.
+
+## Local artifacts, mirrors, and publishing
+
+- **Wiki briefing:** `/home/rich/wiki/ai-research/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-29.md`.
+- **Coverage audit:** `/home/rich/wiki/ai-research/raw/logs/briefing_coverage_2026-11-29.md`.
+- **Navigation:** `/home/rich/wiki/ai-research/index.md`, `/home/rich/wiki/ai-research/wiki-topic-index.md`, `/home/rich/wiki/ai-research/wiki-topic-index-github.md`, `/home/rich/wiki/ai-research/concepts/ai-trends/daily-variants-rollup.md`, and `/home/rich/wiki/ai-research/log.md`.
+- **Logseq mirrors:** synchronized 13 scoped files (briefing, coverage audit, three indexes, family rollup, root log, and six selected summaries) to both `/home/rich/wiki/ai-research/logseq-brain/pages/ai-research` and `/home/rich/logseq-brain/pages/ai-research`. Final SHA-256 and byte comparisons passed **26/26** source-to-mirror checks (13 files × 2 roots); cross-root copies also match.
+- **GitHub:** no commit, push, or `wiki_git_push.sh` invocation. Review and explicit Rich approval are required.
+- **WordPress preflight:** `/wp-json/wp/v2/users/me?context=edit` returned HTTP 200 (editable account ID 4); target slug query `daily-ai-intelligence-2026-11-29&status=any` returned no existing post; the existing `Daily AI Briefing` category is ID **5**. No category was created and no post was written.
+- **Lumistorm:** publication is **incomplete / blocked**. The six public GitHub summary pages still lack visible original-paper links, so a post with the required paper links would fail the summary→original-paper check. No post ID or live URL exists for this target date. After reviewed GitHub sync, recheck the six remote summaries and then publish/update the stable slug; do not create a partial or duplicate post in this run.
+
+## Remaining limitations
+
+1. Exact-window arXiv discovery is incomplete: all nine supplemental requests were rate-limited (HTTP 429), and the local scout’s newest results predate Nov 29.
+2. The target-day curation result confirms six approvals, but the uncurated raw candidate set is not represented as a complete accepted-paper corpus.
+3. FT direct retrieval was blocked (HTTP 403); its date and reported claims were checked against indexed primary-source results and an attributed secondary recap.
+4. Local summary pages now include original-paper links, but public GitHub copies are stale pending Rich’s review; this blocks the public paper-link chain and Lumistorm publication.

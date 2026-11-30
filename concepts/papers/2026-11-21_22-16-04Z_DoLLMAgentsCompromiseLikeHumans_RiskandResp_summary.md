@@ -30,3 +30,6 @@ This research matters because it exposes the limitations of relying solely on be
 - Compromise and Convergence
 - Human-Agent Interaction
 - Social Dynamics and Reasoning
+
+## Original Paper
+[arXiv:2611.29069v1](https://arxiv.org/abs/2611.29069v1)

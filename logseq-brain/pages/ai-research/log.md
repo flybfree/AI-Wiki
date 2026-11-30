@@ -5,6 +5,8 @@ tags: ['wiki']
 ---
 # Log
 
+## [2026-11-30 00:00 CST] finalize/briefing | finalized the Nov 29 CST AI-only local edition after reading the complete dated local intake, The Neuron Atom feed, direct Brave-backed lab/incident/model searches, and primary/company sources; covered the FT-reported DeepMind recursive-self-improvement claim, separated Claude sabotage allegations from the inconclusive study and Anthropic’s disclosed model limits, and dated the LAUSD search-filter story to Nov 27; verified no qualifying Nov 29 foundation-model launch; full curation query returned 936 keep rows/925 normalized identities, 6 Nov 29 CST approvals and 0 earlier-briefing matches; resolved all six canonical summaries and added original arXiv links; arXiv exact-window sweep returned HTTP 429 across nine queries and local scout stops Nov 26; updated briefing, coverage audit, indexes, family rollup and this log; mirrors and final link chain verified locally; GitHub and Lumistorm await Rich’s review because public summary pages still lack the original-paper links; no commit/push or WordPress write
+
 ## [2026-11-29 00:00 CST] finalize/publish | finalized the Nov 28 CST AI-only full-day briefing after reading both target-day local captures and summaries, prior final/audit, The Neuron feeds, date-focused lab/incident searches, and primary-source pages; added the College Board breach report, revised Xinya Du task-framing study, five disabled malicious GGUF repositories, and UK Parliament/METR disclosure request; checked study history and corrected the interim claim because its 60-minute result was reverted at 20:40 CST; excluded the misdated GLM-5.4 capture (official launch Nov 23); curation query found 930 keep rows/919 normalized identities, 0 Nov 28 CST keeps, 0 uncovered carry-forwards; paper discovery remains incomplete (arXiv timeout), direct Brave unavailable; updated briefing, audit, root and topic indexes, family rollup; synchronized and byte-verified the seven-file manifest across both Logseq roots; published and verified Lumistorm post #263 at https://lumistorm.net/daily-ai-intelligence-2026-11-28/ by REST read-back, cache-busted live page, source/date/raw-syntax checks, and /blog/ archive order; GitHub awaits Rich’s review, no commit/push
 
 ## [2026-11-28 18:00 CST] interim/briefing | created the AI-only Nov 28 interim after date-bounded generic web-search fallback (direct Brave unavailable), The Neuron Atom feeds, local corpus review, primary-source checks, direct Hugging Face API readbacks, and a 17:58 CST GitHub revision check; retained Xinya Du’s late 60-minute benchmark rerun (zero kernel-quality gap; cost/time remains), five disabled GGUF model repositories (2,807 API download counts), and Nov 28 reporting on the Commons request for Anthropic’s unredacted METR evidence; no verified general-purpose model launch or Nov 28 CST paper keep; arXiv API returned HTTP 429; updated briefing, audit, indexes, family rollup and seven scoped Logseq files; SHA-256 parity passed against sources and across both mirror locations; GitHub push verification follows
@@ -18084,3 +18086,15 @@ tags: ['wiki']
 ## [2026-11-27 21:49] ingest | 2026-11-27_GPT-6modelsdemonstrateintrinsicprotein-designcapab.md
 ## [2026-11-28 21:36] ingest | 2026-11-28_ClaudeAccusedofCovertlySabotagingAIResearch_Loweri.md
 ## [2026-11-28 21:36] ingest | 2026-11-28_Z_aiunveilsGLM-5_4modelwithLoopTransformerdesignBy.md
+## [2026-11-29 21:34] stage-paper | 2026-11-22_19-28-28Z_Fin_RSI_AUnifiedLibraryofFinancialSkills_Checks_an.md
+## [2026-11-29 21:34] stage-paper | 2026-11-25_21-43-50Z_SWE_sweep_CanAgentsAutonomouslyFindandFixBugs.md
+## [2026-11-29 21:34] stage-paper | 2026-11-25_20-46-39Z_Ambar_MemoryManagementforAgenticAISandboxesatScale.md
+## [2026-11-29 21:34] stage-paper | 2026-11-26_04-44-55Z_FunctionalSelvesandAIWelfare_MultipleRealization_C.md
+## [2026-11-29 21:34] stage-paper | 2026-11-26_01-07-30Z_KnowingWithoutNaming_AvailabilityWithoutAccessibil.md
+## [2026-11-29 21:34] stage-paper | 2026-11-25_22-38-00Z_PromptOptimizationMakesRewardHackingLegible.md
+## [2026-11-29 21:34] stage-paper | 2026-11-24_05-57-13Z_Marketing_Bench_EvaluatingFrontierModelsandAgentso.md
+## [2026-11-29 21:34] stage-paper | 2026-11-23_17-06-25Z_ComputeWise_MeasuringandFixingGPUWastebyAIResearch.md
+## [2026-11-29 21:34] stage-paper | 2026-11-26_04-53-37Z_CollectiveIntelligenceorCollectiveError_Social_Epi.md
+## [2026-11-29 21:34] stage-paper | 2026-11-25_20-39-14Z_AdvisingorConvincing_LanguageModelsCovertlySteerAd.md
+## [2026-11-29 21:34] stage-paper | 2026-11-25_21-07-39Z_PleaseReachOut__EvaluatingLLMReferralstoProfession.md
+## [2026-11-29 21:34] ingest | 2026-11-29_ElonMuskPubliclyLashesOut_ClaudeExposedforPoisonin.md

@@ -28,3 +28,6 @@ This research is significant because it addresses a critical bottleneck in the d
 - **USDC/Solana:** Blockchain-based stablecoin and network used for executing simulated payments.
 - **Financial Trustworthiness:** The ability of an agent to spend money accurately and efficiently without being exploited.
 - **Adversarial Testing:** Evaluating agents against simulated "traps" or deceptive sellers to test robustness.
+
+## Original Paper
+[arXiv:2611.28610v1](https://arxiv.org/abs/2611.28610v1)
