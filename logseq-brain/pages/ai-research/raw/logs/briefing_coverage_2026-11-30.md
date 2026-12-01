@@ -1,35 +1,43 @@
-# Briefing coverage audit — 2026-11-30 (interim)
+# Briefing coverage audit — 2026-11-30 (canonical local final)
 
-- **Coverage window:** Monday, November 30, 2026, 00:00–18:00 CST (America/Chicago; 06:00–00:00 UTC, end exclusive). Interim only; later same-day events are not covered.
+- **Coverage window:** Monday, November 30, 2026, 00:00–23:59 CST (America/Chicago).
 - **Canonical briefing:** `/home/rich/wiki/ai-research/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-30.md`.
-- **AI-only scope:** include AI research, models, deployment controls, safety, governance, and product announcements. Generic business/technology material is excluded unless it directly changes AI capabilities, access, safety, or governance.
+- **Scope:** AI models, research, deployment controls, safety, governance, and materially AI-related products. Generic technology/business items were excluded.
 
-## Corpus and discovery
+## Corpus and source verification
 
-- Scanned the daily index, root log, daily-family rollup, raw article/paper directories, current dated briefings, and available local summaries. No November 30 raw article captures or paper-summary candidates were present in the wiki at run time.
-- Ran **45 direct Brave API queries** across major AI labs/vendors, model releases, safety/incident, governance/regulation, research, and product launches, then performed targeted source-follow-up searches. All returned HTTP 200. Query families covered OpenAI, Anthropic, Google/DeepMind, Meta, xAI, Qwen, Z.ai, Mistral, DeepSeek, Microsoft, NVIDIA, Cohere, Perplexity, Hugging Face, and AI21. Search snippets were treated as leads; included claims were checked against company pages, original reporting, or release pages.
-- The Neuron Atom endpoint `https://www.theneuron.ai/digest/feed/` returned HTTP 200; its newest entry was dated Nov 27 UTC. The AI Universe Explorer aggregator page returned HTTP 200 but its page metadata lists a May 22, 2026 modification date. Neither supplied a reliable Nov 30 feed item; stale aggregators were not treated as evidence that nothing happened.
-- Cross-source clusters retained: (1) Anthropic/OpenAI frontier pacing and control proposals; (2) Ai2 Olmicro and Mistral Clipstral research releases; (3) Google’s Search Services History control and Tencent Hy3D 3.6 product launch; (4) a human-checked historical-research example and Reuters’ correction that the AI-encryption scare had not produced a verified breach.
-- **Date checks:** OpenAI and Google first-party pages are dated Nov 30. Anthropic’s Nov 30 essay and model-delay/waiting-period claims were checked against Reuters coverage, including Reuters’ CTV syndication. Mistral and Ai2 first-party posts are dated Nov 30. Tencent’s PR Newswire item reports Nov 30 08:26 UTC, converting to 02:26 CST. No later-than-18:00 CST story was included.
-- **Classification:** include the four clusters above. Defer StepFun API/model-listing claims and the reported Sakana memory release because no qualifying same-day first-party announcement was confirmed before cutoff. Exclude uncorroborated capability rumors as claims of a successful cryptographic break; cite Reuters only to state that no breach was verified. Generic business and unrelated technology search results were excluded.
+- Read the complete existing November 30 interim briefing and audit, the day’s local article captures and summaries, the current family rollup, the latest arXiv scout log, and prior dated daily briefings for paper coverage.
+- The local late-day article intake contained two AI-relevant captures: PBS/AI Universe Explorer on Anthropic’s training delay and OpenAI’s November 30 Netomi customer story. The Netomi item was checked against OpenAI’s first-party page.
+- The earlier interim audit recorded **45 direct Brave API queries**, The Neuron Atom review, and an AI Universe Explorer check. In this final run `BRAVE_SEARCH_API_KEY` was not available, so the additional search sweep used the general web-search fallback and was not represented as Brave. Statements retained in the final briefing were checked against the relevant first-party page or original reporting.
+- First-party/date checks included OpenAI’s capability-threshold post and AgentKit/Evals retirement notice, Dario Amodei’s November 30 essay, Mistral’s Clipstral release, Ai2’s Olmicro release, Google’s Search Services History control, and IBM Research’s November 30 Granite document-model release. Tencent’s Hy3D 3.6 release timestamp is November 30 08:26 UTC (02:26 CST). Reuters and TechCrunch reports are identified as reporting, not company statements.
+- The final briefing treats IBM, Mistral, and Ai2 benchmark figures as publisher-reported; distinguishes downloadable open models from Tencent’s hosted Hy3D product; and treats the historical-identification story as a single case, not a reliability estimate. No new closed frontier general-purpose release was verified. The available source set did not establish a qualifying November 30 diffusion-language or generative-image release.
+- The Neuron Atom feed’s latest entry and AI Universe Explorer page metadata were stale in the earlier audit (Nov 27 and May 22 respectively); neither was treated as proof that no same-day AI news existed.
 
-## Paper discovery and curation
+## Paper curation and discovery
 
-- Read-only query of `.curation/review.sqlite3` found **0 keep decisions updated on Nov 30 CST**. No paper summary was promoted.
-- Queried the arXiv API directly with seven broad categories (`cs.AI`, `cs.CL`, `cs.LG`, `cs.CY`, `cs.MA`, `stat.ML`, `cs.IR`) and five targeted topic searches (agents, large language models, AI safety, open-weight, multimodal models), bounded to the local coverage window. **All 12 requests returned HTTP 200 and zero exact-window records.** The broad category top results had newest submitted timestamps on Nov 27 UTC. This is a bounded search result, not proof that no relevant papers exist; rerun after the arXiv index advances.
+- Read-only query of `.curation/review.sqlite3` read **all 938 rows** with `decision='keep'`. Converted each stored timestamp to America/Chicago before bucketing: **2 keep decisions** fall on November 30 CST (stored as 2026-12-01 03:47:02 UTC and 03:48:51 UTC; local 21:47 and 21:48 on Nov 30).
+- The two decision paths were prefix-resolved to existing canonical summaries:
+  - `concepts/papers/2026-11-27_15-58-56Z_KnowYourRole_TakeYourTurn_SociallyGroundedM_summary.md` — original paper `http://arxiv.org/abs/2611.37659v1`.
+  - `concepts/papers/2026-11-28_01-46-43Z_Wait___whatwasIdoing_ACaseAnalysisofHowComp_summary.md` — original paper `http://arxiv.org/abs/2611.38421v1`.
+- Both canonical summaries were updated with visible original-paper URLs. The final briefing contains **2 selected papers and 2 unique summary targets**. Prior daily briefing links were reconciled by stable summary stem, moved paths, URL percent-decoding, and known duplicate identities; the two Nov 30 approvals were not covered earlier. Older approved papers surfaced during normalization—including Claim Framing, Safety Is Π₁/Provability Is Σ₁, and DiffusionGemma—were found in earlier dated briefings and were not repeated.
+- The curation/review backlog remains open: the `pending/papers` tree contains 1,393 summary files, and 30 `raw/summaries/SUMMARY_PAPER_2026-11-30_*.md` captures exist. These are not all confirmed keeps and are not presented as such. Page-level review is incomplete.
+- The latest scout log, `raw/logs/arxiv_scout_2026-11-30_21-21.md`, reports 14 query families, 17 pages, 1,000 entries, 959 unique candidates before cross-query deduplication, and no query failures. However, the newest records stop on November 28 UTC, before the target local day. Research discovery is therefore incomplete; the scout does not establish that no Nov 30 papers exist.
 
-## Verification, local artifacts, and sync
+## Local artifacts and synchronization
 
-- **Briefing:** source links point to original company posts, original reporting, or release/model pages. OpenAI/Anthropic statements are distinguished from enacted policy; vendor benchmarks remain attributed. Clipstral is labeled an embedding model, Olmicro a small research suite, and Hy3D 3.6 a hosted product; no unsupported frontier/open-weight classification was added.
-- **Model pages:** the living release tracker and open-model snapshot were updated with the Nov 30 artifacts and their distinct roles/openness. No frontier-generalist ranking changed.
-- **Navigation:** updated `index.md`, both topic indexes, the wiki landing page, daily-variants rollup, and `log.md`.
-- **Logseq:** after wiki edits, the changed dated briefing, coverage audit, indexes, rollup, model pages, and root log were mirrored to both `/home/rich/wiki/ai-research/logseq-brain/pages/ai-research` and `/home/rich/logseq-brain/pages/ai-research`; exact bytes/SHA-256 are to be verified during the scoped sync step.
-- **GitHub:** the dated briefing was committed and pushed once before follow-up wiki updates. That push was verified: local and origin/master both resolved to `419328fe838d40b0f8744e3f23cf7d138ee45020`, and the raw briefing URL returned HTTP 200. Follow-up wiki changes require a second push and remote read-back before this audit is final.
-- **External publishing:** no email or public/Lumistorm post was created by this wiki-update run.
+- Updated the dated briefing, this coverage audit, root/topic indexes, wiki landing-page model note, recurring daily-family rollup, model release tracker, and open-model snapshot.
+- Added the Nov 30 canonical arXiv links to both selected paper summaries.
+- The scoped Logseq mirror set is the changed manifest copied to `/home/rich/wiki/ai-research/logseq-brain/pages/ai-research` and `/home/rich/logseq-brain/pages/ai-research`; unrelated mirror files were left untouched. The 12-file manifest was synchronized to both roots and all 24 source-to-mirror byte comparisons passed, with per-file SHA-256 checks.
+- **GitHub:** no commit or push was made. Rich’s review and explicit authorization are still required.
+
+## Lumistorm / WordPress verification
+
+- Secure settings were loaded from `/home/rich/.env`; credential values were not printed. `users/me?context=edit` returned HTTP 200. The existing `Daily AI Briefing` category was found as ID **5**. The stable slug query for `daily-ai-intelligence-2026-11-30` returned HTTP 200 with **0 posts**.
+- Both selected canonical paper-summary raw GitHub URLs returned HTTP 404 because the summaries are not yet present on the reviewed remote branch. GitHub wiki URLs redirected to the repository rather than resolving as summary pages.
+- Since the required public chain (briefing paper link → canonical summary → original arXiv page) does not yet pass, no WordPress REST write was attempted. There is no post ID/status to report; no live dated post URL or `/blog/` archive check was performed. Lumistorm publication remains **incomplete and held pending Rich’s review/GitHub sync**.
 
 ## Remaining limitations
 
-1. The coverage stops at 18:00 CST; later Nov 30 reporting is not included.
-2. The Neuron feed is stale after Nov 27 and the AI Universe Explorer page’s metadata is stale after May 22; direct Brave and primary-source searches supplied the current-day coverage.
-3. Exact-window arXiv requests returned no records, while the newest broad-category results observed were Nov 27 UTC; check again after index refresh.
-4. Mistral/Ai2 benchmark and evaluation claims are publisher-reported. Tencent’s release notice does not establish public weights or an open license.
+1. Page-level paper review and target-window arXiv discovery are incomplete; only the 2 confirmed Nov 30 CST keeps are included.
+2. The final-run direct Brave sweep was unavailable; the general search fallback is not equivalent provenance.
+3. Public GitHub paper-summary links remain HTTP 404 until reviewed GitHub sync is authorized; this blocks validating/publishing the public paper link chain.

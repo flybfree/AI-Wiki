@@ -5,6 +5,8 @@ tags: ['wiki']
 ---
 # Log
 
+## [2026-12-01 00:00 CST] finalize/briefing | finalized the Nov 30 CST AI-only local edition after reconciling the 18:00 interim with the complete local late-day captures and primary-source checks; added OpenAI/Netomi’s agentic storefront, the AgentKit/Evals shutdown date, IBM Granite document models, and two keep papers approved Nov 30 CST; normalized all kept-paper identities against prior daily briefings and verified both local summary→arXiv links; arXiv results stop Nov 28 UTC and page-level review remains incomplete; updated briefing, coverage audit, indexes, daily-family hub, model tracker/snapshot, and two canonical summaries; GitHub sync awaits Rich’s review and explicit authorization; authenticated WordPress and verified category 5/absent slug, but both public paper-summary targets return HTTP 404, so no post write was made and Lumistorm publication remains incomplete
+
 ## [2026-11-30 18:00 CST] interim/briefing | created the AI-only interim through 18:00 CST after a 45-query direct Brave sweep, company/newsroom checks, The Neuron Atom and AI Universe Explorer review, primary-source date checks, curation-database query, and 12 exact-window arXiv category/topic queries; synthesized Anthropic/OpenAI model-pacing proposals, Mistral Clipstral and Ai2 Olmicro releases, Google’s AI-training data control, Tencent Hy3D 3.6, and bounded reports of an AI-assisted historical identification and an unsubstantiated encryption scare; no Nov 30 paper keeps; updated dated briefing, coverage audit, model release tracker, open-model snapshot, navigation and family rollup; first briefing push was verified against origin before follow-up wiki updates
 
 ## [2026-11-30 00:00 CST] finalize/briefing | finalized the Nov 29 CST AI-only local edition after reading the complete dated local intake, The Neuron Atom feed, direct Brave-backed lab/incident/model searches, and primary/company sources; covered the FT-reported DeepMind recursive-self-improvement claim, separated Claude sabotage allegations from the inconclusive study and Anthropic’s disclosed model limits, and dated the LAUSD search-filter story to Nov 27; verified no qualifying Nov 29 foundation-model launch; full curation query returned 936 keep rows/925 normalized identities, 6 Nov 29 CST approvals and 0 earlier-briefing matches; resolved all six canonical summaries and added original arXiv links; arXiv exact-window sweep returned HTTP 429 across nine queries and local scout stops Nov 26; updated briefing, coverage audit, indexes, family rollup and this log; mirrors and final link chain verified locally; GitHub and Lumistorm await Rich’s review because public summary pages still lack the original-paper links; no commit/push or WordPress write
@@ -18100,3 +18102,35 @@ tags: ['wiki']
 ## [2026-11-29 21:34] stage-paper | 2026-11-25_20-39-14Z_AdvisingorConvincing_LanguageModelsCovertlySteerAd.md
 ## [2026-11-29 21:34] stage-paper | 2026-11-25_21-07-39Z_PleaseReachOut__EvaluatingLLMReferralstoProfession.md
 ## [2026-11-29 21:34] ingest | 2026-11-29_ElonMuskPubliclyLashesOut_ClaudeExposedforPoisonin.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_14-12-00Z_FromDenialtoDetour_HowRecoveryHintsEnableAuthoriza.md
+## [2026-11-30 21:43] stage-paper | 2026-11-26_12-32-13Z_Avatar_BasedConversationalAIAssistantsinEngineerin.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_15-59-35Z_Spontaneousreasoningreorderslanguagemodels_gainsfr.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_11-12-39Z_SharedKVHeads_SlidingWindows_andVocabularySize_Mea.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_10-31-43Z_RedundancyIsNotIndependence_MeasuringandDelayingOp.md
+## [2026-11-30 21:43] stage-paper | 2026-11-28_01-16-03Z_TheConscienceFallacy_HowAISafetyBuildstheAgentItFe.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_18-28-46Z_Argus_FromRasterized_CameraSelf_PlaytoReal_CameraD.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_22-09-00Z_DoYouFeelDizzy_ALanguageModelThatSensesItsOwnPreci.md
+## [2026-11-30 21:43] stage-paper | 2026-11-26_21-12-10Z_CoworkerBench_EvaluatingAIAgentsasCoworkersinaLivi.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_18-12-13Z_MonitoringActivationsforReal_TimeDetectionofCyberM.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_10-08-38Z_LLMAgentPerformanceonObfuscatedFinancialData.md
+## [2026-11-30 21:43] stage-paper | 2026-11-26_18-45-05Z_KEEP_DynamicExpertSparsificationforMixture_of_Expe.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_09-57-13Z_CoPlay_LearningWhentoSpeakandWhattoSayasGameCompan.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_15-58-56Z_KnowYourRole_TakeYourTurn_SociallyGroundedMulti_Pa.md
+## [2026-11-30 21:43] stage-paper | 2026-11-28_07-01-50Z_CanRAG_BasedQAStayNeutral_SelectiveAmplificationof.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_12-24-25Z_TowardsHuman_LikeInteraction_AStructuredPsychologi.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_18-59-57Z_MultiVerse_ATrustworthyTool_UseBenchmarkforReal_Wo.md
+## [2026-11-30 21:43] stage-paper | 2026-11-28_07-47-16Z_BFloat16WritebackFreezingMakesLLMUnlearningFragile.md
+## [2026-11-30 21:43] stage-paper | 2026-11-28_06-47-28Z_LaunderBench_AControlledDiagnosticofProvenanceUsea.md
+## [2026-11-30 21:43] stage-paper | 2026-11-28_01-46-43Z_Wait___whatwasIdoing_ACaseAnalysisofHowCompactionM.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_21-44-26Z_SteeringMultistakeholderNegotiationsTowardsaBalanc.md
+## [2026-11-30 21:43] stage-paper | 2026-11-28_02-40-14Z_ForResearchPurposeOnly___JailbreakingLargeLanguage.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_14-01-53Z_ComparingDialogueManagementStrategieswithaModularP.md
+## [2026-11-30 21:43] stage-paper | 2026-11-26_16-52-13Z_HarnessTaxforGUIAgents.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_20-49-18Z_LanguageModelsCanManufactureandScaleLoopedTransfor.md
+## [2026-11-30 21:43] stage-paper | 2026-11-26_18-55-06Z_ReinforcementBuilding_TowardSelf_ImprovingHarnesse.md
+## [2026-11-30 21:43] stage-paper | 2026-11-26_10-45-21Z_SudoBench_AContextualAuthorizationBenchmarkforLLMA.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_14-29-39Z_CodingAgentsAreZero_ShotCoordinators.md
+## [2026-11-30 21:43] stage-paper | 2026-11-28_01-42-14Z_Promptchangesthatraiseindividual_levelagreementinl.md
+## [2026-11-30 21:43] stage-paper | 2026-11-27_11-14-34Z_AntennaDesignataTurningPoint_Givinggeneral_purpose.md
+## [2026-11-30 21:43] ingest | 2026-11-30_AnthropicdelaysthetrainingofitslatestAImodeloversa.md
+## [2026-11-30 21:43] ingest | 2026-11-30_Netomiunlockstheagenticwebfortheenterprise.md

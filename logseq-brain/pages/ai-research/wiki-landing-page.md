@@ -34,7 +34,7 @@ Quick start: [README.md](README.md)
 ### Foundation Models & LLMs
 
 - [[concepts/llm-models/2026-07-10_LLMReleaseTracker.md|LLM Release Tracker]] — living model-release tracker
-- [[concepts/llm-models/OpenSourceModelsStateOfTheArt.md|Open-Source Models State of the Art — 2026-11-30]] — adds Ai2’s open Olmicro training suite and Mistral’s Clipstral multimodal embedding specialist
+- [[concepts/llm-models/OpenSourceModelsStateOfTheArt.md|Open-Source Models State of the Art — 2026-11-30]] — adds IBM Granite document models alongside Ai2’s Olmicro training suite and Mistral’s Clipstral multimodal embedding specialist
 - [[concepts/2026-07-27_FoundationModelsStateOfTheArt.md|Foundation Models State of the Art — 2026-08-27]] — frontier snapshot (includes Claude Opus 5 and GPT-5.6 Sol/Terra/Luna)
 - [[concepts/hermes-agent-guide.md|Fable 5 Integration Notes]] — practical usage guidance
 - [[concepts/llm-models/2026-06-10_LLMModelEvolution.md|LLM Model Evolution]] — background evolution view
