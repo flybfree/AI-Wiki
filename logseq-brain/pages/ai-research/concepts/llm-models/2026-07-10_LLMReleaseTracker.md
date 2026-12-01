@@ -27,7 +27,7 @@ This page is designed as an **update-first tracker**:
 
 ## Current Snapshot
 
-**Last reviewed**: 2026-11-23
+**Last reviewed**: 2026-11-30
 
 ### Current release verdict
 
@@ -35,6 +35,9 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 | Model | Current role | Signal |
 |---|---|---|
+| [**Olmicro**](https://allenai.org/blog/olmicro) | Five fully open base language models (275M–2.7B) for studying training and adapting small models | Nov 30 release; up to 64K context, hybrid architecture, training data/code and 1,707 intermediate checkpoints; not a frontier-scale assistant |
+| [**Mistral Multimodal Embed (Clipstral)**](https://mistral.ai/news/mistral-multimodal-embed/) | 1.2B open-weight image/video/multilingual-text embedding model for retrieval | Nov 30 release; Mistral says weights and inference code use Apache 2.0; specialist encoder, not a generative chat model; benchmark comparisons are publisher-reported |
+| **Tencent Hy3D 3.6** | Hosted native 3D asset-generation model for professional workflows | Nov 30 API/product release; Tencent reports geometry and PBR-texture gains in vendor-run blind evaluations; no downloadable weights or open license verified |
 | **GLM-5.4** | Z.ai’s new 750B Loop Transformer flagship for generalized coding and reasoning | Announced Nov 23; loops a shared block of 28 GLM-5 layers twice. Available in Z.ai products/Coding Plan; API is forthcoming. Z.ai plans weights after safety hardening, so this is **not yet an open-weight release**. Its 2T–3T-comparable capability claim is publisher-reported |
 | [**Sarvam-105B-1711**](https://huggingface.co/sarvamai/sarvam-105b-1711) | Apache-2.0 open-weight checkpoint of Sarvam’s existing 105B model for enterprise agents, voice, and Indic-language workloads | Announced Nov 22; 10.3B active, 160K context, 65GB NVFP4 checkpoint for a workstation-class GPU. Sarvam reports a 73.9 eight-benchmark average at $0.15/M blended; all comparisons are publisher-run |
 | **Gemini 4 Neon** | Closed-weight mid-tier frontier model for complex coding, knowledge work, science, and higher-frequency agent workflows | Google reports a 1M-token context, API pricing of $3/M input and $15/M output ($0.15/M cached), and #3 on Artificial Analysis Intelligence Index at xhigh; benchmarks and rollout are publisher-reported |
@@ -72,7 +75,8 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 - **Frontier capability now has distinct access tiers.** Anthropic says Fable 5.2 is broadly available while Mythos 5.2 is gated through cybersecurity and life-sciences verification programs.
 - **Agent execution has a dedicated low-cost tier.** Meta positions Muse Ember for repeated tool calls, coding subtasks, routing, and document work rather than as a general replacement for its highest-capability model.
 - **Benchmark comparisons are workload-specific.** Vendor and benchmark-publisher results should be tested against the buyer's own harness, tools, and success criteria.
-- **GLM-5.4 is the newest verified Nov 23 model announcement, but not an open-weight release.** Z.ai describes a 750B base with a shared 28-layer block run twice; model access is through Z.ai products/Coding Plan, the API is forthcoming, and weights are only promised after safety hardening. The 2T–3T-comparable capability claim and 30B comparison are publisher-reported. Sarvam-105B-1711 remains the newest verified downloadable open-weight checkpoint in this local-day window (Nov 22); no Nov 23 weights/license were verified.
+- **Nov 30 added open research/specialist artifacts, not a new frontier generalist.** Ai2’s Olmicro exposes a small-model training suite; Mistral’s Clipstral targets multimodal retrieval; Tencent Hy3D 3.6 is a hosted 3D-generation product without verified public weights. Keep their roles and openness distinct from frontier chat models.
+- **GLM-5.4 remains the newest verified general-purpose flagship announcement in the earlier Nov 23 wave, but not an open-weight release.** Z.ai describes a 750B base with a shared 28-layer block run twice; model access is through Z.ai products/Coding Plan, the API is forthcoming, and weights are only promised after safety hardening. The 2T–3T-comparable capability claim and 30B comparison are publisher-reported.
 - **GPT-6.2 Astra/Sol and Microsoft's seven-model Ignite wave remain the prior day's closed/hosted launches.** No same-day downloadable open-weight checkpoint and license were verified on Nov 18; do not count an API or product feature as an open-weight release.
 - **Qwen4-Max and Tencent Hy4 flash were hosted releases on Nov 16.** Tencent published Hy4 flash weights on Nov 17 CST under Tencent Hy License 1.0; the later full Hy4 weights release is tracked below as a Nov 19 CST event.
 - **Hy4 flash moved from hosted launch to downloadable weights on Nov 17 CST.** Tencent's 224B total / 12B active multimodal checkpoint uses the Tencent Hy License 1.0; its full 770B Hy4 weights followed late Nov 19 CST.
@@ -89,6 +93,13 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 - **No November 9 diffusion-language checkpoint was confirmed** in the targeted official-source check. Google's Gemini Diffusion remains described as an experimental demo, not a new dated release.
 
 ## Chronological Release Log
+
+### 2026-11-30 - open research, multimodal retrieval, and hosted 3D generation
+
+- **Sources**: [Ai2 — Olmicro](https://allenai.org/blog/olmicro) · [Mistral — Multimodal Embed / Clipstral](https://mistral.ai/news/mistral-multimodal-embed/) · [Tencent / PR Newswire — Hy3D 3.6](https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html)
+- **Models**: Olmicro (five 275M–2.7B base models); Clipstral (1.2B multimodal embedding model); Hy3D 3.6 (native 3D asset generation).
+- **Availability / openness**: Ai2 says it is releasing Olmicro models, training data, code, evaluations, and 1,707 intermediate checkpoints. Mistral says Clipstral weights and inference code are available under Apache 2.0. Tencent announced Hy3D 3.6 through its API and products; the cited release does not establish downloadable weights or an open license.
+- **Current take / follow-up**: These are research and task-specific releases, not new general-purpose frontier models. Independently reproduce the model vendors’ evaluation claims, test Clipstral retrieval on representative media, and verify exact model-card terms before deployment.
 
 ### 2026-11-23 - Z.ai GLM-5.4 Loop Transformer announcement
 

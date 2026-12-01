@@ -32,7 +32,7 @@ GitHub-friendly copy: [wiki-topic-index-github.md](wiki-topic-index-github.md)
 
 - [[concepts/2026-06-09_LLMsAndFoundationModelsHub.md|LLMs & Foundation Models Hub — Main]]
 - [[concepts/llm-models/2026-07-10_LLMReleaseTracker.md|LLM Release Tracker — Current Model Tracker]]
-- [[concepts/llm-models/OpenSourceModelsStateOfTheArt.md|Open-Source Models State of the Art — 2026-11-22]] — adds Sarvam-105B-1711 Apache-2.0 open-weight checkpoint for on-prem enterprise/Indic agents; vendor comparisons remain unverified independently
+- [[concepts/llm-models/OpenSourceModelsStateOfTheArt.md|Open-Source Models State of the Art — 2026-11-30]] — adds Ai2’s open Olmicro training suite and Mistral’s Clipstral multimodal embedding specialist; no new general-purpose frontier-weight release verified
 - [[concepts/2026-07-27_FoundationModelsStateOfTheArt.md|Foundation Models State of the Art — 2026-08-27]] — includes Claude Opus 5 and GPT-5.6 Sol/Terra/Luna
 - [[concepts/hermes-agent-guide.md|Fable 5 Integration Notes]]
 - [[concepts/llm-models/2026-06-10_LLMModelEvolution.md|LLM Model Evolution]]
@@ -87,6 +87,7 @@ GitHub-friendly copy: [wiki-topic-index-github.md](wiki-topic-index-github.md)
 
 ### Recent industry signal
 
+- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-30.md|Summary: Daily AI Intelligence Briefing — 2026-11-30]] — AI-only interim through 18:00 CST; Anthropic/OpenAI pacing proposals, Clipstral and Olmicro open releases, Google training-data control, and Tencent Hy3D 3.6; 0 Nov 30 paper keeps; arXiv exact-window queries found no records
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-29.md|Summary: Daily AI Intelligence Briefing — 2026-11-29]] — canonical full-day local final; DeepMind leader’s AI-assisted-development claim, unverified Claude sabotage allegations, school search controls; 6 approved research-paper carry-forwards; no verified target-day foundation release; arXiv discovery incomplete; public post awaits Rich’s GitHub review
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-28.md|Summary: Daily AI Intelligence Briefing — 2026-11-28]] — canonical full-day final; College Board breach investigation involving alleged AI tools, inconclusive agent-framing results and a reverted 60-minute result, disabled malicious GGUF repos, UK committee request for METR evidence; no verified new model launch or confirmed target-day paper keep; Brave unavailable, arXiv discovery incomplete; Lumistorm post #263 published/verified
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-27.md|Summary: Daily AI Intelligence Briefing — 2026-11-27]] — canonical full-day AI-only local final; KVAE-3.0 media tokenizers, Android Create My Widget user review, and 1 confirmed paper keep; no general-purpose model launch; arXiv and page-level review incomplete; Lumistorm held pending GitHub summary availability

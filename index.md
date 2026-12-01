@@ -9,7 +9,7 @@ tags: ['wiki']
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 > Content catalog for AI Intelligence.
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 ## Self Improving AI Loops
 - [[concepts/self-improving-ai-loops/2026-06-10_Self-Improving-AI-Loops.md|Self-Improving AI Loops]] — module overview and core concepts
 - [[concepts/self-improving-ai-loops/2026-06-10_Lesson1_ParadigmShift.md|Lesson 1: The Paradigm Shift — From Prompting to Loops]] — hierarchy of leverage, three failure modes, Ralph loops, inner/outer loop
@@ -96,6 +96,7 @@ tags: ['wiki']
 - [[entities/article/2026-11-19_HowOpenAI_sPerformanceFactorykeepsChatGPTfast_summary.md|Summary: How OpenAI’s Performance Factory keeps ChatGPT fast]] — production agent workflow, adversarial checks, human deployment review, and outcome verification
 
 ## Concepts
+- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-30.md|Summary: Daily AI Intelligence Briefing — 2026-11-30]] — AI-only interim through 18:00 CST; Anthropic/OpenAI pacing proposals, Clipstral and Olmicro open releases, Google training-data control, and Tencent Hy3D 3.6; 0 Nov 30 paper keeps; exact-window arXiv queries found no records
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-29.md|Summary: Daily AI Intelligence Briefing — 2026-11-29]] — canonical full-day AI-only local final; FT-reported DeepMind recursive self-improvement claim, Claude sabotage allegations distinguished from evidence, and the LAUSD search-filter story dated Nov 27; 6 newly approved paper summaries; no verified Nov 29 foundation-model release; arXiv API rate-limited/stale; Lumistorm blocked pending Rich’s GitHub review
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-28.md|Summary: Daily AI Intelligence Briefing — 2026-11-28]] — canonical full-day final; College Board reports a breach involving alleged AI tools; Claude task-framing study has inconclusive final kernel rerun and a reverted 60-minute result; five malicious GGUF repos disabled; UK committee requests unredacted METR evidence; 0 confirmed target-day keeps; Brave unavailable and arXiv discovery incomplete; [Lumistorm post #263](https://lumistorm.net/daily-ai-intelligence-2026-11-28/) published/verified
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-11-27.md|Summary: Daily AI Intelligence Briefing — 2026-11-27]] — canonical full-day AI-only local final; KVAE-3.0 media tokenizers and an Android Create My Widget review; 1 confirmed Nov 27 keep/1 summary link; no general-purpose model launch verified; arXiv and page-level review incomplete; Lumistorm held pending GitHub paper-summary availability

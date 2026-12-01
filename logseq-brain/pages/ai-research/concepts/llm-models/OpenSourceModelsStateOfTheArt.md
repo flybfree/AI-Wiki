@@ -1,15 +1,15 @@
 ---
-title: "Open-Source Models State of the Art — 2026-11-23"
-date: 2026-11-23
+title: "Open-Source Models State of the Art — 2026-11-30"
+date: 2026-11-30
 status: draft
-tags: ["wiki", "open-source-models", "foundation-models", "state-of-the-art", "local-use", "gguf", "quantization", "2026-11-23"]
+tags: ["wiki", "open-source-models", "foundation-models", "state-of-the-art", "local-use", "gguf", "quantization", "2026-11-30"]
 ---
 
-# Open-Source Models State of the Art — 2026-11-23
+# Open-Source Models State of the Art — 2026-11-30
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 
-This page tracks the current open-weight frontier and the models most relevant for local deployment. The snapshot is refreshed through 2026-11-23. Sarvam-105B-1711 remains the newest verified downloadable checkpoint in the local-day inventory: an Apache-2.0 post-trained version of Sarvam's existing 105B model whose 65GB NVFP4 weights target one workstation-class GPU, not a ≤32GB local setup. Z.ai announced GLM-5.4 today but has not published its promised weights or license, so it is tracked as a staged/proprietary announcement rather than listed as open weight. The page distinguishes open-source artifacts, open weights under model-specific terms, and proprietary models; sparse activation reduces compute per token but does not erase total-weight storage requirements.
+This page tracks the current open-weight frontier and the models most relevant for local deployment. The snapshot is refreshed through 2026-11-30. The newest verified open releases in this update are Ai2’s Olmicro small-model training suite and Mistral’s Clipstral multimodal embedding specialist; neither is a new frontier-scale general-purpose model. Sarvam-105B-1711 remains the latest verified downloadable large checkpoint in the previously tracked November 22 inventory. Z.ai’s GLM-5.4 remains a staged/proprietary announcement until weights and terms are published. This page distinguishes open-source artifacts, open weights under model-specific terms, and proprietary models; sparse activation reduces compute per token but does not erase total-weight storage requirements.
 
 ## Semantic links
 - [Foundation Models State of the Art — 2026-08-27](https://github.com/flybfree/AI-Wiki/blob/master/concepts/2026-07-27_FoundationModelsStateOfTheArt.md) — 5 title terms overlap, shared tags: foundationmodels, stateoftheart, wiki, 5 topic terms overlap
@@ -27,6 +27,8 @@ Open-weight model progress spans three practical tracks:
 The practical question is no longer just “what is the strongest open model?” It is also “what model can I run locally, tune for my tasks, and keep updated as the ecosystem moves?”
 
 **Staged release watch:** [Z.ai’s GLM-5.4](https://z.ai/blog/glm-5.4) is a 750B Loop Transformer announcement, not a current open-weight checkpoint. Z.ai says weights will follow safety hardening, without a release date or license. Do not add it to downloadable/open-weight rankings until the files and terms are published. See the [Nov 23 briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-23.md) and [release tracker](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/2026-07-10_LLMReleaseTracker.md).
+
+**Nov 30 additions:** [Olmicro](https://allenai.org/blog/olmicro) is a fully open five-model base-LM suite (275M–2.7B) with training artifacts for research; [Clipstral](https://mistral.ai/news/mistral-multimodal-embed/) is an Apache-2.0 multimodal embedding model for image/video/text retrieval, not a generative assistant. Neither changes the frontier-generalist ranking. See the [Nov 30 daily briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-30.md).
 
 ## Two-tier local model reference table
 
@@ -55,6 +57,7 @@ This table is a discovery-oriented shortlist, not a catalog limited to models al
 | [Nemotron 3.5 ASR Streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) | Open-weight, OpenMDW-1.1 | 600M checkpoint; package/runtime varies | Streaming speech recognition across 40 language-locales, with adjustable chunk sizes | Small specialist for low-latency speech; not a general chat model |
 | [DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) | Open-weight | 18–22 GB | Math, coding, deep reasoning, analysis | Reasoning-focused comparison candidate |
 | [OLMo 2 32B](https://huggingface.co/allenai/OLMo-2-0325-32B) | More fully open, Apache 2.0 | 18–22 GB | General text generation, research, fine-tuning | Best transparency-oriented option in this size range |
+| [Olmicro family](https://huggingface.co/collections/allenai/olmicro) | Ai2 describes the models and training artifacts as fully open | 275M–2.7B; package depends on checkpoint/runtime | Five hybrid base LMs, up to 64K context; training data, code, evaluation, and 1,707 intermediate checkpoints | Small-scale training and reproducibility research; not a frontier chat model |
 | [Ministral 3 8B/14B](https://huggingface.co/mistralai) | Open-weight | 5–11 GB | Fast assistants, multilingual work, reasoning variants | Low-memory and high-concurrency candidates |
 | [Qwen3-Coder 30B class](https://huggingface.co/Qwen) | Open-weight | 16–22 GB | Code generation, repository understanding, tool use | Specialized coding-agent discovery path |
 
@@ -88,6 +91,14 @@ These models return typed choices, scores, probabilities, or located spans inste
 |---|---|---|---|
 | [Perplexity Decider v1.3](https://www.perplexity.ai/hub/blog/perplexity-decider) / [Decider Flash v1.3](https://www.perplexity.ai/hub/blog/perplexity-decider) | Perplexity says downloadable Hugging Face weights under Apache terms, plus OpenRouter and Decisions API | Probability-bearing text/vision decisions; v1.3 adds instructed span location for extraction tasks | Perplexity-reported evaluation only; calibrate thresholds on representative data and measure false-positive/negative costs |
 | [SpeakLeash Bielik-One 11B v3.1-r1](https://huggingface.co/speakleash/Bielik-One-11B-v3.1-r1) and [adapter](https://huggingface.co/speakleash/Bielik-One-11B-v3.1-r1-Adapter) | Apache-2.0 model cards; 4B, 7B, and 11B variants with merged weights and adapters | Structured decisions and probabilities for classification and assessment workflows | Release date Nov 12 per SpeakLeash schedule; use the exact model card/runtime and independently check calibration |
+
+### Specialized multimodal embedding models
+
+These models create vectors for retrieval, classification, and clustering rather than generating chat responses.
+
+| Model | Availability and license | Role | Evaluation note |
+|---|---|---|---|
+| [Mistral Multimodal Embed (Clipstral)](https://huggingface.co/mistralai/Mistral-Multimodal-Embed) | Mistral says weights and inference code are available under Apache 2.0 | 1.2B image, video, and multilingual-text embedding model for shared-space retrieval | Mistral’s comparisons are publisher-reported; test on the target collection, resolution, languages, and latency budget |
 
 ### Capability-oriented shortlist
 
