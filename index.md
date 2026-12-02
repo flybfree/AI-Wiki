@@ -3480,3 +3480,6 @@ tags: ['wiki']
 - [[2026-11-29_ElonMuskPubliclyLashesOut_ClaudeExposedforPoisonin.md]] : Elon Musk Publicly Lashes Out: Claude Exposed for Poisoning AI Scientific Research - 36氪
 - [[2026-11-30_AnthropicdelaysthetrainingofitslatestAImodeloversa.md]] : Anthropic delays the training of its latest AI model over safety concerns | PBS News
 - [[2026-11-30_Netomiunlockstheagenticwebfortheenterprise.md]] : Netomi unlocks the agentic web for the enterprise
+- [[2026-12-01_AnthropicCEOcallsforlimitsonAIdevelopmentasCongres.md]] : Anthropic CEO calls for limits on AI development as Congress weighs new regulations
+- [[2026-12-01_OpenAIandAWSexpandpartnershipatre_Invent.md]] : OpenAI and AWS expand partnership at re:Invent
+- [[2026-12-01_GooglewillallowyoutooptoutofAItrainingwithoutlosin.md]] : Google will allow you to opt out of AI training without losing your search history

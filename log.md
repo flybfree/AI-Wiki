@@ -18136,3 +18136,6 @@ tags: ['wiki']
 ## [2026-11-30 21:43] stage-paper | 2026-11-27_11-14-34Z_AntennaDesignataTurningPoint_Givinggeneral_purpose.md
 ## [2026-11-30 21:43] ingest | 2026-11-30_AnthropicdelaysthetrainingofitslatestAImodeloversa.md
 ## [2026-11-30 21:43] ingest | 2026-11-30_Netomiunlockstheagenticwebfortheenterprise.md
+## [2026-12-01 21:05] ingest | 2026-12-01_AnthropicCEOcallsforlimitsonAIdevelopmentasCongres.md
+## [2026-12-01 21:05] ingest | 2026-12-01_OpenAIandAWSexpandpartnershipatre_Invent.md
+## [2026-12-01 21:05] ingest | 2026-12-01_GooglewillallowyoutooptoutofAItrainingwithoutlosin.md
