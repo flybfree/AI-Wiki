@@ -37,7 +37,7 @@
 
 ## Publication and push verification
 
-- GitHub: `bash /home/rich/.hermes/scripts/wiki_git_push.sh` ran from `/home/rich/wiki/ai-research` and exited 0 on its first pass, committing **36 files** as `e5b72433dd946a25f57ef7a9ec4262f95450e987` and pushing `master` to `origin`. `git ls-remote` returned the same remote SHA; the recursive GitHub tree returned HTTP 200 without truncation and contained the new briefing, audit, model trackers and indexes; the briefing, audit and all eight canonical paper-summary raw URLs returned HTTP 200. This audit/log verification follow-up is being pushed separately; final follow-up push status is reported in the job result.
+- GitHub: `bash /home/rich/.hermes/scripts/wiki_git_push.sh` ran from `/home/rich/wiki/ai-research` and exited 0 on its first pass, committing **36 files** as `e5b72433dd946a25f57ef7a9ec4262f95450e987` and pushing `master` to `origin`. `git ls-remote` returned the same remote SHA; the recursive GitHub tree returned HTTP 200 without truncation and contained the new briefing, audit, model trackers and indexes; the briefing, audit and all eight canonical paper-summary raw URLs returned HTTP 200. The audit/work-log follow-up push also completed; its final commit and remote verification are recorded in the job output.
 - Lumistorm: no WordPress write was part of this wiki-update run. This interim file is the canonical local briefing; no live post or same-day publication is claimed.
 
 ## Limits
