@@ -27,7 +27,7 @@ This page is designed as an **update-first tracker**:
 
 ## Current Snapshot
 
-**Last reviewed**: 2026-11-30
+**Last reviewed**: 2026-12-01
 
 ### Current release verdict
 
@@ -35,6 +35,10 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 | Model | Current role | Signal |
 |---|---|---|
+| [**Amazon Ergo**](https://www.aboutamazon.com/amazon-ergo) | Amazon’s first internally developed open-weight agent/coding model | Dec 1 launch; 1.1T total / 55B active parameters; custom Amazon license, not Apache/MIT; Bedrock speed and benchmark claims are publisher-reported, and the largest checkpoint is server-scale |
+| [**NVIDIA open-model wave**](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx) · [CodonFM 5B weights](https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1) · [Alpamayo 2 Edge card](https://huggingface.co/nvidia/Alpamayo2-Edge) | Open models span decision support, biology, robotics and physical AI | Dec 1 announcement: CodonFM 5B newly available (weights use NVIDIA Open Model License; code Apache 2.0); Alpamayo 2 Edge is re-highlighted but its HF card dates weights to Nov 10 (OpenMDW-1.1); Nemotron 3.5 Decision planned mid-Dec; Nemotron 4 Super expected early 2027 |
+| [**Google DeepMind CellGemma**](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) | Open biological foundation model for predicting cell responses to treatments | Dec 1 release under Apache 2.0; research model, not a chat assistant or clinical tool; reported lab validation is in cell lines |
+| **OpenAI Daybreak models on Amazon Bedrock** | New AWS access channel for GPT-6 Cyber, GPT-6 Sol and GPT-6 Luna | Dec 1 integration for eligible Daybreak customers; models predate this announcement, and access is gated rather than a new model release |
 | [**IBM Granite document models**](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work) | Four Apache-2.0 models across document conversion, visual extraction, and retrieval | Nov 30 release: Docling V2 500M/2B, Granite Vision 5.0 4B, and Embedding 748M Vision R2; IBM’s accuracy/speed results are publisher-reported |
 | [**Olmicro**](https://allenai.org/blog/olmicro) | Five fully open base language models (275M–2.7B) for studying training and adapting small models | Nov 30 release; up to 64K context, hybrid architecture, training data/code and 1,707 intermediate checkpoints; not a frontier-scale assistant |
 | [**Mistral Multimodal Embed (Clipstral)**](https://mistral.ai/news/mistral-multimodal-embed/) | 1.2B open-weight image/video/multilingual-text embedding model for retrieval | Nov 30 release; Mistral says weights and inference code use Apache 2.0; specialist encoder, not a generative chat model; benchmark comparisons are publisher-reported |
@@ -73,6 +77,7 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 ### Current read
 
+- **Dec 1 is a deployment-stack and open-release day, not a new closed-frontier general-model day.** Amazon’s Ergo pairs open weights with AWS inference; AWS Greenlight adds an external rule-enforcement layer; OpenAI’s new Bedrock placement is a distribution change; and CellGemma/NVIDIA releases are specialist or staged models. Attribute vendor performance claims and verify actual checkpoint/license status.
 - **Frontier capability now has distinct access tiers.** Anthropic says Fable 5.2 is broadly available while Mythos 5.2 is gated through cybersecurity and life-sciences verification programs.
 - **Agent execution has a dedicated low-cost tier.** Meta positions Muse Ember for repeated tool calls, coding subtasks, routing, and document work rather than as a general replacement for its highest-capability model.
 - **Benchmark comparisons are workload-specific.** Vendor and benchmark-publisher results should be tested against the buyer's own harness, tools, and success criteria.
@@ -94,6 +99,13 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 - **No November 9 diffusion-language checkpoint was confirmed** in the targeted official-source check. Google's Gemini Diffusion remains described as an experimental demo, not a new dated release.
 
 ## Chronological Release Log
+
+### 2026-12-01 - open-weight agents, agent controls, science and cyber distribution
+
+- **Sources**: [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) · [AWS agent and inference announcements](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/) · [AWS Greenlight preview](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/) · [OpenAI and AWS at re:Invent](https://openai.com/index/openai-aws-reinvent-2026/) · [Google DeepMind CellGemma](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) · [NVIDIA open models](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx)
+- **Models and status**: Amazon Ergo (1.1T total / 55B active open-weight model); CellGemma (open biology model, Apache 2.0); NVIDIA CodonFM 5B (newly available), Alpamayo 2 Edge (re-highlighted Dec 1; Hugging Face dates its release Nov 10), Nemotron 3.5 Decision (planned mid-Dec), and Nemotron 4 Super (announced for early 2027); OpenAI GPT-6 Cyber/Sol/Luna (existing models newly available to eligible Bedrock Daybreak customers).
+- **Why it matters**: The market is competing on deployment control and economics as well as model quality: downloadable weights, specialized science/coding models, cloud access, hardware-optimized inference, and policy enforcement outside the model are arriving together.
+- **Current take / follow-up**: Amazon’s benchmark/speed claims and NVIDIA’s model claims are publisher-reported. Ergo uses a custom license and is not a small local checkpoint. AWS Greenlight is a preview whose guarantees apply to actions routed through its enforcement path. CellGemma’s evidence is a lab result in cell lines, not a clinical outcome. Verify model cards, checkpoint availability, licenses and independent task-level results.
 
 ### 2026-11-30 - open research, multimodal retrieval, and hosted 3D generation
 

@@ -1,4 +1,5 @@
 # Summary: 2026-11-26_16-52-13Z_HarnessTaxforGUIAgents.md
+**Original paper:** [arXiv:2611.36377v1](https://arxiv.org/abs/2611.36377v1)
 Saved: 2026-11-30 21:44
 Source: 2026-11-26_16-52-13Z_HarnessTaxforGUIAgents.md
 Model: None

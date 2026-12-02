@@ -1,4 +1,5 @@
 # Summary: 2026-11-26_04-44-55Z_FunctionalSelvesandAIWelfare_MultipleRealization_C.md
+**Original paper:** [arXiv:2611.35539v1](https://arxiv.org/abs/2611.35539v1)
 Saved: 2026-11-29 21:36
 Source: 2026-11-26_04-44-55Z_FunctionalSelvesandAIWelfare_MultipleRealization_C.md
 Model: None

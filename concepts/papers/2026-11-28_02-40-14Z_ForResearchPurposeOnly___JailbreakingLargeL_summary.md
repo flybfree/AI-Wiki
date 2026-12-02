@@ -1,4 +1,5 @@
 # Summary: 2026-11-28_02-40-14Z_ForResearchPurposeOnly___JailbreakingLargeLanguage.md
+**Original paper:** [arXiv:2611.38450v1](https://arxiv.org/abs/2611.38450v1)
 Saved: 2026-11-30 21:49
 Source: 2026-11-28_02-40-14Z_ForResearchPurposeOnly___JailbreakingLargeLanguage.md
 Model: None

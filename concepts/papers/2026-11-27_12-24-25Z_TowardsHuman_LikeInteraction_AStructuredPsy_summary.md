@@ -1,4 +1,5 @@
 # Summary: 2026-11-27_12-24-25Z_TowardsHuman_LikeInteraction_AStructuredPsychologi.md
+**Original paper:** [arXiv:2611.37352v1](https://arxiv.org/abs/2611.37352v1)
 Saved: 2026-11-30 21:46
 Source: 2026-11-27_12-24-25Z_TowardsHuman_LikeInteraction_AStructuredPsychologi.md
 Model: None

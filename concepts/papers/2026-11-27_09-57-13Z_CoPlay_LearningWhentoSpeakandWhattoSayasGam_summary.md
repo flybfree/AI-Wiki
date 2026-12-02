@@ -1,4 +1,5 @@
 # Summary: 2026-11-27_09-57-13Z_CoPlay_LearningWhentoSpeakandWhattoSayasGameCompan.md
+**Original paper:** [arXiv:2611.37162v1](https://arxiv.org/abs/2611.37162v1)
 Saved: 2026-11-30 21:45
 Source: 2026-11-27_09-57-13Z_CoPlay_LearningWhentoSpeakandWhattoSayasGameCompan.md
 Model: None

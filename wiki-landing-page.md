@@ -1,6 +1,6 @@
 ---
 title: AI Research Wiki — Landing Page
-date: 2026-06-09
+date: 2026-12-01
 status: draft
 tags: [wiki, landing-page, ai-research, navigation]
 ---
@@ -34,7 +34,7 @@ Quick start: [README.md](README.md)
 ### Foundation Models & LLMs
 
 - [[concepts/llm-models/2026-07-10_LLMReleaseTracker.md|LLM Release Tracker]] — living model-release tracker
-- [[concepts/llm-models/OpenSourceModelsStateOfTheArt.md|Open-Source Models State of the Art — 2026-11-30]] — adds IBM Granite document models alongside Ai2’s Olmicro training suite and Mistral’s Clipstral multimodal embedding specialist
+- [[concepts/llm-models/OpenSourceModelsStateOfTheArt.md|Open-Source Models State of the Art — 2026-12-01]] — adds Amazon Ergo, CellGemma and NVIDIA open-model releases with availability and license distinctions
 - [[concepts/2026-07-27_FoundationModelsStateOfTheArt.md|Foundation Models State of the Art — 2026-08-27]] — frontier snapshot (includes Claude Opus 5 and GPT-5.6 Sol/Terra/Luna)
 - [[concepts/hermes-agent-guide.md|Fable 5 Integration Notes]] — practical usage guidance
 - [[concepts/llm-models/2026-06-10_LLMModelEvolution.md|LLM Model Evolution]] — background evolution view
@@ -60,6 +60,7 @@ Quick start: [README.md](README.md)
 
 ### AI Industry & Trends
 
+- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-01.md|Summary: Daily AI Intelligence Briefing — 2026-12-01]] — interim through 18:00 CST; AI-only model, agent-control, science, evaluation, and research coverage
 - AI Industry Trends
 - AI Updates Today (July 2026): Latest AI Model Releases
 - Repowise: Codebase Intelligence for AI Agents
@@ -101,9 +102,9 @@ Quick start: [README.md](README.md)
 
 ## Recent Activity
 
-- Last sync: 2026-06-09
+- Last sync: 2026-12-01
 - Total pages: 1,011 (Logseq) / 1,478 (Wiki)
-- New articles this week: 0
+- Latest daily briefing: Dec 1 interim through 18:00 CST
 
 ## Related Pages
 

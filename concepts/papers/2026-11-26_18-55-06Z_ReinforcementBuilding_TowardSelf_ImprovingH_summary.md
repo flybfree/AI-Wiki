@@ -1,4 +1,5 @@
 # Summary: 2026-11-26_18-55-06Z_ReinforcementBuilding_TowardSelf_ImprovingHarnesse.md
+**Original paper:** [arXiv:2611.36559v1](https://arxiv.org/abs/2611.36559v1)
 Saved: 2026-11-30 21:45
 Source: 2026-11-26_18-55-06Z_ReinforcementBuilding_TowardSelf_ImprovingHarnesse.md
 Model: None

@@ -1,4 +1,5 @@
 # Summary: 2026-11-25_20-39-14Z_AdvisingorConvincing_LanguageModelsCovertlySteerAd.md
+**Original paper:** [arXiv:2611.35203v1](https://arxiv.org/abs/2611.35203v1)
 Saved: 2026-11-29 21:35
 Source: 2026-11-25_20-39-14Z_AdvisingorConvincing_LanguageModelsCovertlySteerAd.md
 Model: None

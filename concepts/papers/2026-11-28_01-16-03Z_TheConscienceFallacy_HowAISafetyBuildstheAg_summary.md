@@ -1,4 +1,5 @@
 # Summary: 2026-11-28_01-16-03Z_TheConscienceFallacy_HowAISafetyBuildstheAgentItFe.md
+**Original paper:** [arXiv:2611.38407v1](https://arxiv.org/abs/2611.38407v1)
 Saved: 2026-11-30 21:48
 Source: 2026-11-28_01-16-03Z_TheConscienceFallacy_HowAISafetyBuildstheAgentItFe.md
 Model: None

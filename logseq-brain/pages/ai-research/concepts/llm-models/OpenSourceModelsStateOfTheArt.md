@@ -1,15 +1,15 @@
 ---
-title: "Open-Source Models State of the Art — 2026-11-30"
-date: 2026-11-30
+title: "Open-Source Models State of the Art — 2026-12-01"
+date: 2026-12-01
 status: draft
-tags: ["wiki", "open-source-models", "foundation-models", "state-of-the-art", "local-use", "gguf", "quantization", "2026-11-30"]
+tags: ["wiki", "open-source-models", "foundation-models", "state-of-the-art", "local-use", "gguf", "quantization", "2026-12-01"]
 ---
 
-# Open-Source Models State of the Art — 2026-11-30
+# Open-Source Models State of the Art — 2026-12-01
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 
-This page tracks the current open-weight frontier and the models most relevant for local deployment. The snapshot is refreshed through 2026-11-30. The newest verified open releases in this update include IBM’s Granite document-intelligence family, Ai2’s Olmicro small-model training suite, and Mistral’s Clipstral multimodal embedding specialist; none is a new frontier-scale general-purpose model. Sarvam-105B-1711 remains the latest verified downloadable large checkpoint in the previously tracked November 22 inventory. Z.ai’s GLM-5.4 remains a staged/proprietary announcement until weights and terms are published. This page distinguishes open-source artifacts, open weights under model-specific terms, and proprietary models; sparse activation reduces compute per token but does not erase total-weight storage requirements.
+This page tracks the current open-weight frontier and the models most relevant for local deployment. The snapshot is refreshed through 2026-12-01. Amazon Ergo is the newest verified open-weight generalist: a 1.1T-total/55B-active agent and coding model with downloadable weights under Amazon’s custom license. CellGemma adds an open biology specialist, while NVIDIA announced new specialist and physical-AI models at different availability stages. These do not all belong in one general-chat ranking. This page distinguishes open-source artifacts, open weights under model-specific terms, and proprietary models; sparse activation reduces compute per token but does not erase total-weight storage requirements.
 
 ## Semantic links
 - [Foundation Models State of the Art — 2026-08-27](https://github.com/flybfree/AI-Wiki/blob/master/concepts/2026-07-27_FoundationModelsStateOfTheArt.md) — 5 title terms overlap, shared tags: foundationmodels, stateoftheart, wiki, 5 topic terms overlap
@@ -29,6 +29,8 @@ The practical question is no longer just “what is the strongest open model?”
 **Staged release watch:** [Z.ai’s GLM-5.4](https://z.ai/blog/glm-5.4) is a 750B Loop Transformer announcement, not a current open-weight checkpoint. Z.ai says weights will follow safety hardening, without a release date or license. Do not add it to downloadable/open-weight rankings until the files and terms are published. See the [Nov 23 briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-23.md) and [release tracker](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/2026-07-10_LLMReleaseTracker.md).
 
 **Nov 30 additions:** [IBM’s Granite document models](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work) cover structured page conversion, visual extraction, and retrieval under Apache 2.0; [Olmicro](https://allenai.org/blog/olmicro) is a fully open five-model base-LM suite (275M–2.7B) with training artifacts; [Clipstral](https://mistral.ai/news/mistral-multimodal-embed/) is an Apache-2.0 multimodal embedding model for image/video/text retrieval, not a generative assistant. None changes the frontier-generalist ranking. See the [Nov 30 daily briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-30.md).
+
+**Dec 1 additions:** [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) is an open-weight, 1.1T-total/55B-active model for coding and agent workflows. Its custom license permits broad use and redistribution subject to its terms; it is not Apache/MIT, and the 1.1T stored model is server-scale despite sparse activation. Google DeepMind’s [CellGemma](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) is an Apache-2.0 biology model for predicting cellular responses, not a chat model. NVIDIA’s [CodonFM 5B](https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1) is newly available; its weights use NVIDIA’s Open Model License while code is Apache 2.0. The [Alpamayo 2 Edge](https://huggingface.co/nvidia/Alpamayo2-Edge) card lists OpenMDW-1.1 for weights and dates that release Nov 10, so its Dec 1 mention is not a new checkpoint. See the [Dec 1 interim briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-01.md).
 
 ## Two-tier local model reference table
 
@@ -65,6 +67,7 @@ This table is a discovery-oriented shortlist, not a catalog limited to models al
 
 | Model | Openness | Approx. 4-bit memory / package | Capability profile | Discovery value |
 |---|---|---:|---|---|
+| [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | Open weights, Amazon Ergo Open-Weights License | Server-scale; 1.1T total / 55B active | Agentic coding and enterprise work; Bedrock inference optimized for Trainium | Important new open-weight generalist; do not confuse active parameters with storage size or custom terms with Apache/MIT |
 | [Llama 3.1 70B](https://huggingface.co/meta-llama/Llama-3.1-70B) | Open-weight, Meta license | 40–50 GB | General reasoning, coding, RAG, multilingual work | Mature large-model ecosystem |
 | [Qwen2.5-72B](https://huggingface.co/Qwen/Qwen2.5-72B-Instruct) | Open-weight | 40–50 GB | General chat, coding, multilingual reasoning | Large dense comparison baseline |
 | [Mistral Small 4 119B A6B](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) | Open-source-style, Apache 2.0 | 65–75 GB | Reasoning, coding, vision, tools, 256K context | Large MoE with relatively low active compute |
@@ -99,6 +102,24 @@ These models create vectors for retrieval, classification, and clustering rather
 | Model | Availability and license | Role | Evaluation note |
 |---|---|---|---|
 | [Mistral Multimodal Embed (Clipstral)](https://huggingface.co/mistralai/Mistral-Multimodal-Embed) | Mistral says weights and inference code are available under Apache 2.0 | 1.2B image, video, and multilingual-text embedding model for shared-space retrieval | Mistral’s comparisons are publisher-reported; test on the target collection, resolution, languages, and latency budget |
+
+## Open biological foundation models
+
+These models predict biological states or treatment responses; they are research tools, not general-purpose chat models or clinical decision systems.
+
+| Model | Availability and license | Role | Evidence boundary |
+|---|---|---|---|
+| [Google DeepMind CellGemma](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) · [weights](https://huggingface.co/google/cellgemma-e4b) | DeepMind says Apache 2.0; model/report linked from the announcement | Predicts gene-expression changes after candidate drugs, cytokines, CRISPR edits, and treatments | DeepMind and academic partners report lab validation in thyroid-cancer cell lines; not clinical evidence; predictions require laboratory validation |
+
+| [NVIDIA CodonFM 5B](https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1) / [CDWT variant](https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1) | Weights under NVIDIA Open Model License; code under Apache 2.0 | Codon-resolution RNA model for sequence/expression and variant-analysis tasks; 5B parameters | NVIDIA-reported model-card results; full-precision weights alone require about 19.4 GB, so plan for accelerator memory |
+
+## Open physical-AI models
+
+These open-weight models produce embodied actions or trajectories rather than text-only responses.
+
+| Model | Availability and license | Role | Evidence boundary |
+|---|---|---|---|
+| [NVIDIA Alpamayo 2 Edge](https://huggingface.co/nvidia/Alpamayo2-Edge) | Weights under OpenMDW-1.1; source code Apache 2.0 | 2.45B-backbone vision-language-action model for navigation-conditioned driving reasoning and trajectory prediction | Hugging Face dates the checkpoint to Nov 10, 2026; the Dec 1 NVIDIA announcement re-highlights it rather than establishing a new release |
 
 ### Capability-oriented shortlist
 
@@ -207,6 +228,7 @@ Google's [Gemma release log](https://ai.google.dev/gemma/docs/releases) lists **
 
 | Model | Why it matters | Main caveat |
 |---|---|---|
+| [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | 1.1T-total/55B-active open-weight agent/coding generalist; Amazon positions it around speed, cost and enterprise self-hosting | Custom license, very large full checkpoint, and benchmark/inference claims are publisher-reported; not a compact local model |
 | [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Compact dense multimodal model with long context, controllable reasoning, and strong coding/agent results | Vendor-reported benchmarks; dense local inference can be bandwidth- and latency-bound |
 | [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Experimental sparse, multimodal long-context architecture preview; 6B active parameters | Large total model and Qwen Community License; not a consumer-local checkpoint |
 | [Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Balanced multimodal + agentic coding model with a strong open-weight footprint | Heavier deployment than compact local specialists |
@@ -307,6 +329,8 @@ These discussion notes are retained from earlier 2026 research passes; they are 
 - Ornith-1.5 shifts the open-weight discussion from self-scaffolding to broader self-improvement: the task generator, agent scaffold, and solution rollouts are optimized together. Its 35B-A3B checkpoint is the deployment-friendly member, while the 397B model is a frontier-scale coding-agent benchmark contender.[3][4]
 
 ## Progress log
+
+- **2026-12-01** — Added Amazon Ergo as a new server-scale open-weight generalist with a custom license; added CellGemma as an Apache-2.0 biology specialist with lab evidence bounded to cell lines; and recorded NVIDIA’s model wave with per-release availability distinctions. OpenAI’s Daybreak-on-Bedrock update is tracked as distribution/access, not a new model launch. Updated the interim daily briefing and release tracker.
 
 - **2026-11-23** — Added a staged-release note for Z.ai’s GLM-5.4 Loop Transformer. Z.ai announced a 750B base with a shared 28-layer block run twice, but downloadable weights and license terms are not available; do not count it as open weight until they are published. The latest verified downloadable checkpoint remains Sarvam-105B-1711 from Nov 22.
 - **2026-11-20** — Added Inkling 2 Mini as an Apache-2.0, downloadable local multimodal model; added Ayb 0.5 as a language-specific open-weight family with CC BY-NC 4.0 terms on the Ayb-0.5-9B card. Recorded Tencent Hy4's weights as a late-November-19-CST open-heavyweight release under Tencent Hy License 1.0, not as a November 20 local-day release. Verified official release/model cards and kept vendor evaluations attributed.
