@@ -33,11 +33,11 @@
 - Updated the Dec 1 18:00 CST interim briefing, this coverage audit, the local and GitHub-facing topic indexes, and the wiki landing page.
 - Added the original arXiv URL to each of the eight approved paper summaries.
 - Updated the release tracker and open-model snapshot, root/topic indexes, daily-family rollup, and work log to reflect the new edition and model releases.
-- Scoped Logseq synchronization is required for the changed-file manifest to both `/home/rich/wiki/ai-research/logseq-brain/pages/ai-research` and `/home/rich/logseq-brain/pages/ai-research`; source/mirror bytes and both destination trees must be checked before reporting completion.
+- The scoped 18-file manifest was copied to both `/home/rich/wiki/ai-research/logseq-brain/pages/ai-research` and `/home/rich/logseq-brain/pages/ai-research`. All **36 source-to-mirror SHA-256/byte comparisons** passed.
 
 ## Publication and push verification
 
-- GitHub commit/push: the required command `bash /home/rich/.hermes/scripts/wiki_git_push.sh` must be run from `/home/rich/wiki/ai-research`. Exit status, commit result, and pushed branch must be read from actual command output; a failure is a failed job.
+- GitHub: `bash /home/rich/.hermes/scripts/wiki_git_push.sh` ran from `/home/rich/wiki/ai-research` and exited 0 on its first pass, committing **36 files** as `e5b72433dd946a25f57ef7a9ec4262f95450e987` and pushing `master` to `origin`. `git ls-remote` returned the same remote SHA; the recursive GitHub tree returned HTTP 200 without truncation and contained the new briefing, audit, model trackers and indexes; the briefing, audit and all eight canonical paper-summary raw URLs returned HTTP 200. This audit/log verification follow-up is being pushed separately; final follow-up push status is reported in the job result.
 - Lumistorm: no WordPress write was part of this wiki-update run. This interim file is the canonical local briefing; no live post or same-day publication is claimed.
 
 ## Limits
