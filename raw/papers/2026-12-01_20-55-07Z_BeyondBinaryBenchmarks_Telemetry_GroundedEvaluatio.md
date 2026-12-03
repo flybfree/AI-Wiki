@@ -1,0 +1,18 @@
+---
+title: Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents
+published: 2026-12-01T20:55:07Z
+authors: Samreen Anjum, Muhammad Saad, Ibrahim AbuAlhaol, Gwenael Poitau
+url: http://arxiv.org/abs/2612.02758v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents
+
+## Abstract
+Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that logs per-step latency, token growth, VRAM composition, and GPU utilization. Three bottlenecks emerge. Under long-context serving engines, non-weight serving state exceeds static model weights in VRAM. Re-encoding full-frame screenshots can rapidly inflate prompts, consuming a substantial portion of the context window within only a few steps. Compute is duty-cycled, with brief saturation bursts separated by multi-second idle gaps. We also derive a trace-level taxonomy of agent failure modes. Motivated by these findings, we build AgOS, an OS-integrated system pairing a 2B CUA with NPU intent routing and vector task memory, and evaluate it on a separate 30-task suite (300 trials) on a consumer AI PC. AgOS raises task success rate from 57$\%$ to 71$\%$ while cutting VLM calls by 2.0x, tokens by 2.3x, and latency by 1.8x. These results advocate for evaluating on-device agents on memory, context, and latency traces rather than success rate alone.
+
+## Metadata
+- **Published**: 2026-12-01T20:55:07Z
+- **Authors**: Samreen Anjum, Muhammad Saad, Ibrahim AbuAlhaol, Gwenael Poitau
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.02758v1)

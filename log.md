@@ -18141,3 +18141,5 @@ tags: ['wiki']
 ## [2026-12-01 21:05] ingest | 2026-12-01_AnthropicCEOcallsforlimitsonAIdevelopmentasCongres.md
 ## [2026-12-01 21:05] ingest | 2026-12-01_OpenAIandAWSexpandpartnershipatre_Invent.md
 ## [2026-12-01 21:05] ingest | 2026-12-01_GooglewillallowyoutooptoutofAItrainingwithoutlosin.md
+
+## [2026-12-03 00:00 CST] finalize/publish | published the canonical 2026-12-02 AI-only full-day briefing; curation found 0 Dec 2 CST keeps and 1 uncovered approved-paper carry-forward, linked to its canonical summary and original arXiv paper; 20 raw paper summaries remain uncurated; Brave unavailable and exact-window arXiv API returned 429; 8 scoped files synced to two Logseq roots, all 16 byte/hash checks passed; Lumistorm post #265 published, REST and live-page/archive checks passed; GitHub sync awaits Rich’s review, no commit or push

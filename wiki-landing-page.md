@@ -1,6 +1,6 @@
 ---
 title: AI Research Wiki — Landing Page
-date: 2026-12-01
+date: 2026-12-03
 status: draft
 tags: [wiki, landing-page, ai-research, navigation]
 ---
@@ -60,7 +60,8 @@ Quick start: [README.md](README.md)
 
 ### AI Industry & Trends
 
-- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-01.md|Summary: Daily AI Intelligence Briefing — 2026-12-01]] — interim through 18:00 CST; AI-only model, agent-control, science, evaluation, and research coverage
+- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-02.md|Summary: Daily AI Intelligence Briefing — 2026-12-02]] — canonical full-day AI-only final; agents, model access, open visual agents, security evaluation, content provenance, policy, and wellbeing; [Lumistorm post #265](https://lumistorm.net/daily-ai-intelligence-2026-12-02/) published/verified
+- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-01.md|Summary: Daily AI Intelligence Briefing — 2026-12-01]] — canonical full-day AI-only final; AWS deployment controls, open models, CellGemma, risk measurement, child safety, and eight confirmed paper keeps
 - AI Industry Trends
 - AI Updates Today (July 2026): Latest AI Model Releases
 - Repowise: Codebase Intelligence for AI Agents
@@ -102,9 +103,9 @@ Quick start: [README.md](README.md)
 
 ## Recent Activity
 
-- Last sync: 2026-12-01
+- Last sync: 2026-12-03
 - Total pages: 1,011 (Logseq) / 1,478 (Wiki)
-- Latest daily briefing: Dec 1 interim through 18:00 CST
+- Latest daily briefing: Dec 2 canonical full-day AI-only final; Lumistorm post #265 verified; GitHub sync pending Rich’s review
 
 ## Related Pages
 
