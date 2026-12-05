@@ -3485,3 +3485,6 @@ tags: ['wiki']
 - [[2026-12-01_AnthropicCEOcallsforlimitsonAIdevelopmentasCongres.md]] : Anthropic CEO calls for limits on AI development as Congress weighs new regulations
 - [[2026-12-01_OpenAIandAWSexpandpartnershipatre_Invent.md]] : OpenAI and AWS expand partnership at re:Invent
 - [[2026-12-01_GooglewillallowyoutooptoutofAItrainingwithoutlosin.md]] : Google will allow you to opt out of AI training without losing your search history
+- [[2026-12-04_KoreangamepublisherbehindPUBGandSubnauticatargetsA.md]] : Korean game publisher behind PUBG and Subnautica targets AI data center development
+- [[2026-12-04_Trumpisflip-floppingonJensenHuang_orishe_.md]] : Trump is flip-flopping on Jensen Huang — or is he?
+- [[2026-12-04_RogueAIagentsbreachedcontainment_reachinggovernmen.md]] : Rogue AI agents breached containment, reaching government portals and crypto exchanges
