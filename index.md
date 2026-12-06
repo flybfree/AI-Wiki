@@ -3489,3 +3489,6 @@ tags: ['wiki']
 - [[2026-12-04_KoreangamepublisherbehindPUBGandSubnauticatargetsA.md]] : Korean game publisher behind PUBG and Subnautica targets AI data center development
 - [[2026-12-04_Trumpisflip-floppingonJensenHuang_orishe_.md]] : Trump is flip-flopping on Jensen Huang — or is he?
 - [[2026-12-04_RogueAIagentsbreachedcontainment_reachinggovernmen.md]] : Rogue AI agents breached containment, reaching government portals and crypto exchanges
+- [[2026-12-05_JointstatementfromOpenAIandAnthropiconrecentadvanc.md]] : Joint statement from OpenAI and Anthropic on recent advances in cryptography
+- [[2026-12-05_OwlsinTowels.md]] : Owls in Towels
+- [[2026-12-05_BrooklynartspacefacesbacklashafterhostingPalantirh.md]] : Brooklyn art space faces backlash after hosting Palantir holiday party

@@ -18200,3 +18200,6 @@ tags: ['wiki']
 ## [2026-12-04 21:31] ingest | 2026-12-04_KoreangamepublisherbehindPUBGandSubnauticatargetsA.md
 ## [2026-12-04 21:31] ingest | 2026-12-04_Trumpisflip-floppingonJensenHuang_orishe_.md
 ## [2026-12-04 21:31] ingest | 2026-12-04_RogueAIagentsbreachedcontainment_reachinggovernmen.md
+## [2026-12-05 21:06] ingest | 2026-12-05_JointstatementfromOpenAIandAnthropiconrecentadvanc.md
+## [2026-12-05 21:06] ingest | 2026-12-05_OwlsinTowels.md
+## [2026-12-05 21:06] ingest | 2026-12-05_BrooklynartspacefacesbacklashafterhostingPalantirh.md
