@@ -9,7 +9,7 @@ tags: ['wiki']
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 > Content catalog for AI Intelligence.
-> Last updated: 2026-12-05
+> Last updated: 2026-12-06
 ## Self Improving AI Loops
 - [[concepts/self-improving-ai-loops/2026-06-10_Self-Improving-AI-Loops.md|Self-Improving AI Loops]] — module overview and core concepts
 - [[concepts/self-improving-ai-loops/2026-06-10_Lesson1_ParadigmShift.md|Lesson 1: The Paradigm Shift — From Prompting to Loops]] — hierarchy of leverage, three failure modes, Ralph loops, inner/outer loop
@@ -96,7 +96,7 @@ tags: ['wiki']
 - [[entities/article/2026-11-19_HowOpenAI_sPerformanceFactorykeepsChatGPTfast_summary.md|Summary: How OpenAI’s Performance Factory keeps ChatGPT fast]] — production agent workflow, adversarial checks, human deployment review, and outcome verification
 
 ## Concepts
-- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-05.md|Summary: Daily AI Intelligence Briefing — 2026-12-05 (interim through 18:00 CST)]] — Anthropic/OpenAI cryptography disclosure and accelerated post-quantum migration; FBI alert on agentic cyber intrusions; 0 confirmed Dec 5 paper keeps; Brave unavailable and arXiv recency incomplete; Chronos-3 correctly carried as a Dec 4 release
+- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-05.md|Summary: Daily AI Intelligence Briefing — 2026-12-05 (canonical full-day final)]] — OpenAI/Anthropic cryptography disclosure and accelerated PQC migration; FBI alert on AI-assisted intrusions; no verified Dec 5 model debut (Qwen4/M4/Crashtral initial announcements Dec 3 CST; EKA-1 Dec 1/3 with Dec 5 technical follow-up); 0 target-day Keep approvals and 0 uncovered carry-forwards; Brave unavailable, arXiv exact-window query returned 0
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-04.md|Summary: Daily AI Intelligence Briefing — 2026-12-04 (interim through 18:00 CST; corrected)]] — Google commitment tuning, Qwen4’s public Apache-2.0 weights, MiniMax M4, MedGemma 2, Crashtral, Chronos-3 time-series weights (published 15:43 CST), OpenAI’s California agency access, governance and chip-policy moves; 0 confirmed Dec 4 paper keeps; arXiv recency incomplete
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-02.md|Summary: Daily AI Intelligence Briefing — 2026-12-02]] — canonical full-day AI-only final; persistent dots/Salesforce workflows, Claude on-premises via AWS AI Factories, hosted voice models, MolmoWeb 2 open visual agents, security monitorability, provenance controls, EU AI Act enforcement, and wellbeing; 0 Dec 2 CST keeps plus 1 uncovered approved-paper carry-forward; paper discovery incomplete; [Lumistorm post #265](https://lumistorm.net/daily-ai-intelligence-2026-12-02/) published/verified; GitHub sync awaits Rich’s review
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-01.md|Summary: Daily AI Intelligence Briefing — 2026-12-01]] — canonical full-day AI-only local final; AWS deployment controls and OpenAI-on-Bedrock distribution, staged NVIDIA releases, Baidu Unlimited-SVG and TaoMate-F1 weights, CellGemma, public hazard testing, and child-safety/legal scrutiny; 8 confirmed Dec 1 CST papers/8 summary links; Brave unavailable, arXiv API 429, paper discovery incomplete; [Lumistorm post #264](https://lumistorm.net/daily-ai-intelligence-2026-12-01/) published/verified; GitHub sync awaits Rich’s review

@@ -27,7 +27,7 @@ This page is designed as an **update-first tracker**:
 
 ## Current Snapshot
 
-**Last reviewed**: 2026-12-04
+**Last reviewed**: 2026-12-05
 
 ### Current release verdict
 
@@ -36,7 +36,8 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 | Model | Current role | Signal |
 |---|---|---|
 | [**Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Open-weight multimodal Qwen4 model | Announced Dec 3 CST; 35B main / about 3B active plus n-gram/MTP components, 1,048,576 context; Apache 2.0; public weights verified on Hugging Face. Sparse activation does not make the full checkpoint small |
-| **MiniMax M4** | Hosted multimodal flagship; open weights pending | Detailed post dated Dec 4 CST; 2.74T total / 66B active / 1M context. Available through MiniMax API/products; company says weights follow internal and third-party safety evaluations. Not a downloadable open-weight release yet |
+| [**EKA-1**](https://huggingface.co/soketlabs/EKA-1) | Open-weight hybrid model for math, code, reasoning, and Indian languages | Public checkpoint first announced Dec 1 and company research page dated Dec 3; Dec 5 technical post details a 26.3B model / 3.6B active, 64K context, Apache 2.0, and Mamba-2/Latent-MoE/attention hybrid. Only the post-trained checkpoint is public; reported 64K throughput is vendor-measured and agentic/safety results remain pending |
+| **MiniMax M4** | Hosted multimodal flagship; open weights pending | Initial official post Dec 3 CST; detailed technical post Dec 4 06:00 CST; 2.74T total / 66B active / 1M context. Available through MiniMax API/products; company says weights follow internal and third-party safety evaluations. Not a downloadable open-weight release yet |
 | [**Google MedGemma 2**](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) | Open model for health-AI developers | Dec 3 CST release; 26B MoE / about 4B active plus E4B; offline-capable workflows, but not a clinically validated diagnostic product |
 | [**Mistral Crashtral**](https://mistral.ai/news/mistral-crash-dynamics/) | Specialist physics foundation model for vehicle-crash simulation | Preview only; Mistral reports a 1.5B model trained on 40,000 simulations across eight vehicles; weights are planned for Jan 2027, not public now |
 | [**Amazon Ergo**](https://www.aboutamazon.com/amazon-ergo) | Amazon’s first internally developed open-weight agent/coding model | Dec 1 launch; 1.1T total / 55B active parameters; custom Amazon license, not Apache/MIT; Bedrock speed and benchmark claims are publisher-reported, and the largest checkpoint is server-scale |
@@ -81,7 +82,8 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 ### Current read
 
-- **Dec 4/3 makes access tier explicit:** Qwen4 has Apache-2.0 downloadable weights; MiniMax M4 is hosted now with weights promised only after safety review; MedGemma 2 is an open healthcare developer model; Crashtral remains preview-only with January weights planned. Do not collapse those release states. Vendor benchmark and safety claims need independent replication.
+- **Dec 5 EKA-1 follow-up adds a first-party hybrid open model to the tracker's comparison set.** The checkpoint release predates Dec 5 (Soket dates it Dec 1/3), while the Dec 5 post adds technical and performance details. Its checkpoint is Apache 2.0; the base model and agentic/safety results remain unavailable.
+- **Dec 3/4 makes access tier explicit:** Qwen4 has Apache-2.0 downloadable weights; MiniMax M4 is hosted now with weights promised only after safety review; MedGemma 2 is an open healthcare developer model; Crashtral remains preview-only with January weights planned. Do not collapse those release states. Vendor benchmark and safety claims need independent replication.
 - **Dec 1 is a deployment-stack and open-release day, not a new closed-frontier general-model day.** Amazon’s Ergo pairs open weights with AWS inference; AWS Greenlight adds an external rule-enforcement layer; OpenAI’s new Bedrock placement is a distribution change; and CellGemma/NVIDIA releases are specialist or staged models. Attribute vendor performance claims and verify actual checkpoint/license status.
 - **Frontier capability now has distinct access tiers.** Anthropic says Fable 5.2 is broadly available while Mythos 5.2 is gated through cybersecurity and life-sciences verification programs.
 - **Agent execution has a dedicated low-cost tier.** Meta positions Muse Ember for repeated tool calls, coding subtasks, routing, and document work rather than as a general replacement for its highest-capability model.
@@ -105,10 +107,17 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 ## Chronological Release Log
 
+### 2026-12-05 - EKA-1 technical update (checkpoint release dated Dec 1/3)
+
+- **Sources**: [Soket AI launch announcement](https://soket.ai/news/eka-1-launch-and-seed-round) · [EKA-1 research page](https://soket.ai/research/eka_1) · [Hugging Face model card](https://huggingface.co/soketlabs/EKA-1) · [Dec 5 Soket AI technical post](https://x.com/soketlabs/status/2129106512752889907)
+- **Model and timing**: EKA-1 is a 26.3B-total / 3.6B-active, 64K-context hybrid Mamba-2/Latent-MoE/attention language model. Soket's press page dates the weight launch to Dec 1 and its research page is dated Dec 3; the Dec 5 post shares the technical report and additional performance details, not a first release.
+- **Availability**: Apache-2.0 post-trained checkpoint and tokenizer are public on Hugging Face. Soket says it is not releasing the base model; reinforcement learning is still underway and agentic/safety results are forthcoming.
+- **Claims and follow-up**: The 3,087 tokens/second figure at 64K generated tokens on one H100 and other benchmark figures are Soket-reported. Reproduce under matched hardware/runtime settings and wait for the promised agentic/safety evaluations.
+
 ### 2026-12-04/03 - open-weight, hosted, health, and physics model updates
 
-- **Sources**: [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [Hugging Face Qwen4 launch post](https://huggingface.co/blog/qwen4) · [MiniMax M4 technical release](https://www.minimax.io/blog/m4) · [Google MedGemma 2](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) · [Mistral Crashtral](https://mistral.ai/news/mistral-crash-dynamics/) · [Dec 4 interim briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-04.md)
-- **Availability / openness**: Qwen4’s announcement is Dec 3 CST and its public checkpoint is Apache 2.0; 35B main parameters / about 3B active plus embedding/MTP components, 1M context. MiniMax’s detailed M4 post is dated Dec 4 CST; hosted/API access is available, while weights are promised after safety evaluations and are not yet public. MedGemma 2 is an open developer model for health workflows, not a validated clinical product. Crashtral is an engineering preview; Mistral plans weights in Jan 2027.
+- **Sources**: [Qwen4 model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [Qwen team announcement (Dec 3 20:06 CST)](https://x.com/Alibaba_Qwen/status/2128672205282435077) · [Hugging Face Qwen4 launch post](https://huggingface.co/blog/qwen4) · [MiniMax initial M4 announcement (Dec 3 09:15 CST)](https://x.com/MiniMax_AI/status/2128508504067436763) · [MiniMax M4 technical release](https://www.minimax.io/blog/m4) · [Google MedGemma 2](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) · [Mistral Crashtral (Dec 3 CST)](https://mistral.ai/news/mistral-crash-dynamics/) · [Dec 4 interim briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-04.md)
+- **Availability / openness**: Qwen4’s official team post is Dec 3 20:06 CST; Hugging Face’s blog timestamp is Dec 4 00:00 UTC (Dec 3 18:00 CST), while the model repository displays Dec 4. Its public checkpoint is Apache 2.0; 35B main parameters / about 3B active plus embedding/MTP components, 1M context. MiniMax first announced M4 on Dec 3 CST; the detailed post is Dec 4 06:00 CST. Hosted/API access is available, while weights are promised after safety evaluations and are not yet public. MedGemma 2 is an open developer model for health workflows, not a validated clinical product. Crashtral is an engineering preview; Mistral plans weights in Jan 2027.
 - **Current take / follow-up**: Keep the tracks distinct: public weights, hosted inference, and preview/promise are not equivalent. Independent tests are needed for vendor performance claims, domain validation, and actual memory/runtime requirements. Initial X announcements for Qwen4, M4, and Crashtral convert to Dec 3 CST; the current tracker retains those local dates.
 
 ### 2026-12-01 - open-weight agents, agent controls, science and cyber distribution
