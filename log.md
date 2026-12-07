@@ -18205,3 +18205,4 @@ tags: ['wiki']
 ## [2026-12-05 21:06] ingest | 2026-12-05_JointstatementfromOpenAIandAnthropiconrecentadvanc.md
 ## [2026-12-05 21:06] ingest | 2026-12-05_OwlsinTowels.md
 ## [2026-12-05 21:06] ingest | 2026-12-05_BrooklynartspacefacesbacklashafterhostingPalantirh.md
+## [2026-12-06 18:00 CST] interim/briefing | created the AI-only Dec 6 interim through 18:00 CST around the Axios-reported NSA request to pause cryptography-related research and quiet review of unreleased models; treated it as unconfirmed single-source reporting, retained the Dec 5 lab statements as context, and excluded current-feed items whose primary dates were Dec 3–4; found no verified Dec 6 model release; curation DB is stale since Dec 1 and the exact-window 11-category arXiv query returned 0; Brave unavailable, fallback search disclosed
