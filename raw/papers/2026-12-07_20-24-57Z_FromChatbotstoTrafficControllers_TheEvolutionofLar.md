@@ -1,0 +1,18 @@
+---
+title: From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations
+published: 2026-12-07T20:24:57Z
+authors: Iman Reihanian, Yunfei Hou, Guoyuan Wu
+url: http://arxiv.org/abs/2612.12036v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations
+
+## Abstract
+Large language models are entering transportation along a trajectory from human-facing interfaces toward operational decision support - a shift that changes the safety, latency, and governance requirements at each step. This narrative review deliberately re-centers the LLM-in-transportation conversation from the autonomous-vehicle research agenda onto the infrastructure-operator perspective: traffic-management workflows, signal operations, incident management, and freeway operations where public-sector accountability and fail-safe defaults - not vehicle perception or control - are the binding constraints.   We propose a three-role taxonomy - Chatbot, Predictor, and Controller - organized by depth of operational coupling rather than by task domain, and argue that each role is governed by a distinct safety doctrine (epistemic, calibration, and operational safety, respectively) requiring different verification approaches. Across 66 reviewed studies, three structural tensions recur: probabilistic text generation against hard safety constraints; attention-based architectures against spatiotemporal physics; and benchmark accuracy against operational utility. Only two of the reviewed works report real-world deployment or operational case-study evidence (vs. purely simulation or benchmark settings). This evidence base motivates a calibrated readiness assessment by role: the Chatbot role is deployable now under epistemic-safety guardrails; the Controller role belongs in constrained pilot mode with operator-in-the-loop oversight; the Predictor role most needs continued methodological maturation before deployment. We close with an operationalized safety-doctrine framework, an evidence-gap audit, and a research agenda for deployable TSMO systems.
+
+## Metadata
+- **Published**: 2026-12-07T20:24:57Z
+- **Authors**: Iman Reihanian, Yunfei Hou, Guoyuan Wu
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.12036v1)

@@ -3497,3 +3497,6 @@ tags: ['wiki']
 - [[2026-12-05_BrooklynartspacefacesbacklashafterhostingPalantirh.md]] : Brooklyn art space faces backlash after hosting Palantir holiday party
 - [[2026-12-06_ApplecouldbuildanAppStoreforAIagents.md]] : Apple could build an App Store for AI agents
 - [[2026-12-06_EverythingThatHappenedinAIToday_Monday_December7_2.md]] : Everything That Happened in AI Today (Monday, December 7, 2026)
+- [[2026-12-08_Globalmodels_localrivers_ourfloodforecastingpilotw.md]] : Global models, local rivers: our flood forecasting pilot with the WMO
+- [[2026-12-08_AnthropicblocksClaudefromcybersecurityresearchthat.md]] : Anthropic blocks Claude from cybersecurity research that could crack encryption
+- [[2026-12-08_InsidetheNumbers_AIandTreatmentDevelopment_News_cb.md]] : Inside the Numbers: AI and Treatment Development | News | cbs19news.com
