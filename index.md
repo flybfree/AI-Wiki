@@ -9,7 +9,7 @@ tags: ['wiki']
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 > Content catalog for AI Intelligence.
-> Last updated: 2026-12-07
+> Last updated: 2026-12-08
 ## Self Improving AI Loops
 - [[concepts/self-improving-ai-loops/2026-06-10_Self-Improving-AI-Loops.md|Self-Improving AI Loops]] — module overview and core concepts
 - [[concepts/self-improving-ai-loops/2026-06-10_Lesson1_ParadigmShift.md|Lesson 1: The Paradigm Shift — From Prompting to Loops]] — hierarchy of leverage, three failure modes, Ralph loops, inner/outer loop
@@ -96,6 +96,7 @@ tags: ['wiki']
 - [[entities/article/2026-11-19_HowOpenAI_sPerformanceFactorykeepsChatGPTfast_summary.md|Summary: How OpenAI’s Performance Factory keeps ChatGPT fast]] — production agent workflow, adversarial checks, human deployment review, and outcome verification
 
 ## Concepts
+- [Summary: Daily AI Intelligence Briefing — 2026-12-08 (interim through 18:00 CST)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-08.md) — Anthropic cryptanalysis safeguards, Microsoft’s proposed release gate, OpenAI’s AI-assisted vulnerability response, Muse Ember 1.1 and Nano Banana 3; no new open-weight heavyweight; 0 confirmed paper keeps in stale curation; arXiv discovery incomplete.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-07 (canonical full-day final)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-07.md) — Muse EU rollout and Interoperable Context; Cohere Transcribe 2/Nano, NVIDIA Halos Safety Reasoner, SubQ Snap 1.3, and Qwen Cloud HappyWan; OpenAI litigation and DeepMind’s Formal Papers clarification; 0 confirmed papers in stale curation, 220 broad arXiv records, carry-forward identity reconciliation unresolved; [Lumistorm post #268](https://lumistorm.net/daily-ai-intelligence-2026-12-07/) published/verified; GitHub awaits Rich’s review.
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-06.md|Summary: Daily AI Intelligence Briefing — 2026-12-06 (canonical full-day final)]] — Reuters adds anonymously sourced detail on possible NSA controls for AI cryptography research; Apple agent-store discussion; Etsy seller backlash and UK AI-law debate; no verified Dec 6 model launch; 0 confirmed paper keeps, curation stale since Dec 1; arXiv retry rate-limited; Brave unavailable; [Lumistorm post #267](https://lumistorm.net/daily-ai-intelligence-2026-12-06/) published/verified; GitHub sync awaits Rich’s review
 |- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-05.md|Summary: Daily AI Intelligence Briefing — 2026-12-05 (canonical full-day final)]] — OpenAI/Anthropic cryptography disclosure and accelerated PQC migration; FBI alert on AI-assisted intrusions; no verified Dec 5 model debut (Qwen4/M4/Crashtral initial announcements Dec 3 CST; EKA-1 Dec 1/3 with Dec 5 technical follow-up); 0 target-day Keep approvals and 0 uncovered carry-forwards; Brave unavailable, arXiv exact-window query returned 0
