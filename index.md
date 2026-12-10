@@ -3500,3 +3500,7 @@ tags: ['wiki']
 - [[2026-12-08_Globalmodels_localrivers_ourfloodforecastingpilotw.md]] : Global models, local rivers: our flood forecasting pilot with the WMO
 - [[2026-12-08_AnthropicblocksClaudefromcybersecurityresearchthat.md]] : Anthropic blocks Claude from cybersecurity research that could crack encryption
 - [[2026-12-08_InsidetheNumbers_AIandTreatmentDevelopment_News_cb.md]] : Inside the Numbers: AI and Treatment Development | News | cbs19news.com
+- [[2026-12-09_OpenAIandMoonshotpartnertointroduceearlierinterven.md]] : OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+- [[2026-12-09_CalifornialawmakersproposecappingAIresearch_sshare.md]] : California lawmakers propose capping AI research's share of computing power, The ... - Digg
+- [[2026-12-09_EverythingThatHappenedinAIToday_Wednesday_December.md]] : Everything That Happened in AI Today (Wednesday, December 9, 2026)
+- [[2026-12-09_TinkerServing_PublicBeta.md]] : Tinker Serving: Public Beta

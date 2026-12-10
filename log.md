@@ -18304,3 +18304,7 @@ tags: ['wiki']
 ## [2026-12-08 22:11] ingest | 2026-12-08_Globalmodels_localrivers_ourfloodforecastingpilotw.md
 ## [2026-12-08 22:11] ingest | 2026-12-08_AnthropicblocksClaudefromcybersecurityresearchthat.md
 ## [2026-12-08 22:11] ingest | 2026-12-08_InsidetheNumbers_AIandTreatmentDevelopment_News_cb.md
+## [2026-12-09 21:46] ingest | 2026-12-09_OpenAIandMoonshotpartnertointroduceearlierinterven.md
+## [2026-12-09 21:46] ingest | 2026-12-09_CalifornialawmakersproposecappingAIresearch_sshare.md
+## [2026-12-09 21:46] ingest | 2026-12-09_EverythingThatHappenedinAIToday_Wednesday_December.md
+## [2026-12-09 21:46] ingest | 2026-12-09_TinkerServing_PublicBeta.md
