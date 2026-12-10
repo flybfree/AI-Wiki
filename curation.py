@@ -488,9 +488,38 @@ def auto_keep_config() -> dict[str, Any]:
     if CURATION_CONFIG_PATH.is_file():
         try:
             import yaml
+
             loaded = yaml.safe_load(CURATION_CONFIG_PATH.read_text())
             if isinstance(loaded, dict):
                 config = loaded
+        except ImportError:
+            # The headless dashboard/runtime can run without PyYAML. Parse the
+            # two simple scalars needed here so auto-keep still honors policy.
+            section: dict[str, Any] = {}
+            in_auto_keep = False
+            try:
+                for line in CURATION_CONFIG_PATH.read_text().splitlines():
+                    stripped = line.strip()
+                    if not stripped or stripped.startswith("#"):
+                        continue
+                    if not line[:1].isspace():
+                        in_auto_keep = stripped == "auto_keep:"
+                        continue
+                    if not in_auto_keep:
+                        continue
+                    match = re.match(r"\s+(enabled|score_threshold):\s*([^#\s]+)", line)
+                    if not match:
+                        continue
+                    key, value = match.groups()
+                    value = value.strip("\"'")
+                    section[key] = (
+                        value.lower() in {"true", "yes", "1", "on"}
+                        if key == "enabled"
+                        else value
+                    )
+                config = {"auto_keep": section}
+            except OSError:
+                config = {}
         except (OSError, TypeError, ValueError):
             config = {}
     section = config.get("auto_keep", {})

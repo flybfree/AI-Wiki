@@ -73,6 +73,25 @@ class LearnedQueueFitTests(unittest.TestCase):
                 self.assertEqual(curation._profile_gate_config()["minimum_queue_fit"], 0.72)
 
 
+class AutoKeepConfigTests(unittest.TestCase):
+    def test_auto_keep_config_reads_threshold_without_yaml_library(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            config_path = Path(temp_dir) / "curation_config.yaml"
+            config_path.write_text(
+                "auto_keep:\n"
+                "  enabled: true\n"
+                "  score_threshold: 0.80\n"
+            )
+            with (
+                patch.object(curation, "CURATION_CONFIG_PATH", config_path),
+                patch.dict("sys.modules", {"yaml": None}),
+            ):
+                config = curation.auto_keep_config()
+
+        self.assertTrue(config["enabled"])
+        self.assertEqual(config["score_threshold"], 0.8)
+
+
 class ConcurrentDashboardReadTests(unittest.TestCase):
     def test_concurrent_profile_and_queue_reads_do_not_lock_or_leak_database(self):
         with tempfile.TemporaryDirectory() as temp_dir:

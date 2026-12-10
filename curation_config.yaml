@@ -71,7 +71,7 @@ learned_profile:
 
 auto_keep:
   enabled: true
-  score_threshold: 0.85
+  score_threshold: 0.8
   require_explicit_interest: true
   require_durable_value: true
   require_source: true
