@@ -3504,3 +3504,7 @@ tags: ['wiki']
 - [[2026-12-09_CalifornialawmakersproposecappingAIresearch_sshare.md]] : California lawmakers propose capping AI research's share of computing power, The ... - Digg
 - [[2026-12-09_EverythingThatHappenedinAIToday_Wednesday_December.md]] : Everything That Happened in AI Today (Wednesday, December 9, 2026)
 - [[2026-12-09_TinkerServing_PublicBeta.md]] : Tinker Serving: Public Beta
+- [[2026-12-12__AIIswayaheadofhumans_exceptwhenitcomestomakingmon.md]] : ' AI Is way ahead of humans, except when it comes to making money' - ThePrint
+- [[2026-12-12_Inkling2MiniBase.md]] : Inkling 2 Mini Base
+- [[2026-12-12_IntroducingGPT_6_3Astra.md]] : Introducing GPT‑6.3 Astra
+- [[2026-12-12_10years_FromalandmarkpapertoonemillionAIeyescreeni.md]] : 10 years: From a landmark paper to one million AI eye screenings
