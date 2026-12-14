@@ -3508,3 +3508,5 @@ tags: ['wiki']
 - [[2026-12-12_Inkling2MiniBase.md]] : Inkling 2 Mini Base
 - [[2026-12-12_IntroducingGPT_6_3Astra.md]] : Introducing GPT‑6.3 Astra
 - [[2026-12-12_10years_FromalandmarkpapertoonemillionAIeyescreeni.md]] : 10 years: From a landmark paper to one million AI eye screenings
+- [[2026-12-13_CVE-2026-146431_DropbearSSHTimingLeakAllowsExtract.md]] : CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key
+- [[2026-12-13_FormerOpenAIandAnthropicResearchersWarnofAIControl.md]] : Former OpenAI and Anthropic Researchers Warn of AI Control Risks, Push for Tighter Regulation
