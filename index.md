@@ -3511,3 +3511,9 @@ tags: ['wiki']
 - [[2026-12-12_10years_FromalandmarkpapertoonemillionAIeyescreeni.md]] : 10 years: From a landmark paper to one million AI eye screenings
 - [[2026-12-13_CVE-2026-146431_DropbearSSHTimingLeakAllowsExtract.md]] : CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key
 - [[2026-12-13_FormerOpenAIandAnthropicResearchersWarnofAIControl.md]] : Former OpenAI and Anthropic Researchers Warn of AI Control Risks, Push for Tighter Regulation
+- [[2026-12-14_Preservinghumanunderstandingintheageofsuperintelli.md]] : Preserving human understanding in the age of superintelligence - OpenAI
+- [[2026-12-14_EverythingThatHappenedinAIToday_Monday_December14_.md]] : Everything That Happened in AI Today (Monday, December 14, 2026)
+- [[2026-12-14_GPT-6_3Astraisabeastatvideocreationand3Dmodeling.md]] : GPT-6.3 Astra is a beast at video creation and 3D modeling
+- [[2026-12-14_OpenAIclaimsChatGPTwilluseyourcomputerfasterthanyo.md]] : OpenAI claims ChatGPT will use your computer faster than you can with Skydive
+- [[2026-12-14_OpenAIandNORADbringmoreholidaymagicto_NORADTracksS.md]] : OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+- [[2026-12-14_ZeroTrain-InferenceMismatchonTinker.md]] : Zero Train-Inference Mismatch on Tinker
