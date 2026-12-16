@@ -9,7 +9,7 @@ tags: ['wiki']
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 > Content catalog for AI Intelligence.
-> Last updated: 2026-12-08
+> Last updated: 2026-12-15
 ## Self Improving AI Loops
 - [[concepts/self-improving-ai-loops/2026-06-10_Self-Improving-AI-Loops.md|Self-Improving AI Loops]] — module overview and core concepts
 - [[concepts/self-improving-ai-loops/2026-06-10_Lesson1_ParadigmShift.md|Lesson 1: The Paradigm Shift — From Prompting to Loops]] — hierarchy of leverage, three failure modes, Ralph loops, inner/outer loop
@@ -96,6 +96,7 @@ tags: ['wiki']
 - [[entities/article/2026-11-19_HowOpenAI_sPerformanceFactorykeepsChatGPTfast_summary.md|Summary: How OpenAI’s Performance Factory keeps ChatGPT fast]] — production agent workflow, adversarial checks, human deployment review, and outcome verification
 
 ## Concepts
+- [Summary: Daily AI Intelligence Briefing — 2026-12-15 (canonical local final)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-15.md) — Gemini and Claude agent surfaces, Anthropic’s embedded-evaluator proposal, Google’s AI-for-science review, Kling 4.5 Preview, South Korea’s public AI service, and human judgment; 0 confirmed December 15 paper keeps in a curation store stale since December 1; GitHub sync awaits Rich’s review.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-14 (through 18:00 CST)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-14.md) — Skydive and Gemini agent rollouts, DeepSeek’s MIT open-weight upgrade, the UK WhatsApp access order, AI-related cyber reporting, Anthropic’s monitoring disclosure, and unverified OpenAI math claims; no curated papers.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-08 (interim through 18:00 CST)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-08.md) — Anthropic cryptanalysis safeguards, Microsoft’s proposed release gate, OpenAI’s AI-assisted vulnerability response, Muse Ember 1.1 and Nano Banana 3; no new open-weight heavyweight; 0 confirmed paper keeps in stale curation; arXiv discovery incomplete.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-07 (canonical full-day final)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-07.md) — Muse EU rollout and Interoperable Context; Cohere Transcribe 2/Nano, NVIDIA Halos Safety Reasoner, SubQ Snap 1.3, and Qwen Cloud HappyWan; OpenAI litigation and DeepMind’s Formal Papers clarification; 0 confirmed papers in stale curation, 220 broad arXiv records, carry-forward identity reconciliation unresolved; [Lumistorm post #268](https://lumistorm.net/daily-ai-intelligence-2026-12-07/) published/verified; GitHub awaits Rich’s review.

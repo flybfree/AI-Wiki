@@ -9,7 +9,7 @@ tags: ['wiki']
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 > Content catalog for AI Intelligence.
-> Last updated: 2026-12-08
+> Last updated: 2026-12-15
 ## Self Improving AI Loops
 - [[concepts/self-improving-ai-loops/2026-06-10_Self-Improving-AI-Loops.md|Self-Improving AI Loops]] — module overview and core concepts
 - [[concepts/self-improving-ai-loops/2026-06-10_Lesson1_ParadigmShift.md|Lesson 1: The Paradigm Shift — From Prompting to Loops]] — hierarchy of leverage, three failure modes, Ralph loops, inner/outer loop
@@ -96,6 +96,7 @@ tags: ['wiki']
 - [[entities/article/2026-11-19_HowOpenAI_sPerformanceFactorykeepsChatGPTfast_summary.md|Summary: How OpenAI’s Performance Factory keeps ChatGPT fast]] — production agent workflow, adversarial checks, human deployment review, and outcome verification
 
 ## Concepts
+- [Summary: Daily AI Intelligence Briefing — 2026-12-15 (canonical local final)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-15.md) — Gemini and Claude agent surfaces, Anthropic’s embedded-evaluator proposal, Google’s AI-for-science review, Kling 4.5 Preview, South Korea’s public AI service, and human judgment; 0 confirmed December 15 paper keeps in a curation store stale since December 1; GitHub sync awaits Rich’s review.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-14 (through 18:00 CST)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-14.md) — Skydive and Gemini agent rollouts, DeepSeek’s MIT open-weight upgrade, the UK WhatsApp access order, AI-related cyber reporting, Anthropic’s monitoring disclosure, and unverified OpenAI math claims; no curated papers.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-08 (interim through 18:00 CST)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-08.md) — Anthropic cryptanalysis safeguards, Microsoft’s proposed release gate, OpenAI’s AI-assisted vulnerability response, Muse Ember 1.1 and Nano Banana 3; no new open-weight heavyweight; 0 confirmed paper keeps in stale curation; arXiv discovery incomplete.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-07 (canonical full-day final)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-07.md) — Muse EU rollout and Interoperable Context; Cohere Transcribe 2/Nano, NVIDIA Halos Safety Reasoner, SubQ Snap 1.3, and Qwen Cloud HappyWan; OpenAI litigation and DeepMind’s Formal Papers clarification; 0 confirmed papers in stale curation, 220 broad arXiv records, carry-forward identity reconciliation unresolved; [Lumistorm post #268](https://lumistorm.net/daily-ai-intelligence-2026-12-07/) published/verified; GitHub awaits Rich’s review.
@@ -3498,3 +3499,27 @@ tags: ['wiki']
 - [[2026-12-05_BrooklynartspacefacesbacklashafterhostingPalantirh.md]] : Brooklyn art space faces backlash after hosting Palantir holiday party
 - [[2026-12-06_ApplecouldbuildanAppStoreforAIagents.md]] : Apple could build an App Store for AI agents
 - [[2026-12-06_EverythingThatHappenedinAIToday_Monday_December7_2.md]] : Everything That Happened in AI Today (Monday, December 7, 2026)
+- [[2026-12-08_Globalmodels_localrivers_ourfloodforecastingpilotw.md]] : Global models, local rivers: our flood forecasting pilot with the WMO
+- [[2026-12-08_AnthropicblocksClaudefromcybersecurityresearchthat.md]] : Anthropic blocks Claude from cybersecurity research that could crack encryption
+- [[2026-12-08_InsidetheNumbers_AIandTreatmentDevelopment_News_cb.md]] : Inside the Numbers: AI and Treatment Development | News | cbs19news.com
+- [[2026-12-09_OpenAIandMoonshotpartnertointroduceearlierinterven.md]] : OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+- [[2026-12-09_CalifornialawmakersproposecappingAIresearch_sshare.md]] : California lawmakers propose capping AI research's share of computing power, The ... - Digg
+- [[2026-12-09_EverythingThatHappenedinAIToday_Wednesday_December.md]] : Everything That Happened in AI Today (Wednesday, December 9, 2026)
+- [[2026-12-09_TinkerServing_PublicBeta.md]] : Tinker Serving: Public Beta
+- [[2026-12-12__AIIswayaheadofhumans_exceptwhenitcomestomakingmon.md]] : ' AI Is way ahead of humans, except when it comes to making money' - ThePrint
+- [[2026-12-12_Inkling2MiniBase.md]] : Inkling 2 Mini Base
+- [[2026-12-12_IntroducingGPT_6_3Astra.md]] : Introducing GPT‑6.3 Astra
+- [[2026-12-12_10years_FromalandmarkpapertoonemillionAIeyescreeni.md]] : 10 years: From a landmark paper to one million AI eye screenings
+- [[2026-12-13_CVE-2026-146431_DropbearSSHTimingLeakAllowsExtract.md]] : CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key
+- [[2026-12-13_FormerOpenAIandAnthropicResearchersWarnofAIControl.md]] : Former OpenAI and Anthropic Researchers Warn of AI Control Risks, Push for Tighter Regulation
+- [[2026-12-14_Preservinghumanunderstandingintheageofsuperintelli.md]] : Preserving human understanding in the age of superintelligence - OpenAI
+- [[2026-12-14_EverythingThatHappenedinAIToday_Monday_December14_.md]] : Everything That Happened in AI Today (Monday, December 14, 2026)
+- [[2026-12-14_GPT-6_3Astraisabeastatvideocreationand3Dmodeling.md]] : GPT-6.3 Astra is a beast at video creation and 3D modeling
+- [[2026-12-14_OpenAIclaimsChatGPTwilluseyourcomputerfasterthanyo.md]] : OpenAI claims ChatGPT will use your computer faster than you can with Skydive
+- [[2026-12-14_OpenAIandNORADbringmoreholidaymagicto_NORADTracksS.md]] : OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+- [[2026-12-14_ZeroTrain-InferenceMismatchonTinker.md]] : Zero Train-Inference Mismatch on Tinker
+- [[2026-12-15_EverythingThatHappenedinAIToday_Tuesday_December15.md]] : Everything That Happened in AI Today (Tuesday, December 15, 2026)
+- [[2026-12-15_Thejudgementbubble.md]] : The judgement bubble
+- [[2026-12-15_GoogleResearch2026_Askingboldquestions_acceleratin.md]] : Google Research 2026: Asking bold questions, accelerating breakthroughs
+- [[2026-12-15_Policyprinciplesforembeddingindependentevaluatorsi.md]] : Policy principles for embedding independent evaluators in frontier AI companies - Anthropic
+- [[2026-12-15_Gemini_scomputeruseisnowfreeonMac.md]] : Gemini’s computer use is now free on Mac
