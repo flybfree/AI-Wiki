@@ -3517,3 +3517,8 @@ tags: ['wiki']
 - [[2026-12-14_OpenAIclaimsChatGPTwilluseyourcomputerfasterthanyo.md]] : OpenAI claims ChatGPT will use your computer faster than you can with Skydive
 - [[2026-12-14_OpenAIandNORADbringmoreholidaymagicto_NORADTracksS.md]] : OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
 - [[2026-12-14_ZeroTrain-InferenceMismatchonTinker.md]] : Zero Train-Inference Mismatch on Tinker
+- [[2026-12-15_EverythingThatHappenedinAIToday_Tuesday_December15.md]] : Everything That Happened in AI Today (Tuesday, December 15, 2026)
+- [[2026-12-15_Thejudgementbubble.md]] : The judgement bubble
+- [[2026-12-15_GoogleResearch2026_Askingboldquestions_acceleratin.md]] : Google Research 2026: Asking bold questions, accelerating breakthroughs
+- [[2026-12-15_Policyprinciplesforembeddingindependentevaluatorsi.md]] : Policy principles for embedding independent evaluators in frontier AI companies - Anthropic
+- [[2026-12-15_Gemini_scomputeruseisnowfreeonMac.md]] : Gemini’s computer use is now free on Mac
