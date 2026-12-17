@@ -1,0 +1,18 @@
+---
+title: What does it cost an AI reviewer to find a bug?
+published: 2026-12-16T00:38:53Z
+authors: Tuhin Kanti Sharma
+url: http://arxiv.org/abs/2612.25690v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# What does it cost an AI reviewer to find a bug?
+
+## Abstract
+Does more reasoning effort help an AI code reviewer find more bugs when it can post only a few comments? We tested seven AI models on 150 benchmark pull requests and on 160 historical and 20 new open-source pull requests. Without a comment limit, three of four models found a larger share of known bugs at high effort. These three models also posted more comments, and the gains disappeared when we matched comment counts. Under a two-comment limit, high effort increased the cost per matched bug for all five models. Only GPT-6.2 Sol found a significantly larger share of known bugs at high effort. At low effort, Claude Haiku 5.5 matched more known bugs than GPT-6.2 Sol and almost as many as Claude Sonnet 5.5, at one-twelfth of the cost per match. We replayed the historical pull requests with GPT-6 Luna and Claude Haiku 5.5. For both models, one low-effort pass cost less per bug that two AI judges confirmed than a high-effort pass or two low-effort passes. To control review cost and comment volume, we recommend that teams set a comment limit before each review and compare models at low effort. We also recommend that teams measure the cost per human-confirmed serious bug across all incoming pull requests, including reviews with no comments.
+
+## Metadata
+- **Published**: 2026-12-16T00:38:53Z
+- **Authors**: Tuhin Kanti Sharma
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.25690v1)

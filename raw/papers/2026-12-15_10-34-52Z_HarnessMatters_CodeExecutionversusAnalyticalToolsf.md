@@ -1,0 +1,18 @@
+---
+title: Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis
+published: 2026-12-15T10:34:52Z
+authors: Erik Johannes Husom, Arda Goknil, Merve Astekin, Hui Song
+url: http://arxiv.org/abs/2612.24182v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis
+
+## Abstract
+Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are performed, and actions are executed. In root cause analysis (RCA) of microservice failures, this raises a key design question: should the model analyse raw telemetry itself through code execution, or should the harness perform part of the analysis and expose structured evidence for the model to audit? This division of analytical work has received limited controlled empirical study across diverse models.   We investigate this question on 47 fault-injection cases from three RCAEval microservice systems. We compare three telemetry-access modes: no telemetry, a persistent Python sandbox over the raw data, and read-only analysis tools exposing the metric ranking of the BARO statistical RCA method without revealing its final decision. BARO itself serves as a non-LLM reference. We evaluate 17 local models from seven families and 13 hosted models from OpenAI and Mistral, complementing accuracy with trajectory-level analyses of tool use, code execution, and model decisions. Our results show that agent performance cannot be attributed to model capability alone. How analytical work is allocated between the model and its harness is a design choice that should be evaluated when building and benchmarking agentic software-engineering systems.
+
+## Metadata
+- **Published**: 2026-12-15T10:34:52Z
+- **Authors**: Erik Johannes Husom, Arda Goknil, Merve Astekin, Hui Song
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.24182v1)

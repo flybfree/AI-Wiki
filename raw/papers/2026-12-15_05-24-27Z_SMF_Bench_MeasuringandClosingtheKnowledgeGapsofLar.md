@@ -1,0 +1,18 @@
+---
+title: SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming
+published: 2026-12-15T05:24:27Z
+authors: Zahra Sadeghi, Danish Tiro Galebotswe, Naichen Shi, Jian Cao, Ping Guo
+url: http://arxiv.org/abs/2612.23759v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming
+
+## Abstract
+Large language models (LLMs) are increasingly asked for the domain knowledge that manufacturing process planning requires, yet how much of this knowledge they hold, and how reliably they apply it, has not been measured. We address this question for sheet metal forming, where a wrong blank size, number of draws or die radius leads to torn parts and damaged tools. We introduce SMF-Bench, the first LLM knowledge benchmark for sheet metal forming, with 2,839 questions that are each traced to a page of their source, and use it to assess ten proprietary and open-weight LLMs. The models recall facts well but are much less reliable when they explain a mechanism or judge a process choice. Their reliability improves substantially when the relevant documents are supplied with the question, which also allows locally run open-weight models to approach proprietary ones. Benchmark scores predict performance on process-planning tasks, and the pattern of failures shows where knowledge is missing. The benchmark thus allows an LLM to be assessed and improved before the model is trusted with knowledge-intensive forming decisions.
+
+## Metadata
+- **Published**: 2026-12-15T05:24:27Z
+- **Authors**: Zahra Sadeghi, Danish Tiro Galebotswe, Naichen Shi, Jian Cao, Ping Guo
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.23759v1)
