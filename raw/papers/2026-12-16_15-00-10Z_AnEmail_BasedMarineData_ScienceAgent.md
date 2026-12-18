@@ -1,0 +1,18 @@
+---
+title: An Email-Based Marine Data-Science Agent
+published: 2026-12-16T15:00:10Z
+authors: Willi Rath, Valentin Buck, Johannes F. Loser, Timm Schoening
+url: http://arxiv.org/abs/2612.26727v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# An Email-Based Marine Data-Science Agent
+
+## Abstract
+Agents built on large language models (LLMs) can find data, write and run code, and produce figures and reports, but there are concerns about data security, intellectual property, and the correctness of the results. Open marine data avoid some of these concerns and hence may offer a low-risk testbed. Here we report on a seven-week pilot of a marine data-science agent that researchers used by plain email, with a focus on the technical setup and its use in practice. We chose email because every prospective user can use it without installing anything and without further support. Guided by curated skills, the agent works in a sandbox and returns files, a reproducibility pack (repro pack) with the code and data sources, and, after larger analyses, a PDF report checked by a review agent. Incoming and outgoing emails pass automatic checks. The 18 users, who were selected and briefed and who included the developers, sent 144 requests in 65 sessions, and the system answered 143 of them, with a median time to answer of 13 min and accumulated LLM costs of about 205 USD. Asynchronous work by email shifts the balance between asking the user and deciding alone, and this balance needs tuning. Production use needs more independent checks of the results.
+
+## Metadata
+- **Published**: 2026-12-16T15:00:10Z
+- **Authors**: Willi Rath, Valentin Buck, Johannes F. Loser, Timm Schoening
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.26727v1)
