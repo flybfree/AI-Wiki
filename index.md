@@ -3524,3 +3524,9 @@ tags: ['wiki']
 - [[2026-12-15_GoogleResearch2026_Askingboldquestions_acceleratin.md]] : Google Research 2026: Asking bold questions, accelerating breakthroughs
 - [[2026-12-15_Policyprinciplesforembeddingindependentevaluatorsi.md]] : Policy principles for embedding independent evaluators in frontier AI companies - Anthropic
 - [[2026-12-15_Gemini_scomputeruseisnowfreeonMac.md]] : Gemini’s computer use is now free on Mac
+- [[2026-12-18_ThreebugsinAnthropic_sverifiedRattleparser.md]] : Three bugs in Anthropic's verified Rattle parser
+- [[2026-12-18_EverythingThatHappenedinAIToday_Friday_December18_.md]] : Everything That Happened in AI Today (Friday, December 18, 2026)
+- [[2026-12-18_ChatGPT_sSkydivevoicecontrolisnowonWindows.md]] : ChatGPT’s Skydive voice control is now on Windows
+- [[2026-12-18_Stayingintheloop_Measuringhumanoversightofagent-me.md]] : Staying in the loop: Measuring human oversight of agent-mediated AI research
+- [[2026-12-18_WhyEurope_ssearchdatasharingmandateputsusers_priva.md]] : Why Europe’s search data sharing mandate puts users’ privacy at risk
+- [[2026-12-18_TinkerBench_MeasuringAgentPerformanceonFine-Tuning.md]] : TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks
