@@ -14,9 +14,10 @@ Frontier and open-weight language models, model releases, product launches, and 
 
 ## Current Model Snapshots
 
-- [LLM Release Tracker](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/2026-07-10_LLMReleaseTracker.md) — current closed/hosted, open-weight, and specialist release status, including Qwen4, MiniMax M4, MedGemma 2, and Crashtral.
-- [Open-Source Models State of the Art — 2026-12-04](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/OpenSourceModelsStateOfTheArt.md) — current public-weight and local-deployment view; distinguishes Qwen4’s Apache-2.0 checkpoint from M4’s future weight promise.
-- [Daily AI Intelligence Briefing — 2026-12-04 interim](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-04.md) — dated sources and full release-status analysis.
+- [Model Landscape Snapshot — 2026-12-18](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/model-landscape-2026-12-18.md) — latest first-party date-checked view of closed/hosted releases, open-weight customization, specialist models, weights, licenses, and runtime caveats.
+- [LLM Release Tracker](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/2026-07-10_LLMReleaseTracker.md) — historical general release log; use the dated snapshot above for December 18 local-date status.
+- [Open-Source Models State of the Art — 2026-12-05](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/OpenSourceModelsStateOfTheArt.md) — preceding maintained public-weight and local-deployment view.
+- [Daily AI Intelligence Briefing — 2026-12-18](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-18.md) — dated sources and full release-status analysis.
 
 ## Related Concepts
 
