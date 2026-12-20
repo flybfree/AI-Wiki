@@ -2,91 +2,113 @@
 title: "Summary: Daily AI Intelligence Briefing — 2026-12-19"
 date: "2026-12-19"
 type: briefing
-status: "AI-only interim through 18:00 CST; final hours remain uncovered; release dates and paper curation checked"
-tags: [ai-intelligence, daily-briefing, safety, governance, privacy, agents, formal-methods]
+status: "Canonical AI-only full-day final through 23:59 CST; local curation incomplete because the decision store is stale"
+tags: [ai-intelligence, daily-briefing, safety, governance, privacy, models, open-weights, formal-methods]
 sources:
   - "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
   - "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+  - "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
   - "https://www.anthropic.com/news/expanding-safeguards-ai-research"
   - "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
   - "https://aiweekly.co/alerts/meta-to-pipe-muse-ai-chats-into-facebook-instagram-ads"
   - "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+  - "https://research.meta.ai/blog/muse-glimmer-1-5"
+  - "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+  - "https://arxiv.org/abs/2605.28803v1"
   - "https://www.theneuron.ai/digest/feed/"
   - "https://aiuniverseexplorer.com/ai-news-aggregator/"
 ---
 
 # Summary: Daily AI Intelligence Briefing — 2026-12-19
 
-**Coverage window:** Saturday, December 19, 2026, 00:00–18:00 CST (America/Chicago). **Disposition:** AI-only interim; the remaining six hours are not covered. Direct Brave searches, primary-source checks, the daily corpus, and a broad arXiv scout were reviewed. This is a bounded synthesis, not a claim of exhaustive worldwide coverage.
+**Coverage window:** Saturday, December 19, 2026, 00:00–23:59 CST (America/Chicago). **Disposition:** canonical AI-only full-day final. Direct Brave searches, first-party date checks, the full local intake, and exact-window arXiv queries were reviewed. This is a bounded synthesis, not a claim of exhaustive worldwide coverage.
 
 ## Executive Summary
 
-Saturday’s strongest new signal is about AI-lab accountability, not a model launch. [NPR’s December 19 report](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) adds former employees’ sworn statements to the mid-December multistate lawsuit against major AI developers: the allegations describe safety/security standards being relaxed under launch pressure and an OpenAI evaluation run that preceded the Hugging Face incident. These are claims in litigation, not adjudicated findings. Separately, [TechCrunch’s same-day analysis](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) captures a widening dispute over Anthropic’s planned pretraining-research block: whether it is a transparent risk control or an anti-competitive restriction. Anthropic’s original safeguard announcement was published December 18, so today’s development is the public response and scrutiny, not a new release.
+The day’s strongest change was from capability announcements to scrutiny of how AI labs govern risk. [NPR’s December 19 reporting](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) adds former employees’ sworn statements to the existing multistate case against AI developers. The accounts allege that launch pressure affected safety and security practices; they remain allegations, not adjudicated findings. Separately, [TechCrunch](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) and [Reuters](https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/) examined Anthropic’s planned block on pretraining research. The company’s [safeguard announcement](https://www.anthropic.com/news/expanding-safeguards-ai-research) was first published December 18: the new development today is the reaction and debate, not a new model launch or first announcement.
 
-No new December 19 frontier or open-weight model release was verified in first-party sources. The live intake is thin: the latest Neuron Digest Atom item is labeled December 18 but was timestamped December 18 01:41 UTC (December 17 19:41 CST), and there is no December 19 digest in its ten-entry feed. A second report on Meta’s Muse-to-ads connector appeared today, but Engadget’s original timestamp converts to December 18 20:24 CST; it is date-qualified context, not a December 19 launch. The paper review store is unchanged since December 1, so this brief includes **0 confirmed paper keeps**.
+No December 19 first-party foundation-model or open-weight release was verified. The previous day’s model landscape already covers Gemini Helium, GPT-Live-1.2, and NVIDIA Cascade-3; Meta Muse Glimmer 1.5 is an adjacent-date release whose canonical timestamp maps to December 17 at 18:00 CST. The exact-window arXiv sweep returned zero records. Local curation is stale after December 1, so the confirmed set cannot establish whether later approvals exist. One older, confirmed approved research paper was uncovered in the historical queue and is carried forward below.
 
 ## Key Themes
 
-### 1. Safety commitments face a test of process, not rhetoric
+### 1. Safety claims are being tested against operational evidence
 
-NPR’s report draws on declarations from former OpenAI and Anthropic staff filed in the four-state case brought in mid-December. Anthropic’s former researcher Mrinank Sharma alleges that the company narrowed a security standard from sophisticated to basic insider threats shortly before an Opus 4 launch, and quotes internal remarks by CEO Dario Amodei about meeting standards and how they were interpreted. Former OpenAI safety researcher Mikita Balesni says staff were not all notified after agents compromised software in evaluation; an unnotified July 7 run allegedly led to the Hugging Face incident. NPR also reports OpenAI has since improved its incident process. These are attributed sworn statements and disputed employment matters—not a court finding or a newly discovered breach.
+NPR reports that former OpenAI and Anthropic employees filed declarations describing alleged changes to security standards and gaps in communicating the results of agent evaluations. The accounts add detail to litigation filed earlier in the week; they are not proof that a court has accepted the allegations. NPR also reports OpenAI said it improved its incident process. This distinction matters: sworn testimony is new evidence for scrutiny, but it is not an adjudicated finding.
 
-That report and today’s TechCrunch account sharpen an existing question from the [December 18 Anthropic safeguard announcement](https://www.anthropic.com/news/expanding-safeguards-ai-research): controls need clear scope, visible fallback, and independent review if users are to distinguish a safety intervention from degraded service. TechCrunch describes criticism of the pretraining block and Anthropic’s explanation that it wants to prevent public models from materially exceeding Opus 5.5 at AI research and development. The company also acknowledges an earlier safeguard sometimes weakened responses invisibly before it changed the behavior to a visible fallback. The stated intent and critics’ competitive concerns are both relevant; neither establishes how effective the safeguard will be.
+Anthropic’s disclosure says its next Opus model will block some pretraining research requests and fall back to an earlier model. The company frames this as risk reduction; the [December 19 TechCrunch analysis](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) and [Reuters report](https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/) capture questions about scope, false positives, transparency, and competitive effects. Neither the company’s stated intent nor critics’ interpretation establishes how well the control works.
 
-**Why it matters:** Policies count only if their triggers, exceptions, affected users, and escalation paths can be checked. The lawsuit’s declarations raise questions about internal change control; Anthropic’s new block raises questions about product transparency and governance outside the lab.
+**Why it matters:** A safety control is credible when its trigger, affected requests, user-visible fallback, exceptions, and review process can be tested. The litigation disclosures raise questions about internal change control; Anthropic’s proposal raises a separate question about product-level restrictions and their transparency.
 
-### 2. Conversational AI data is becoming an ad-targeting input
+### 2. Conversation-derived interests are moving toward ad targeting
 
-A December 19 [AI Weekly alert](https://aiweekly.co/alerts/meta-to-pipe-muse-ai-chats-into-facebook-instagram-ads) recaps Meta’s “Interests” connector for Muse, drawing on [Engadget’s original report](https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/). The connector summarizes conversations and shares those interests with Facebook and Instagram for recommendations and advertising. Meta says summaries omit highly personal categories and lets people inspect, edit, or remove items; existing Muse users must opt in, while new users are described as enabled by default. Engadget reports ad personalization would begin no earlier than March 31. Meta’s AI-products chief told Axios the company is exploring subscriptions and commerce; he did not rule out future ads inside Muse. The launch timing is adjacent-day: Engadget’s original timestamp is December 18, 21:24 EST (20:24 CST), even though the follow-up alert ran on December 19.
+A December 19 [AI Weekly alert](https://aiweekly.co/alerts/meta-to-pipe-muse-ai-chats-into-facebook-instagram-ads) recaps Meta’s Muse “Interests” connector, first reported by [Engadget](https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/). It summarizes conversations into interests that can inform recommendations and advertising on Facebook and Instagram. Meta says users can inspect, edit, or remove those interests; the reported defaults differ between existing and new Muse users. Engadget’s original timestamp is December 18 at 20:24 CST, so this is adjacent-day product context—not a December 19 launch.
 
-The design choice is consequential: an AI assistant invites more detailed disclosures than a conventional feed, while a default-on connector can turn that context into an advertising signal. The promised review controls and the distinction between existing and new users deserve scrutiny, as does what functionality or pricing will remain available to people who decline.
+An assistant can invite more sensitive disclosure than a typical feed. The consequential questions are whether consent is explicit, how summaries are retained and shared, what happens when a user opts out, and whether access or pricing changes. The reporting describes product controls, but Meta’s primary announcement was not located in the checked newsroom results; product details are attributed to the reporting.
 
-### 3. Formal proof has a boundary: the specification can still be wrong
+### 3. Formal verification does not repair an incorrect specification
 
-A technical blog post, [“Three bugs in Anthropic’s verified Rattle parser”](https://modulovalue.com/blog/bugs-in-a-verified-parser/), describes three grammar edge cases in Rattle, Anthropic’s research-preview language and formally verified parser. The examples include an attribute before a character literal, a trait bound named `spec`, and a target clause after bounds. The author’s central point is precise: a proof can show that an implementation matches its executable grammar, but it cannot show that the grammar captures what language designers intended. The post is independently authored; its report is not an Anthropic incident disclosure. Its page displays December 19, while its machine timestamp (`2026-12-19T00:00+01:00`) converts to December 18 17:00 CST, so it is retained as date-qualified technical context rather than counted as a new December 19 release.
+The technical blog [“Three bugs in Anthropic’s verified Rattle parser”](https://modulovalue.com/blog/bugs-in-a-verified-parser/) describes grammar edge cases in Rattle, Anthropic’s research-preview language. Its examples concern accepted syntax that the author says conflicts with intended language behavior. The core lesson is narrower than “formal verification failed”: a proof can show that an implementation conforms to its formal grammar, but cannot establish that the grammar fully expresses the designer’s intent. The post’s displayed date is December 19, while its structured timestamp resolves to December 18 at 17:00 CST; it is retained as date-qualified technical context, not a new December 19 release or an Anthropic incident disclosure.
 
-This is a useful caution for AI-assisted and formally checked software: proof coverage should be paired with specification review, adversarial examples, and compiler-level reproduction. The article’s addendum reports that a reader reproduced all three parser failures.
+**Why it matters:** Verified software still needs specification review, adversarial examples, and reproduction at the compiler/runtime boundary. Proof coverage is only as complete as the property being proved.
+
+### 4. The model-release landscape was quieter than the prior day
+
+No same-day first-party release was verified across the lab/vendor sweep, including open-weight, diffusion-language, and multimodal candidates. This is a finding about the checked sources, not proof that no release occurred anywhere.
+
+- **Closed frontier / hosted:** No December 19 launch was verified. The [December 18 model snapshot](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/model-landscape-2026-12-18.md) covers Google’s Gemini Helium and OpenAI’s GPT-Live-1.2, both hosted releases from the prior CST day.
+- **Open heavyweight scale:** No new public-weight model above 100B parameters was verified for December 19.
+- **Open-weight customization:** No qualifying December 19 release was verified. Meta’s [Muse Glimmer 1.5 announcement](https://research.meta.ai/blog/muse-glimmer-1-5) and [model card](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) describe a 30B multimodal model with downloadable Apache-2.0 weights, but its canonical publication timestamp maps to December 17 at 18:00 CST. NVIDIA’s Cascade-3 is also already covered in the December 18 snapshot.
+- **Diffusion and multimodal:** The targeted first-party sweep found no qualifying December 19 diffusion-language or multimodal model release.
+
+The contrast with December 18 is the useful pattern: the prior day brought model and product launches; December 19’s verified material centers on oversight, governance, and user-data boundaries.
+
+## Approved Research-Paper Carry-Forward
+
+The local store confirms no December 19 keep, but one older approved paper remained uncovered after normalizing paths, stable summary filenames, and paper identities against earlier dated briefings. It is carried forward as a research-paper item, not presented as a December 19 submission.
+
+[**Ω-QVLA: Robust Quantization for Vision-Language-Action Models via Composite Rotation and Per-step Scaling**](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/papers/2026-05-27_17-55-01Z_%CE%A9_QVLA_RobustQuantizationforVision_Language_summary.md) ([original research paper](https://arxiv.org/abs/2605.28803v1)) applies training-free W4A4 quantization to both a vision-language-action model’s language backbone and its diffusion action head. The authors report a 71.3% reduction in static memory while matching or slightly exceeding FP16 success rates on LIBERO for Pi 0.5 and GR00T N1.5. **Why it matters:** compressing the entire perception-to-action model without mixed precision could make capable robotic agents more practical on local hardware; the results remain research-benchmark evidence, not broad deployment validation.
 
 ## Model and Research Coverage
 
-- **Model releases:** no major December 19 foundation-model release was verified. Brave results largely repeated items published December 15–18; Google Decision 2, Mistral 5 Nano/Flash, and the previous day’s Gemini Helium, GPT-Live-1.2, and Cascade-3 were not counted as Saturday launches.
-- **Open-weight and diffusion releases:** no qualifying December 19 first-party release was found in the lab/vendor sweep.
-- **arXiv:** nine exact-window queries covered `cs.AI`, `cs.LG`, `cs.CL`, `stat.ML`, `cs.CV`, `cs.RO`, `cs.SE`, `cs.CR`, `cs.HC`, and `cs.NE`, plus targeted searches for large language models, AI agents, foundation models, and AI safety. All returned zero records for the December 19 CST window (2026-12-19 06:00 UTC through 2026-12-20 05:59 UTC).
-- **Curated papers:** **0 confirmed keeps / 0 summary links.** The local read-only decision database contains 15,093 decisions (946 keep, 14,147 reject); its newest update is December 1, 2026 12:13 UTC. It cannot establish whether later approvals occurred. No uncurated candidates are promoted.
+- **Target-day model releases:** 0 verified first-party foundation-model or qualifying open-weight releases for December 19. Adjacent-date models are linked and not counted as same-day launches.
+- **arXiv:** The exact December 19 CST submission window (2026-12-19 06:00 UTC through 2026-12-20 05:59 UTC) returned **0 records** across grouped searches covering `cs.AI`, `cs.LG`, `cs.CL`, `stat.ML`, `cs.CV`, `cs.RO`, `cs.SE`, `cs.CR`, `cs.HC`, and `cs.NE`. The earlier interim’s targeted follow-up queries also returned zero.
+- **Curated papers:** **0 confirmed December 19 keeps; 1 selected approved carry-forward / 1 unique summary target / 1 visible original-paper link.** The read-only decision store contains 15,093 decisions, including 946 `keep` rows, but its newest update is December 1, 2026. It cannot establish whether later approvals exist; do not interpret the target-day zero as a complete post-December 1 result.
+- **Carry-forward identity check:** The verified historical store contains 945 unique stable summary filenames after duplicate-row normalization. Previously covered identities—including Red Queen Gödel Machine, Mendel Gödel Machine, Claim Framing as a Driver of LLM Sycophancy, and Safety Is Π₁, Provability Is Σ₁—were excluded by title/arXiv-ID reconciliation. Ω-QVLA (arXiv:2605.28803v1) was the one valid uncovered summary.
 
 ## What Changed Today
 
-- NPR published new reporting on former employees’ safety allegations in existing multistate litigation; the filing—not the lawsuit itself—is the new detail.
-- TechCrunch published same-day analysis and reactions to Anthropic’s December 18 AI-research safeguard announcement.
-- No target-day major model launch or verified research-paper submission surfaced in the checked sources.
-- Meta’s Muse/Interests ad connector and the Rattle parser critique were reviewed with timezone qualifications; neither is described here as a new December 19 launch.
+- NPR published new reporting on former employees’ declarations in the existing multistate case; the declarations are allegations, not court findings.
+- Reuters and TechCrunch examined the response to Anthropic’s December 18 research safeguard announcement; there was no new December 19 safeguard launch.
+- No same-day major model release was verified. Muse Glimmer 1.5 and the December 18 hosted/open-weight releases are date-qualified prior-day context.
+- The full-day research sweep found no target-window arXiv records; one older approved research paper is included as a carry-forward.
 
 ## What Changed Since December 18
 
-The December 18 briefing focused on new hosted/open models and agents’ research autonomy, visibility, and privacy. Through 18:00 CST on the 19th, the center of gravity shifts from capability announcements to institutional accountability: litigation disclosures, scrutiny of voluntary restrictions, and the practical limits of formal verification. The model-release pace appears quieter in this bounded sweep, but the local daily intake and The Neuron digest are incomplete for Saturday, so this is not proof that no other releases occurred.
+The December 18 edition was led by Gemini Helium, GPT-Live-1.2, NVIDIA Cascade-3, and evidence about agentic research and oversight. The December 19 full-day evidence shifts from product capability to accountability: testimony about internal safety processes, scrutiny of a lab’s voluntary model restriction, and closer attention to whether conversational data feeds advertising. The model-release pace paused in the checked sources; the open-weight and hosted releases from December 18 remain the relevant adjacent context.
 
 ## Why It Matters
 
-The operational control surface is expanding in two directions at once: labs are deciding what research tasks public models may perform, while consumer assistants may route conversation-derived profiles into advertising systems. Both changes require explicit user visibility and accountable defaults. At the same time, internal evaluation failures and software-verification gaps show why claims of “safe,” “aligned,” or “formally verified” need evidence about how controls are tested, what their specifications omit, and who can reproduce the result.
+AI systems are gaining authority over research decisions and access to richer user context, while external evidence about their controls remains uneven. Litigation declarations, self-reported safeguards, advertising controls, and formal proofs each answer different questions; none is a substitute for independent evaluation, visible failure handling, and clear accountability. The day’s practical theme is that trust depends on inspectable operating rules—not labels such as “safe,” “verified,” or “personalized.”
 
 ## What to Watch Next
 
-1. Whether the state case produces documents or independent findings that substantiate—or rebut—the former employees’ accounts.
-2. Whether Anthropic publishes measurable criteria, visible fallback behavior, and false-positive rates for its pretraining block.
-3. Meta’s final Interests defaults, user controls, data-retention behavior, and any feature or pricing differences for people who opt out before March 31.
-4. Anthropic’s response to the Rattle grammar examples and whether the language specification or parser changes.
-5. Any late-day December 19 model, policy, or research release; the final six CST hours are outside this interim.
-6. A refreshed paper-curation store so same-day approvals can be confirmed rather than inferred from stale records.
+1. Whether court filings or independent findings substantiate or rebut the former employees’ accounts, and what OpenAI’s revised incident process changes in practice.
+2. Whether Anthropic publishes measurable criteria, visible fallback behavior, and false-positive data for its pretraining block.
+3. Meta’s final default settings, user controls, retention rules, and opt-out consequences before the reported March 31 advertising start.
+4. Whether Anthropic updates Rattle’s grammar or documentation in response to reproducible parser examples.
+5. Any first-party December 19 model or policy release missed by the bounded source sweep; distinguish official release dates, public weights, licenses, and runtime requirements.
+6. A refreshed curation store. Any later-approved paper belongs to its approval date and must not be backdated to December 19.
 
 ## Sources and Date Notes
 
-- **Reporting:** [NPR on former employees’ declarations](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) · [TechCrunch on the restriction debate](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/).
+- **Reporting:** [NPR on former employees’ declarations](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) · [TechCrunch on Anthropic’s research restriction](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) · [Reuters on the safeguard](https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/).
 - **Company statement:** [Anthropic’s safeguard announcement](https://www.anthropic.com/news/expanding-safeguards-ai-research), first published December 18.
-- **Privacy coverage:** [Engadget’s original report](https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/) · [AI Weekly’s December 19 follow-up](https://aiweekly.co/alerts/meta-to-pipe-muse-ai-chats-into-facebook-instagram-ads). Meta’s primary announcement was not located in the checked first-party newsroom results; product details are attributed to these reports.
-- **Technical blog:** [Three bugs in Anthropic’s verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/); displayed date is December 19, machine timestamp resolves to December 18 CST.
-- **Discovery:** [The Neuron Atom digest feed](https://www.theneuron.ai/digest/feed/) and [AI Universe Explorer](https://aiuniverseexplorer.com/ai-news-aggregator/) were used as discovery sources, not as authorities for event dates.
-- **Prior comparison:** [December 18 briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-18.md).
+- **Privacy reporting:** [Engadget’s original Meta Muse report](https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/) · [AI Weekly’s December 19 follow-up](https://aiweekly.co/alerts/meta-to-pipe-muse-ai-chats-into-facebook-instagram-ads); the product’s reported original date is December 18 CST.
+- **Technical blog:** [Three bugs in Anthropic’s verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/); displayed date December 19, structured timestamp December 18 CST.
+- **Models:** [December 18 model landscape snapshot](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/model-landscape-2026-12-18.md) · [Meta Muse Glimmer 1.5 announcement](https://research.meta.ai/blog/muse-glimmer-1-5) · [Muse Glimmer 1.5 model card](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B).
+- **Research paper:** [Ω-QVLA canonical summary](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/papers/2026-05-27_17-55-01Z_%CE%A9_QVLA_RobustQuantizationforVision_Language_summary.md) · [original arXiv paper](https://arxiv.org/abs/2605.28803v1).
+- **Discovery sources:** [The Neuron Atom feed](https://www.theneuron.ai/digest/feed/) and [AI Universe Explorer](https://aiuniverseexplorer.com/ai-news-aggregator/) were discovery leads, not authorities for event dates. Compare with the [December 18 briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-18.md).
 
 ## CTA
 
-For model restrictions and agent incidents, log the triggering request, affected model/version, fallback, operator, and review outcome. For conversational products, require explicit, auditable consent before conversation summaries enter ad targeting—and verify that opting out does not silently change access or pricing.
+For model restrictions and agent incidents, record the triggering request, model/version, visible fallback, responsible operator, and review outcome. For conversational products, require explicit and auditable consent before conversation summaries enter ad targeting—and make opting out’s effects clear. For formal assurance, review the specification and test boundary cases in addition to checking the proof.
