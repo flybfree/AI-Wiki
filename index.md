@@ -3532,3 +3532,5 @@ tags: ['wiki']
 - [[2026-12-18_Stayingintheloop_Measuringhumanoversightofagent-me.md]] : Staying in the loop: Measuring human oversight of agent-mediated AI research
 - [[2026-12-18_WhyEurope_ssearchdatasharingmandateputsusers_priva.md]] : Why Europe’s search data sharing mandate puts users’ privacy at risk
 - [[2026-12-18_TinkerBench_MeasuringAgentPerformanceonFine-Tuning.md]] : TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks
+- [[2026-12-19_Don_tpayClaudeAPIrates.md]] : Don't pay Claude API rates
+- [[2026-12-19_BigPharmaIsBettingonAItoTransformDrugDevelopment-B.md]] : Big Pharma Is Betting on AI to Transform Drug Development - Barron's

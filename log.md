@@ -18479,3 +18479,5 @@ tags: ['wiki']
 ## [2026-12-18 21:31] ingest | 2026-12-18_Stayingintheloop_Measuringhumanoversightofagent-me.md
 ## [2026-12-18 21:31] ingest | 2026-12-18_WhyEurope_ssearchdatasharingmandateputsusers_priva.md
 ## [2026-12-18 21:31] ingest | 2026-12-18_TinkerBench_MeasuringAgentPerformanceonFine-Tuning.md
+## [2026-12-19 21:29] ingest | 2026-12-19_Don_tpayClaudeAPIrates.md
+## [2026-12-19 21:29] ingest | 2026-12-19_BigPharmaIsBettingonAItoTransformDrugDevelopment-B.md
