@@ -87,6 +87,7 @@ GitHub-friendly copy: [wiki-topic-index-github.md](wiki-topic-index-github.md)
 
 ### Recent industry signal
 
+- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-19.md|Summary: Daily AI Intelligence Briefing — 2026-12-19 (AI-only interim through 18:00 CST)]] — former employees’ safety allegations in existing litigation, scrutiny of Anthropic’s research safeguard, and date-qualified Meta/Rattle context; no verified Dec 19 major model launch; 0 confirmed keeps; curation stale since Dec 1
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-18.md|Summary: Daily AI Intelligence Briefing — 2026-12-18 (canonical full-day final)]] — Gemini Helium and GPT-Live-1.2; NVIDIA Cascade-3; agentic-research oversight, specialization, TinkerBench, Skydive Windows, and DMA privacy; 0 confirmed keeps; curation stale since Dec 1
 - [[concepts/llm-models/model-landscape-2026-12-18.md|Model Landscape Snapshot — 2026-12-18]] — first-party dates, weights, licenses, and runtime checks, with prior-day timezone qualifications
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-12.md|Summary: Daily AI Intelligence Briefing — 2026-12-12]] — Saturday edition; former OpenAI/Anthropic safety staff back California frontier-AI pacing legislation; Dec 11 model/risk developments are date-labeled context, not new Saturday launches; no confirmed paper keeps, arXiv query rate-limited
