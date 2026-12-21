@@ -1,0 +1,18 @@
+---
+title: Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution
+published: 2026-12-17T13:52:32Z
+authors: Nuo Chen, Qian Wang, Bingsheng He, Ramayya Krishnan
+url: http://arxiv.org/abs/2612.28704v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution
+
+## Abstract
+Natural-language hypothesis discovery can reveal interpretable patterns in text, but the statistical objectives used to select them may not align with the population claims researchers seek to investigate. We introduce estimand-aligned natural-language hypothesis discovery, a framework in which a declared research design guides candidate evaluation and selection. Document-level measurements make predicates testable, and effect estimates with uncertainty quantify their support under the specified design. We develop a testbed for natural-language discovery concerning the machine-learning community, drawing on a decade's worth of public submissions and peer reviews from a broad-scope venue, including accepted and rejected papers. We use this testbed to investigate what the machine-learning community recognizes as a contribution. Across the transition to the LLM era, our temporal analysis suggests that enabling further research is gaining prominence as a claimed contribution through reusable datasets. While papers place less emphasis on theoretical contributions, reviews express fewer novelty objections and more requests for specific empirical support. Further decision analysis suggests that judgments about contribution clarity and evidential support improve acceptance prediction beyond rating and year. Accounting for rating-dependent associations reveals additional predictive value of novelty criticism. Together, these applications show how explicit statistical objectives influence what can be learned about scientific contributions and their evaluation.
+
+## Metadata
+- **Published**: 2026-12-17T13:52:32Z
+- **Authors**: Nuo Chen, Qian Wang, Bingsheng He, Ramayya Krishnan
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.28704v1)

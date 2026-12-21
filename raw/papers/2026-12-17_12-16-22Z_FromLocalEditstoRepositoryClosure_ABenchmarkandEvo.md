@@ -1,0 +1,18 @@
+---
+title: From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents
+published: 2026-12-17T12:16:22Z
+authors: Ruohan Xu, Anjie Xu, Leye Wang
+url: http://arxiv.org/abs/2612.28517v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents
+
+## Abstract
+Current large language model agents can perform local LaTeX edits, but they struggle to maintain consistency across paper repositories. Open-loop editing also lacks mechanisms for continuous verification and correction. We define reliable scientific writing as preserving valid content while achieving Run Closure, Synchronization Closure, and Delivery Closure. Within this framework, we introduce TexAgent-Skills, which provides detailed LaTeX domain knowledge, establishes a closed-loop verification workflow, and evolves through failure feedback. To evaluate agents' closed-loop authoring capabilities, we construct TexAgentBench with 750 repository-level cases across six task families and 21 subtypes. Across three agent--model configurations, TexAgent-Skills improves average Completion on TexAgentBench from 0.614 under the No skill condition to 0.856. These results show that closed-loop verification helps improve the reliability of LaTeX authoring.
+
+## Metadata
+- **Published**: 2026-12-17T12:16:22Z
+- **Authors**: Ruohan Xu, Anjie Xu, Leye Wang
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.28517v1)

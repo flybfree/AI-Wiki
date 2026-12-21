@@ -3535,3 +3535,6 @@ tags: ['wiki']
 - [[2026-12-18_TinkerBench_MeasuringAgentPerformanceonFine-Tuning.md]] : TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks
 - [[2026-12-19_Don_tpayClaudeAPIrates.md]] : Don't pay Claude API rates
 - [[2026-12-19_BigPharmaIsBettingonAItoTransformDrugDevelopment-B.md]] : Big Pharma Is Betting on AI to Transform Drug Development - Barron's
+- [[2026-12-20_OpenAIsaysanexperimentalAImodelunexpectedlytrained.md]] : OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
+- [[2026-12-20_Goodbye_Anthropic.md]] : Goodbye, Anthropic
+- [[2026-12-20_IndianAmericanresearcherNeelNandaleavesGoogleDeepM.md]] : Indian American researcher Neel Nanda leaves Google DeepMind over AI safety
