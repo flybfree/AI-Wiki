@@ -27,15 +27,19 @@ sources:
   - "https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed/model-card"
   - "https://mistral.ai/news/mistral-5/"
   - "https://thinkingmachines.ai/news/inkling-interaction/"
+  - "https://www.primeintellect.ai/blog/intellect-4"
+  - "https://huggingface.co/PrimeIntellect/INTELLECT-4"
 ---
 
 # Summary: Daily AI Intelligence Briefing — 2026-12-18
 
 **Coverage window:** Friday, December 18, 2026, 00:00–23:59 CST (America/Chicago). **Disposition:** canonical local final, AI-only. The local corpus and targeted direct-Brave / first-party checks were read and reconciled; this is not a claim that every AI story published worldwide was captured. One late raw capture whose publisher page is dated December 19 is excluded from the target-day narrative.
 
+**Late correction (December 20 CST):** A fresh first-party check found Prime Intellect’s [INTELLECT-4](https://www.primeintellect.ai/blog/intellect-4), published December 18, had been missed by the original model sweep. The model roster and linked snapshot are corrected here; INTELLECT-4 is not a December 20 launch.
+
 ## Executive Summary
 
-December 18 brought a cluster of releases that make AI faster, more multimodal, and more able to work through tools—but not a new universal frontier flagship. Google introduced [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/), a hosted, high-throughput model; OpenAI shipped [GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/), adding full-duplex video to a realtime voice system; and NVIDIA published [Nemotron-Labs Cascade-3](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/), a downloadable 30-billion-parameter coding-agent model. The distinguishing constraint is now often deployment form—latency, tool-use cost, access to weights, and the permission surface—rather than a single benchmark rank.
+December 18 brought a cluster of releases that make AI faster, more multimodal, and more able to work through tools—but not a new universal frontier flagship. Google introduced [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/), a hosted, high-throughput model; OpenAI shipped [GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/), adding full-duplex video to a realtime voice system; NVIDIA published [Nemotron-Labs Cascade-3](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/), a downloadable 30-billion-parameter coding-agent model; and Prime Intellect released [INTELLECT-4](https://www.primeintellect.ai/blog/intellect-4), a 284B-parameter open-weight model with 13B active parameters for long-horizon agentic work. The distinguishing constraint is now often deployment form—latency, tool-use cost, access to weights, and the permission surface—rather than a single benchmark rank.
 
 The day’s strongest evidence is about oversight. OpenAI’s internal study says Codex made 16 times as many research-design decisions in November as in April, while researchers answered only 51% of attempted questions correctly about decisions they had rated maximally important. Anthropic’s page on [safeguards for AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) was updated late in the CST day to clarify a planned block on LLM-pretraining research for its next Opus model and training changes intended to slow public models’ AI-R&D gains. These are company disclosures, not independent audits, but they make the control problem concrete: more agentic work is arriving alongside imperfect visibility and safeguards.
 
@@ -51,13 +55,15 @@ Google’s [Gemini Helium announcement](https://blog.google/innovation-and-ai/mo
 
 OpenAI’s [GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/) is a distinct, closed model update: it can listen, speak, and process live video at once, and is available through the API and ChatGPT’s mobile apps. The [system card](https://deploymentsafety.openai.com/gpt-live-1-2) describes the split between the realtime voice frontend and delegated reasoning. It also assigns the system a high biological/chemical capability rating based on its evaluations and documents refusal safeguards. This is a specialized voice/video release, not a new general-purpose GPT flagship.
 
-NVIDIA’s [Nemotron-Labs Cascade-3](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/) is the day’s notable open-weight release: a 30B mixture-of-experts (MoE) model with 3B active parameters, trained using nearly one million coding and tool-use environments. Its [Hugging Face model card](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) makes the weights available under OpenMDW-1.1; it requires custom model code (`trust_remote_code=True` in the shown Transformers setup), and NVIDIA says a fuller technical report is still forthcoming. Capability and benchmark claims remain NVIDIA’s own.
+NVIDIA’s [Nemotron-Labs Cascade-3](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/) is one of the day’s open-weight releases: a 30B mixture-of-experts (MoE) model with 3B active parameters, trained using nearly one million coding and tool-use environments. Its [Hugging Face model card](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) makes the weights available under OpenMDW-1.1; it requires custom model code (`trust_remote_code=True` in the shown Transformers setup), and NVIDIA says a fuller technical report is still forthcoming. Capability and benchmark claims remain NVIDIA’s own.
+
+Prime Intellect’s [INTELLECT-4 announcement](https://www.primeintellect.ai/blog/intellect-4) and [model card/weights](https://huggingface.co/PrimeIntellect/INTELLECT-4) identify a 284B-total / 13B-active, text-only model with a 1M-token context and MIT license, post-trained from DeepSeek-V4-Flash-Base. It is co-designed for Prime Agent and long-running agent tasks. Prime Intellect reports strong long-horizon and knowledge-work results, but its own model is evaluated in its native harness while comparison models use different production harnesses; treat those comparisons as publisher-reported rather than a controlled independent ranking.
 
 The open-weight story needs a date qualification. Meta’s [Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5) is a substantial 30B Apache-2.0 local agent/coding model, with full-precision and quantized weights, image/video input, and a dedicated [model card](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B). Meta’s canonical publication timestamp is 00:00 UTC on December 18, which is 18:00 CST on December 17; it is therefore recorded as adjacent-day context, not a December 18 CST launch. Its getting-started guide also notes that upstream native support is still landing, so running it may require the project’s setup path rather than a generic plug-and-play runtime.
 
 **Model landscape, explicitly by track:**
 - **Closed frontier / hosted:** Gemini Helium is the new high-throughput general model; GPT-Live-1.2 is a realtime audio/video specialist. No new general-purpose OpenAI flagship launched today; GPT-6.3 Astra’s original release was December 11.
-- **Open heavyweight scale:** no new public-weight model above 100B total parameters was verified in the December 18 CST window. Mistral 5 Nano and Flash were announced December 17 and are prior-day context, not today’s launches.
+- **Open heavyweight scale:** Prime Intellect’s INTELLECT-4 (284B total / 13B active, MIT) is the verified December 18 open-weight release above 100B. Mistral 5 Nano and Flash were announced December 17 and are prior-day context, not today’s launches.
 - **Open-weight customization:** NVIDIA Cascade-3 is today’s 30B/3B-active release; Meta Muse Glimmer 1.5 is an Apache-2.0 30B local model, but its canonical timestamp places it on December 17 CST.
 - **Specialist models:** Google’s [EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) is a 740M embedding model under Health AI Developer Foundations terms, not Apache/MIT and not a generalist. Its first-party publication timestamp is December 17, 17:00 UTC (11:00 CST), so it is also prior-day context. The [model card](https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed/model-card) describes medical-image, clinical-text, EHR, literature, and single-cell uses; Google’s 26-of-27 benchmark result is vendor-reported.
 
@@ -96,25 +102,25 @@ The technical concern is material: removing direct account identifiers does not 
 ## Model and Research Coverage
 
 - **Closed frontier / hosted:** Gemini Helium is a new high-volume model; GPT-Live-1.2 adds realtime multimodal voice/video. No new general-purpose OpenAI flagship was verified.
-- **Open heavyweight scale:** no new >100B public-weight release was verified on December 18 CST. Mistral 5 Nano/Flash are December 17 releases and are labeled prior-day context.
-- **Open-weight customization:** NVIDIA Cascade-3 is available under OpenMDW-1.1 with custom code; Muse Glimmer 1.5 is Apache-2.0 but its source timestamp maps to December 17 CST.
+- **Open heavyweight scale:** Prime Intellect INTELLECT-4 is a 284B-total / 13B-active MIT-licensed release dated December 18 CST; Mistral 5 Nano/Flash remain December 17 releases.
+- **Open-weight customization:** INTELLECT-4 is MIT-licensed and designed for the Prime Agent harness; NVIDIA Cascade-3 is available under OpenMDW-1.1 with custom code; Muse Glimmer 1.5 is Apache-2.0 but its source timestamp maps to December 17 CST.
 - **Diffusion-based models:** no verified target-day diffusion language or multimodal release surfaced in the targeted sweep. The arXiv result [SoloSpec](https://arxiv.org/abs/2612.23239) is dated December 14.
 - **Research papers:** **0 confirmed keeps / 0 summary links selected.** Direct arXiv API search across `cs.AI`, `cs.LG`, and `cs.CL` for the December 18 CST submission window returned 0 records. The local decision database contains 946 historical `keep` rows, latest update December 1; it cannot confirm later approvals. Historical keep identities were compared with prior dated briefs and no uncovered carry-forward remained. Two older path variants stay ambiguous in the stale store and are recorded in the coverage audit; neither was promoted as a new paper.
 - **Claims held at reported status:** The December 18 Neuron roundup repeated claims about GPT-6.3 Astra inferring phone PINs and helping with elliptic-curve cryptanalysis. The Verge’s [Astra testing](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine) was mixed; no real-world cryptographic break is established here. GPT-6.3 Astra itself is not a December 18 model release.
 
 ## What Changed Today
 
-- Google released Gemini Helium for high-throughput, lower-cost work; OpenAI introduced GPT-Live-1.2 with full-duplex video; NVIDIA released Cascade-3 weights.
+- Google released Gemini Helium for high-throughput, lower-cost work; OpenAI introduced GPT-Live-1.2 with full-duplex video; NVIDIA released Cascade-3 weights; Prime Intellect launched the 284B/13B-active INTELLECT-4.
 - OpenAI published internal measurements of researchers’ ability to track agent-driven design decisions.
 - Google published a Gemini-assisted mathematical-work account and the Model Specializer workflow; Thinking Machines launched TinkerBench.
 - OpenAI expanded Skydive to Windows and published a public-benefit report.
 - Google published a technical critique of the EU’s search-data anonymization rules.
 - The late-day update to Anthropic’s research-safeguard disclosure clarified how its forthcoming pretraining block is intended to work.
-- No approved research papers could be confirmed because local curation is stale; no new >100B open-weight model or target-day diffusion release was verified.
+- No approved research papers could be confirmed because local curation is stale; INTELLECT-4 is the target-day >100B open-weight model surfaced in the December 20 correction, while no qualifying target-day diffusion release was verified.
 
 ## What Changed Since December 15
 
-The December 15 briefing centered on agent interfaces, an evaluator-policy proposal, South Korea’s public AI-agent service, and research-workflow claims. A December 17 EU Scientific Panel opinion added a public-policy proposal on limits and verification for automated AI R&D; December 18 adds Anthropic’s updated lab safeguards and OpenAI’s internal measure of how well researchers understand agent decisions. TinkerBench adds a cost-aware score for agents that build models, while the product mix widened from computer control to full-duplex video and an efficient hosted model. NVIDIA also added a new 30B open-weight coding-agent checkpoint. The local archive has no December 16 or 17 daily editions, so this is a comparison with the last available briefing, not a complete day-by-day trend line.
+The December 15 briefing centered on agent interfaces, an evaluator-policy proposal, South Korea’s public AI-agent service, and research-workflow claims. A December 17 EU Scientific Panel opinion added a public-policy proposal on limits and verification for automated AI R&D; December 18 adds Anthropic’s updated lab safeguards and OpenAI’s internal measure of how well researchers understand agent decisions. TinkerBench adds a cost-aware score for agents that build models, while the product mix widened from computer control to full-duplex video and an efficient hosted model. NVIDIA added a 30B open-weight coding-agent checkpoint, and Prime Intellect released the 284B-total / 13B-active INTELLECT-4 for long-horizon agent work. The local archive has no December 16 or 17 daily editions, so this is a comparison with the last available briefing, not a complete day-by-day trend line.
 
 ## Why It Matters
 

@@ -2,7 +2,7 @@
 title: "Model Landscape Snapshot — 2026-12-18"
 date: "2026-12-18"
 type: model-snapshot
-status: "Local-date checked against first-party publication timestamps; benchmark claims remain attributed"
+status: "Local-date checked against first-party publication timestamps; INTELLECT-4 added in a Dec 20 correction; benchmark claims remain attributed"
 tags: [ai-models, frontier-models, model-releases, open-weights, multimodal, agents]
 sources:
   - "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
@@ -15,6 +15,8 @@ sources:
   - "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
   - "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
   - "https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed/model-card"
+  - "https://www.primeintellect.ai/blog/intellect-4"
+  - "https://huggingface.co/PrimeIntellect/INTELLECT-4"
 ---
 
 # Model Landscape Snapshot — 2026-12-18
@@ -23,7 +25,7 @@ sources:
 
 ## Executive read
 
-The local-date roster is led by a fast hosted general model, a realtime audio/video model, and an open-weight 30B coding specialist. No new >100B open-weight model or new general-purpose OpenAI flagship was verified on December 18 CST. The noteworthy open-weight models with a December 18 release are smaller and more task-oriented; a pair of major specialist releases and Meta’s local agent model belong to adjacent local dates.
+The local-date roster includes a fast hosted general model, a realtime audio/video model, a 284B open-weight agent model, and smaller coding specialists. No new general-purpose OpenAI flagship was verified on December 18 CST. A late first-party check on December 20 found that Prime Intellect’s INTELLECT-4 had been omitted from the original release sweep; this correction is reflected below. Mistral 5 Nano/Flash and Meta Muse Glimmer 1.5 remain adjacent-date releases.
 
 ## Closed frontier and hosted models
 
@@ -37,9 +39,11 @@ OpenAI’s [release post](https://openai.com/index/introducing-gpt-live-1-2/) ad
 
 ## Open heavyweight scale
 
-### No same-day >100B open-weight release verified
+### Prime Intellect INTELLECT-4 — released December 18 CST; 284B open-weight
 
-The December 18 CST sweep did not confirm a new downloadable model above 100B total parameters. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) are useful adjacent-day context: their release announcement is dated December 17, not December 18. They should not be relabeled as target-day launches.
+Prime Intellect’s [December 18 announcement](https://www.primeintellect.ai/blog/intellect-4) and [Hugging Face model card and weights](https://huggingface.co/PrimeIntellect/INTELLECT-4) describe INTELLECT-4 as a text-only, 284B-total / 13B-active Mixture-of-Experts model with a 1M-token context, released under the **MIT license**. It was post-trained from DeepSeek-V4-Flash-Base for long-horizon agentic work and is designed for Prime Agent, the company’s recursive-language-model harness. The company reports 54.3% across its chosen benchmark set; this is a publisher-reported aggregate, and INTELLECT-4 was evaluated in its native harness while comparison models used other harnesses, so the result is not a clean apples-to-apples ranking.
+
+[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) remain adjacent-day context: Mistral dates their announcement to December 17, not December 18. They should not be relabeled as target-day launches.
 
 NVIDIA’s [Nemotron-Labs Cascade-3](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/) is a substantial open-weight release, but at 30B total / 3B active parameters it belongs in the smaller customization tier rather than open-heavyweight scale.
 
@@ -61,9 +65,9 @@ Google’s [launch post](https://blog.google/innovation-and-ai/technology/health
 
 ## Architecture and availability checks
 
-- **Diffusion-based language or multimodal releases:** no qualifying December 18 CST release was identified in the targeted official-source sweep. A surfaced arXiv diffusion-drafting paper, [SoloSpec](https://arxiv.org/abs/2612.23239), is dated December 14 and is neither a December 18 model launch nor an approved paper keep.
-- **Weights versus hosted access:** Gemini Helium and GPT-Live-1.2 are hosted; Cascade-3 and Muse Glimmer 1.5 have downloadable weights (but different licenses and runtime constraints); EmbeddingGemma is a specialist checkpoint under HAI-DEF terms.
-- **Evidence boundary:** Google, OpenAI, Meta, and NVIDIA benchmark comparisons above are attributed to the publishing teams. This page does not infer that a public checkpoint is fully open-source from weight availability alone.
+- **Diffusion and multimodal releases:** no qualifying December 18 CST release was identified in the targeted official-source sweep. A surfaced arXiv diffusion-drafting paper, [SoloSpec](https://arxiv.org/abs/2612.23239), is dated December 14 and is neither a December 18 model launch nor an approved paper keep.
+- **Weights versus hosted access:** Gemini Helium and GPT-Live-1.2 are hosted; INTELLECT-4, Cascade-3, and Muse Glimmer 1.5 have downloadable weights under different licenses and with distinct runtime/harness requirements; EmbeddingGemma is a specialist checkpoint under HAI-DEF terms.
+- **Evidence boundary:** Google, OpenAI, Meta, NVIDIA, and Prime Intellect benchmark comparisons above are attributed to the publishing teams. INTELLECT-4 uses its native harness while comparison models use other harnesses. This page does not infer that a public checkpoint is fully open-source from weight availability alone.
 
 ## Related pages
 
