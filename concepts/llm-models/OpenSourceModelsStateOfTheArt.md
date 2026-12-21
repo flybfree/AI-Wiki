@@ -1,6 +1,7 @@
 ---
 title: "Open-Source Models State of the Art — 2026-12-05"
 date: 2026-12-05
+updated: 2026-12-21
 status: draft
 tags: ["wiki", "open-source-models", "foundation-models", "state-of-the-art", "local-use", "gguf", "quantization", "2026-12-05"]
 ---
@@ -9,7 +10,9 @@ tags: ["wiki", "open-source-models", "foundation-models", "state-of-the-art", "l
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 
-This page tracks the current open-weight frontier and the models most relevant for local deployment. The snapshot is refreshed through 2026-12-05. Qwen4-35B-A3B is the latest verified general-purpose Qwen4 checkpoint with public Apache-2.0 weights: 35B main parameters, about 3B active, and a native 1,048,576-token context, plus additional n-gram embedding/MTP components. Soket AI's EKA-1 adds a distinct hybrid Mamba-2/MoE model for math, code, reasoning, and Indian languages; its Apache-2.0 post-trained checkpoint is public, while the base model and RL-finished agentic/safety results are not. MiniMax M4 is not included as downloadable weights: MiniMax says publication will follow safety evaluations. MedGemma 2 is an open healthcare developer model, not a clinical product. This page distinguishes open-source artifacts, open weights under model-specific terms, and proprietary or preview-only models; sparse activation does not erase total-weight storage requirements.
+This page tracks the current open-weight frontier and the models most relevant for local deployment. The original snapshot date is 2026-12-05; this maintained revision is refreshed through 2026-12-21. Qwen4-35B-A3B remains the latest verified general-purpose Qwen4 checkpoint with public Apache-2.0 weights: 35B main parameters, about 3B active, a native 1,048,576-token context, and additional n-gram embedding/MTP components.[11]
+Meta's Muse Glimmer 1.5 is a 30B dense local agent/coding model with a perception encoder and image/video input; the source-checked December 18 snapshot records full-precision and quantized weights and flags that upstream runtime support is still landing.[15][18]
+Soket AI's EKA-1 adds a distinct hybrid Mamba-2/MoE model for math, code, reasoning, and Indian languages; its Apache-2.0 post-trained checkpoint is public, while the base model and RL-finished agentic/safety results are not. MiniMax M4 is not included as downloadable weights: MiniMax says publication will follow safety evaluations. MedGemma 2 is an open healthcare developer model, not a clinical product. This page distinguishes open-source artifacts, open weights under model-specific terms, and proprietary or preview-only models; sparse activation does not erase total-weight storage requirements.
 
 ## Semantic links
 - [Foundation Models State of the Art — 2026-08-27](https://github.com/flybfree/AI-Wiki/blob/master/concepts/2026-07-27_FoundationModelsStateOfTheArt.md) — 5 title terms overlap, shared tags: foundationmodels, stateoftheart, wiki, 5 topic terms overlap
@@ -135,9 +138,9 @@ These open-weight models produce embodied actions or trajectories rather than te
 | Fast local conversational/device agent | Nemotron 3.5 Bolt E4B; optimized for multi-turn tool use and low-memory edge workloads |
 | Best broad model under 32 GB | Qwen3.8-27B, Mistral Small 3.2 24B |
 | Local multimodal agent (24 GB checkpoint) | Nemotron 3.5 Bolt 74B-A9B 24GB; NVIDIA’s 2-bit/mixed-precision pack, images/video, tool use; check runtime GPU headroom |
-| Coding agents | Devstral Small 2, Qwen3-Coder, GLM-5.2 |
+| Coding agents | Qwen4-35B-A3B, Muse Glimmer 1.5, Devstral Small 2, Qwen3-Coder, GLM-5.2 [11][15] |
 | Deep reasoning | DeepSeek-R1-Distill-Qwen-32B, Qwen3.8-27B, Nemotron 3.5 Lightning |
-| Multimodal work | Qwen3.8-27B, Gemma 3 27B, Mistral Small 3.1 |
+| Multimodal work | Qwen4-35B-A3B, Muse Glimmer 1.5, Qwen3.8-27B, Gemma 3 27B, Mistral Small 3.1 [11][15] |
 | Local text agent under 2B | LFM3-1.7B; NVIDIA Nemotron 3.5 ASR Streaming 0.6B for speech-only workloads |
 | On-device multimodal retrieval | EmbeddingGemma 2 740M; embedding model, not a generative assistant |
 | Frontier long-context multimodal agents | Qwen3.8-Flash-Next; Nemotron 3.5 Super VL; both require accelerator-class memory |
@@ -190,6 +193,34 @@ NVIDIA publishes a third-party [NVFP4 conversion](https://huggingface.co/nvidia/
 
 **Best fit:** long-context, multimodal agent research on accelerator-backed systems. **Main caveat:** sparse activation improves compute efficiency, not the model's total memory footprint; the open-weight preview and managed production API are separate products.
 
+## Qwen4-35B-A3B spotlight
+
+[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) is the first verified public open-weight Qwen4 checkpoint.[11]
+The Qwen team announced it on December 3 CST; the Hugging Face launch page displays December 4.[12][13]
+The model is Apache-2.0, accepts text, image, and video input, and has a native 1,048,576-token context. Its card describes 35B main-model parameters and roughly 3B active per token, plus n-gram embedding and multi-token-prediction (MTP) components.[11]
+The active count describes compute, not the full checkpoint's storage or memory needs.[11]
+
+For local use, [Unsloth's Qwen4 guide](https://unsloth.ai/docs/models/qwen4) documents a 3-bit GGUF configuration around 18 GB total memory.[14]
+Treat that as a configuration-specific guide, not a general guarantee; KV-cache use grows with context, and runtime/hardware support must be checked for the chosen quantization.[14]
+Qwen4-Max remains a hosted model and is not part of this open-weight entry; see the [[LLM Release Tracker]].
+
+**Best fit:** local multimodal coding and agent experiments where downloadable weights and long context matter. **Main caveat:** the full checkpoint is much larger than the 3B active-parameter figure suggests.[11]
+
+## Muse Glimmer 1.5 spotlight
+
+Meta's [Muse Glimmer 1.5 announcement](https://research.meta.ai/blog/muse-glimmer-1-5) and [model card](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) identify a 30B dense model with a perception encoder, image/video input, and local agent/coding use.[15][18]
+The source-checked [December 18 model snapshot](model-landscape-2026-12-18.md) records full-precision and quantized weights under Apache 2.0 and notes that upstream runtime support is still landing.[15][18]
+Meta also publishes a [developer model page](https://dev.meta.ai/models/muse-glimmer) and [API docs](https://dev.meta.ai/docs/muse-glimmer); inspect those before serving, because their exact runtime requirements were not reviewed in this update.[16][17]
+The official Hugging Face pages for INT4, NVFP4, and GGUF variants resolve, but their individual file lists and license metadata were not re-checked in this update.[19][20][21]
+Meta displays December 18, while the canonical publication timestamp is December 18 00:00 UTC (December 17 at 18:00 CST).[15][18]
+
+Meta's benchmark and “best-in-class” language is publisher-reported, not independent validation.[15]
+The base-model card is the source for the published specifications.[18]
+Check the target variant's file list and license before deploying; those details were not independently verified here.[19][20][21]
+The older August MuseGlimmer entry is retained as historical coverage; do not transfer its quantization or serving details to 1.5.
+
+**Best fit:** local multimodal agent and coding workflows where downloadable weights and image/video input matter. **Main caveat:** the accessible source record does not establish a universal memory target or context limit for every variant.
+
 ## Liquid Foundation Models: LFM3 and LFM2.5
 
 Liquid AI's [LFM3 release](https://www.liquid.ai/blog/lfm3) (October 27, 2026) is a six-model, roughly 2B-class family spanning text, vision, audio, omni, and decision specializations. Liquid describes the models as open-weight under its [LFM Open License 1.0](https://docs.liquid.ai/lfm/models/complete-library). The text model, [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B), has a 256K context window, native tool calling, and is sized at about 1 GB at 4-bit quantization. Liquid's tri-hybrid architecture combines gated short convolutions, sliding-window attention, and global attention; the company reports 22T pretraining tokens and a tool-use-focused post-training stage.
@@ -210,7 +241,9 @@ The broader [LFM2.5 family](https://docs.liquid.ai/lfm/models/complete-library) 
 
 [Ornith-1.5](https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B) is a family of open-weight models from Ornith AI focused on coding agents and end-to-end self-improvement.[3] Its training loop jointly improves task generation, scaffold construction, and solution rollouts instead of treating the task set and agent harness as fixed; the model therefore learns both how to solve tasks and how to search for solutions more effectively.[3]
 
-The family spans a 9B dense model, a 35B-A3B mixture-of-experts (MoE) model that activates about 3B parameters per token, and a 397B MoE flagship.[3][4] The 35B-A3B checkpoint is the practical local option: Ornith reports 67.8 on Terminal-Bench 2.1 with Terminus-2, 68.5 with Claude Code, 79 on SWE-bench Verified, and 59.6 on SWE-bench Pro.[3] The flagship reports 86.1 on Terminal-Bench 2.1 and 86 on SWE-bench Verified, but its roughly 800 GB BF16 footprint requires multi-GPU serving.[4]
+The family spans a 9B dense model, a 35B-A3B mixture-of-experts (MoE) model that activates about 3B parameters per token, and a 397B MoE flagship.[3][4]
+The 35B-A3B checkpoint is the practical local option: Ornith reports 67.8 on Terminal-Bench 2.1 with Terminus-2, 68.5 with Claude Code, 79 on SWE-bench Verified, and 59.6 on SWE-bench Pro.[3]
+The flagship reports 86.1 on Terminal-Bench 2.1 and 86 on SWE-bench Verified, but its roughly 800 GB BF16 footprint requires multi-GPU serving.[4]
 
 The results are promising but should be read as model-card claims: Ornith says its results are averaged over five runs, while the benchmarks use different harnesses, context windows, timeouts, and judge models.[3][4] An independent overview describes Ornith-1.5-35B-A3B as a strong coding-agent model, but also recommends starting below the full 262K context on constrained hardware and increasing it only when the workload needs it.[5]
 
@@ -220,7 +253,9 @@ The results are promising but should be read as model-card claims: Ornith says i
 
 NVIDIA’s Nemotron 3.5 Bolt release is a *two-model local family*, not one checkpoint. **Bolt 74B-A9B 24GB** is a vision-language model with 74B total parameters and 9B active per token. It uses a hybrid Mamba-2/Transformer LatentMoE backbone with a C-RADIO v4-H vision encoder, accepts text, images, and video, supports up to 256K context, and is packed to a 24GB model target using IQ2_XXS expert weights plus mixed precision for other layers.[6][7] NVIDIA positions it for local tool-using agents, browsing, and terminal work; the published benchmark and speed claims are vendor-reported. The 24GB figure is a checkpoint target, not a universal runtime guarantee: NVIDIA documents RTX Spark with llama.cpp and DGX Spark with vLLM; the Hugging Face card also lists A100, H100-80GB, and Blackwell for its vLLM recipe.
 
-**Bolt E4B 4GB** is the smaller edge model: 8B total parameters and 4B effective, post-trained from Gemma 4 E4B. It is text-only, has 64K context, and focuses on concise conversation, multi-turn tool use, instruction following, and grounding for voice/device assistants and embedded interfaces.[8][9] The Q4_K_M GGUF is 6.18GB on disk; NVIDIA targets roughly 4GB of runtime memory in its described workloads, so the “4GB” label is not the download size.[8][9]
+**Bolt E4B 4GB** is the smaller edge model: 8B total parameters and 4B effective, post-trained from Gemma 4 E4B. It is text-only, has 64K context, and focuses on concise conversation, multi-turn tool use, instruction following, and grounding for voice/device assistants and embedded interfaces.[8][9]
+The Q4_K_M GGUF is 6.18GB on disk.[10]
+NVIDIA targets roughly 4GB of runtime memory in its described workloads, so the “4GB” label is not the download size.[8][9]
 
 Both are open-weight releases under NVIDIA’s OpenMDW-1.1 terms, not Apache/MIT-licensed checkpoints. Treat capability comparisons as vendor evidence until independently reproduced.[7][9]
 
@@ -243,6 +278,7 @@ Google's [Gemma release log](https://ai.google.dev/gemma/docs/releases) lists **
 | Model | Why it matters | Main caveat |
 |---|---|---|
 | [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | 1.1T-total/55B-active open-weight agent/coding generalist; Amazon positions it around speed, cost and enterprise self-hosting | Custom license, very large full checkpoint, and benchmark/inference claims are publisher-reported; not a compact local model |
+| [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Public Apache-2.0 Qwen4 checkpoint; 35B main / about 3B active, plus n-gram/MTP components; native 1M context; multimodal open generalist | Full checkpoint remains large despite sparse activation; local memory depends on quantization, context, and runtime |
 | [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Compact dense multimodal model with long context, controllable reasoning, and strong coding/agent results | Vendor-reported benchmarks; dense local inference can be bandwidth- and latency-bound |
 | [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Experimental sparse, multimodal long-context architecture preview; 6B active parameters | Large total model and Qwen Community License; not a consumer-local checkpoint |
 | [Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Balanced multimodal + agentic coding model with a strong open-weight footprint | Heavier deployment than compact local specialists |
@@ -251,7 +287,7 @@ Google's [Gemma release log](https://ai.google.dev/gemma/docs/releases) lists **
 | [Nemotron 3.5 Super VL 120B-A12B](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4) | Open 120B/12B-active multimodal agent with 1M context | NVFP4 package is 75.1 GB; accelerator-backed deployment |
 | [Kimi K3](https://platform.kimi.ai/docs/guide/kimi-k3-quickstart) | Frontier open-weight model with huge context and agentic coding focus | More of a frontier pressure test than a lightweight local model |
 | [Inkling-Small](https://thinkingmachines.ai/news/inkling-small/) | Open-weights MoE with 276B total parameters, 12B active, 1M-token context, and variable thinking effort | Still large and customization-oriented rather than compact |
-| [MuseGlimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model) | Apache 2.0 30B model optimized for always-on local agents, tool use, coding, multimodal input, and failure recovery | Requires roughly 17–20 GB for the quantized model plus runtime headroom |
+| [Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5) | 30B dense local agent/coding model with perception encoder and image/video input; full/quantized weights recorded in the [source-checked snapshot](model-landscape-2026-12-18.md).[15][18] | Meta benchmarks are publisher-reported; context limits, per-variant files/licenses, and upstream runtime support require exact-checkpoint verification |
 | [IFM K2 Horizon](https://ifm.ai/k2/press-release) | Fully open fleet spanning 0.9B to 375B, with weights, code, training data, and methods; includes local-use 32B and 36B-A4B variants | Performance claims are new and largely vendor-reported; the 375B flagship is not consumer-local |
 | [Nemotron 3.5 Lightning](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-lightning-delivers-fast-accurate-specialized-task-execution-for-long-running-agents/) | Open 30B MoE with 3B active parameters, optimized for fast, high-volume execution inside long-running agents | Execution specialist rather than a broad frontier generalist; benchmark and serving results are NVIDIA-reported |
 | [GLM-5.3-Flash](https://huggingface.co/docs/transformers/main/en/model_doc/glm5_next) | Native multimodal 320B MoE with 18B active parameters, hybrid sparse/linear attention, and 1M context | Very large total footprint; official capability claims need independent benchmarking |
@@ -282,6 +318,7 @@ This subsection is for models that matter because they can actually be run, tune
 | Model / derivative | Local form | Why it matters |
 |---|---|---|
 | [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Official Transformers checkpoint; [Unsloth GGUF](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF) and local runtimes | A 27B Apache-licensed multimodal model that fits in roughly 17 GB at Q4_K_M and can serve local coding/agent workloads |
+| [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Official checkpoint plus [Unsloth 3-bit GGUF guidance](https://unsloth.ai/docs/models/qwen4) | Local multimodal/coding candidate; Unsloth documents an approximately 18 GB total-memory 3-bit setup, but context cache and runtime add overhead |
 | [Qwen3.8-Flash-Next NVFP4](https://huggingface.co/nvidia/Qwen3.8-Flash-Next-NVFP4) | NVIDIA mixed-precision NVFP4 conversion; Qwen base model uses the Qwen Community License | Accelerator-oriented compression of a very large checkpoint; vLLM version and MTP support are specific requirements |
 | [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) | Text model; about 1 GB at 4-bit; 256K context; native tool use | Strong compact local-agent candidate; Liquid reports results on its own agent benchmarks |
 | [LFM2.5-2.6B](https://huggingface.co/LiquidAI/LFM2.5-2.6B) / [LFM2.5-24B-A2B](https://huggingface.co/LiquidAI/LFM2.5-24B-A2B) | Small dense agent and 24B/2B-active MoE options; official GGUF/MLX/ONNX exports vary by model | Confirm context, memory, and runtime on the exact variant |
@@ -292,7 +329,7 @@ This subsection is for models that matter because they can actually be run, tune
 | [Ornith-1.5-397B](https://huggingface.co/ornith-ai/Ornith-1.5-397B) | Multi-GPU MoE serving; FP8/INT4 options | Not a consumer-local model despite sparse activation |
 | [Ornith-1.0 family](https://huggingface.co/collections/deepreinforce-ai/ornith-10) | Dense / MoE checkpoints for local deployment | Designed for agentic coding and self-scaffolding workflows |
 | [VibeThinker-1.5B](https://huggingface.co/WeiboAI/VibeThinker-1.5B) | Tiny dense checkpoint | Useful for low-cost experiments, edge cases, and fine-tune baselines |
-| [MuseGlimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model) | Approximately 4-bit quantization; K-Quant-17GB and speculative decoding with DFlash | Targets 24–32 GB consumer hardware and local, responsive agent interaction |
+| [Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5) | [INT4](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4), [NVFP4](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4), and [GGUF](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF) repository pages (reachable; file lists and license metadata not checked here) | 30B dense local agent/coding candidate; the [source-checked snapshot](model-landscape-2026-12-18.md) records full/quantized Apache-2.0 weights.[18] Exact variant memory/runtime remains unverified.[19][20][21] |
 | [IFM K2 Horizon 32B](https://huggingface.co/IFM/K2-Horizon-32B-GGUF) / [MoVA 36B-A4B](https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B-GGUF) | Apache 2.0 local-use checkpoints; MoVA activates about 4B parameters and the fleet shares deployment interfaces across sizes | Verify quantization, context, and runtime support before treating vendor efficiency claims as measured local performance |
 | [Nemotron 3.5 Lightning](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-lightning-delivers-fast-accurate-specialized-task-execution-for-long-running-agents/) | NVFP4, speculative decoding with DFlash/DSpark, and deployment from RTX PCs/DGX Spark through data centers | Designed for low-latency tool calls, validation, code review, and other high-volume agent execution |
 | [Nemotron 3.5 Bolt 74B-A9B 24GB](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB) | NVIDIA’s IQ2_XXS / mixed-precision 24GB checkpoint; GGUF for llama.cpp and vLLM path for DGX Spark | 74B total / 9B active multimodal agent; verify exact GPU, context, and runtime support before assuming the 24GB target |
@@ -344,6 +381,7 @@ These discussion notes are retained from earlier 2026 research passes; they are 
 
 ## Progress log
 
+- **2026-12-21** — Refreshed the maintained open-weight snapshot with Qwen4-35B-A3B and Meta Muse Glimmer 1.5. Kept Qwen4-Max separate as hosted-only; recorded Muse Glimmer 1.5's Dec 17 CST local publication date, 30B dense architecture, image/video input, the source-checked Apache-2.0/full-and-quantized-weight claim, and upstream-runtime caveat. Linked variant repositories but left their individual file lists/licenses unverified; kept benchmark and hardware claims attributed.
 - **2026-12-05** — Added EKA-1 as a first-class open-weight hybrid model using Soket AI's release page, research page, model card, and December 5 technical post. Recorded its earlier Dec 1/3 checkpoint release, Apache-2.0 post-trained weights, 26.3B/3.6B-active scale, 64K context, vendor-only long-sequence throughput claims, and pending base-model/agentic-safety results.
 - **2026-12-01** — Added Amazon Ergo as a new server-scale open-weight generalist with a custom license; added CellGemma as an Apache-2.0 biology specialist with lab evidence bounded to cell lines; and recorded NVIDIA’s model wave with per-release availability distinctions. OpenAI’s Daybreak-on-Bedrock update is tracked as distribution/access, not a new model launch. Updated the interim daily briefing and release tracker.
 
@@ -383,21 +421,44 @@ These discussion notes are retained from earlier 2026 research passes; they are 
 - [Model Comparison — Ornith, Qwythos, VibeThinker, Qwen3.6, Gemma 4](../../comparisons/2026-06-30_Ornith_Qwythos_VibeThinker_Qwen3_6_Comparison.md)
 - [Summary: Inkling: Our Open-Weights Model](../../entities/article/2026-07-27_Inkling_OurOpen-WeightsModel_summary.md)
 - [Summary: Kimi-K3 Releases on HuggingFace 7/27](../../entities/article/2026-07-27_Kimi-K3ReleasesonHuggingFace7_27_summary.md)
-- [Summary: Meta MuseGlimmer — open weights 30B local coding model](../../entities/article/2026-08-10_MetaMuseGlimmer_openweights30Blocalcodingmodel_summary.md) · [Original Meta AI Research article](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
+- [Summary: Meta MuseGlimmer — initial 30B open-weight release (August 2026)](../../entities/article/2026-08-10_MetaMuseGlimmer_openweights30Blocalcodingmodel_summary.md) · [Original Meta AI Research article](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
 - [Summary: NVIDIA Nemotron 3.5 Lightning and NeMo Switchyard](../../entities/article/2026-08-11_NvidiaNemotron3_5lightningandNeMoSwitchyard_summary.md) · [NVIDIA Developer article](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-lightning-delivers-fast-accurate-specialized-task-execution-for-long-running-agents/)
 - [IFM K2 Horizon press release](https://ifm.ai/k2/press-release) · [IFM K2 Horizon model collection](https://huggingface.co/collections/ifm-ai/k2-horizon)
 - [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B) · [official GitHub repository](https://github.com/AlibabaCloud-Official/Qwen3.8-27B)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [Hugging Face Qwen4 launch post](https://huggingface.co/blog/qwen4) · [QwenLM/Qwen4 repository](https://github.com/QwenLM/Qwen4) · [Unsloth local quantization guide](https://unsloth.ai/docs/models/qwen4)
+- [Meta Muse Glimmer 1.5 announcement](https://research.meta.ai/blog/muse-glimmer-1-5) · [Meta developer model page](https://dev.meta.ai/models/muse-glimmer) · [Meta API docs](https://dev.meta.ai/docs/muse-glimmer) · [30B model card](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · [INT4](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4) · [NVFP4](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4) · [GGUF](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF)
+- [Model Landscape Snapshot — 2026-12-18](model-landscape-2026-12-18.md) · [Dec 18 AI briefing](../ai-trends/daily-ai-intelligence-blog-2026-12-18.md) — source-checked adjacent-date context for Muse Glimmer 1.5
 - [Meituan LongCat-2.5 model card and MIT license](https://huggingface.co/meituan-longcat/LongCat-2.5) · [Nov 9 weights announcement](https://x.com/Meituan_LongCat/status/2119793531393040462) · [NPU SGLang-FluentLLM deployment instructions](https://github.com/meituan-longcat/SGLang-FluentLLM/blob/longcat-2.5-npu/npu_test/ReadMe.md)
 - [Qwen 3.8 27B local hands-on](https://simonwillison.net/2026/Aug/16/qwen-38-27b/)
-- [1] [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
-- [2] [Qwen 3.8 27B local hands-on](https://simonwillison.net/2026/Aug/16/qwen-38-27b/)
-- [3] [Ornith-1.5-35B-A3B model card](https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B)
-- [4] [Ornith-1.5-397B model card](https://huggingface.co/ornith-ai/Ornith-1.5-397B)
-- [5] [Independent Ornith-1.5-35B-A3B overview](https://www.mindstudio.ai/blog/ornith-1-5-moe-model-release)
-- [6] [NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB release](https://research.nvidia.com/labs/nemotron/Nemotron-3.5-Bolt-24GB/)
-- [7] [74B-A9B Hugging Face model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB) · [GGUF checkpoint](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF)
-- [8] [NVIDIA Nemotron 3.5 Bolt E4B 4GB release](https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/)
-- [9] [E4B BF16 model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16) · [Q4_K_M GGUF checkpoint](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [Hugging Face Qwen4 launch post](https://huggingface.co/blog/qwen4) · [QwenLM/Qwen4 repository](https://github.com/QwenLM/Qwen4) · [Unsloth local quantization guide](https://unsloth.ai/docs/models/qwen4)
+- [Meta Muse Glimmer 1.5 announcement](https://research.meta.ai/blog/muse-glimmer-1-5) · [Meta developer model page](https://dev.meta.ai/models/muse-glimmer) · [Meta API docs](https://dev.meta.ai/docs/muse-glimmer) · [30B model card](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · [INT4](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4) · [NVFP4](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4) · [GGUF](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF)
+- [Model Landscape Snapshot — 2026-12-18](model-landscape-2026-12-18.md) · [Dec 18 AI briefing](../ai-trends/daily-ai-intelligence-blog-2026-12-18.md) — source-checked adjacent-date context for Muse Glimmer 1.5
+
+### Numbered citations
+
+IDs [1]–[10] support the existing Qwen3.8, Ornith, and Nemotron entries; IDs [11]–[15] and [18]–[21] support the December 21 Qwen4 and Muse Glimmer update.
+
+[1] https://huggingface.co/Qwen/Qwen3.8-27B
+[2] https://simonwillison.net/2026/Aug/16/qwen-38-27b
+[3] https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B
+[4] https://huggingface.co/ornith-ai/Ornith-1.5-397B
+[5] https://www.mindstudio.ai/blog/ornith-1-5-moe-model-release
+[6] https://research.nvidia.com/labs/nemotron/Nemotron-3.5-Bolt-24GB
+[7] https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB
+[8] https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB
+[9] https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16
+[10] https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB
+[11] https://huggingface.co/Qwen/Qwen4-35B-A3B
+[12] https://x.com/Alibaba_Qwen/status/2128672205282435077
+[13] https://huggingface.co/blog/qwen4
+[14] https://unsloth.ai/docs/models/qwen4
+[15] https://research.meta.ai/blog/muse-glimmer-1-5
+[16] https://dev.meta.ai/models/muse-glimmer
+[17] https://dev.meta.ai/docs/muse-glimmer
+[18] https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+[19] https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4
+[20] https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4
+[21] https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF
 - [Qwen3.8-Flash-Next model card](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) · [NVIDIA NVFP4 conversion](https://huggingface.co/nvidia/Qwen3.8-Flash-Next-NVFP4)
 - [Liquid AI LFM3 announcement](https://www.liquid.ai/blog/lfm3) · [Complete LFM model library](https://docs.liquid.ai/lfm/models/complete-library) · [LFM2.5-24B-A2B release](https://www.liquid.ai/blog/lfm2-5-24b-a2b) · [LFM2.5-2.6B release](https://www.liquid.ai/blog/lfm2-5-2-6b)
 - [Google Gemma release log](https://ai.google.dev/gemma/docs/releases) · [Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4) · [EmbeddingGemma 2 model card](https://huggingface.co/google/embeddinggemma-2) · [EmbeddingGemma 2 launch post](https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/)

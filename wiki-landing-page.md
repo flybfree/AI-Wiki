@@ -34,7 +34,7 @@ Quick start: [README.md](README.md)
 ### Foundation Models & LLMs
 
 - [[concepts/llm-models/2026-07-10_LLMReleaseTracker.md|LLM Release Tracker]] — living model-release tracker
-- [[concepts/llm-models/OpenSourceModelsStateOfTheArt.md|Open-Source Models State of the Art — 2026-12-01]] — adds Amazon Ergo, CellGemma and NVIDIA open-model releases with availability and license distinctions
+- [[Open-Source Models State of the Art — 2026-12-05]] — maintained open-weight frontier/local-deployment tracker, refreshed through 2026-12-21 with Qwen4-35B-A3B and Meta Muse Glimmer 1.5; license and runtime caveats included
 - [[concepts/2026-07-27_FoundationModelsStateOfTheArt.md|Foundation Models State of the Art — 2026-08-27]] — frontier snapshot (includes Claude Opus 5 and GPT-5.6 Sol/Terra/Luna)
 - [[concepts/hermes-agent-guide.md|Fable 5 Integration Notes]] — practical usage guidance
 - [[concepts/llm-models/2026-06-10_LLMModelEvolution.md|LLM Model Evolution]] — background evolution view

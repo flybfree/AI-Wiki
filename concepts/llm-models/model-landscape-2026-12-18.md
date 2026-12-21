@@ -72,5 +72,5 @@ Google’s [launch post](https://blog.google/innovation-and-ai/technology/health
 ## Related pages
 
 - [LLM Models Hub](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/llm-models-hub.md)
-- [Open-Source Models State of the Art](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/OpenSourceModelsStateOfTheArt.md) — preceding maintained open-model snapshot, updated December 5
+- [Open-Source Models State of the Art — 2026-12-05](OpenSourceModelsStateOfTheArt.md) — original snapshot date Dec 5; local revision refreshed through Dec 21 with Qwen4 and Muse Glimmer 1.5
 - [Daily AI Intelligence Briefing — 2026-12-18](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-18.md)

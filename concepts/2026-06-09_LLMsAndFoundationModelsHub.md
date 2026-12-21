@@ -42,7 +42,7 @@ This hub organizes content related to large language models, their architectures
 
 ## Frontier Open-Weight
 
-- [Open-Source Models State of the Art — 2026-11-09](OpenSourceModelsStateOfTheArt.md)
+- [Open-Source Models State of the Art — 2026-12-05](llm-models/OpenSourceModelsStateOfTheArt.md) — current open-weight and local-use tracker; Qwen4 and Muse Glimmer 1.5 are first-class entries
 - [Summary: Inkling: Our Open-Weights Model](../entities/article/2026-07-27_Inkling_OurOpen-WeightsModel_summary.md)
 - [Summary: Kimi-K3 Releases on HuggingFace 7/27](../entities/article/2026-07-27_Kimi-K3ReleasesonHuggingFace7_27_summary.md)
 - [Inkling: Our Open-Weights Model](https://thinkingmachines.ai/news/introducing-inkling/)
@@ -58,4 +58,4 @@ This hub organizes content related to large language models, their architectures
 
 ## Summary / Article Links
 
-- [[concepts/llm-models/OpenSourceModelsStateOfTheArt.md|Open-Source Models State of the Art — 2026-10-25]]
+- [[Open-Source Models State of the Art — 2026-12-05]] — maintained model snapshot, refreshed through 2026-12-21
