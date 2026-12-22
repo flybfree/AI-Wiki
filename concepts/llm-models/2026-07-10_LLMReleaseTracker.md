@@ -114,6 +114,13 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 ## Chronological Release Log
 
+### 2026-12-21 - Anthropic Claude 5.6, OpenAI GPT-6.2 Cyber, and Voyager/GPT-Ada
+
+- **Sources**: [Anthropic Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [Claude constitution update](https://www.anthropic.com/news/updating-claudes-constitution) · [OpenAI GPT-6.2 Cyber](https://openai.com/index/introducing-gpt-6-2-cyber/) · [OpenAI Voyager](https://openai.com/index/voyager/) · [GPT-Ada physics post](https://openai.com/index/gpt-ada-physics/)
+- **Models and access**: Opus 5.6/Sonnet 5.6 are closed hosted releases; Sonnet 5.6 becomes the Free-plan default. GPT-6.2 Cyber is restricted to selected Daybreak Red users. GPT-Ada is offered through the selected-partner Voyager program, not as a general release. No new public weights were verified.
+- **Why it matters**: This wave separates broadly available general-purpose models from more tightly gated cyber and frontier-research capability. OpenAI’s cyber benchmark and incident claims are publisher-reported; GPT-Ada’s role in physics remains preprint-stage evidence.
+- **Current take / follow-up**: Reproduce model claims under matched independent harnesses; assess cyber patch quality and misuse controls; seek clear Voyager access/reproducibility information. The first linked M-theory preprint, arXiv:2612.30255, was submitted Dec 18 and is not a new Dec 21 paper release.
+
 ### 2026-12-05 - EKA-1 technical update (checkpoint release dated Dec 1/3)
 
 - **Sources**: [Soket AI launch announcement](https://soket.ai/news/eka-1-launch-and-seed-round) · [EKA-1 research page](https://soket.ai/research/eka_1) · [Hugging Face model card](https://huggingface.co/soketlabs/EKA-1) · [Dec 5 Soket AI technical post](https://x.com/soketlabs/status/2129106512752889907)
