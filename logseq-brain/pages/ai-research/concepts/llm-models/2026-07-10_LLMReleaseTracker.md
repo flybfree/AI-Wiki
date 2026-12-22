@@ -27,7 +27,7 @@ This page is designed as an **update-first tracker**:
 
 ## Current Snapshot
 
-**Last reviewed**: 2026-12-05
+**Last reviewed**: 2026-12-21
 
 ### Current release verdict
 
