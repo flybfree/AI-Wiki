@@ -2,7 +2,7 @@
 title: "Summary: Daily AI Intelligence Briefing — 2026-12-08"
 date: "2026-12-08"
 type: briefing
-status: "Interim through 18:00 CST; live draft, not a full-day final"
+status: "Interim through 18:00 CST; live draft, not a full-day final; retrospective Dec 22 paper backfill added one auto-kept Dec 8 submission"
 tags: [ai-intelligence, daily-briefing, models, cybersecurity, safety, governance]
 sources:
   - "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
@@ -11,6 +11,7 @@ sources:
   - "https://research.meta.ai/blog/muse-ember-1-1"
   - "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
   - "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+  - "http://arxiv.org/abs/2612.13262v1"
 ---
 
 # Summary: Daily AI Intelligence Briefing — 2026-12-08
@@ -52,7 +53,13 @@ Google introduced [Nano Banana 3](https://blog.google/innovation-and-ai/models-a
 
 ## Research-Paper Curation
 
-**Confirmed December 8 keeps: 0; papers included: 0.** The read-only curation store has 15,093 decision rows, including 946 `keep` rows, but its latest update is December 1, 2026. No December 8 keep is present in that stale snapshot; this does not establish whether approvals were made after December 1. No December 8 paper capture or staged candidate was found in the local raw paper folders. A fresh arXiv API query across 11 AI-adjacent categories returned 0 records for the available December 8 CST window; a follow-up targeted keyword query was rate-limited (HTTP 429). Discovery is incomplete, and uncurated candidates are not presented as accepted research.
+At the original 18:00 CST interim cutoff, the curation store was stale since December 1 and the exact-window arXiv query returned 0 records; the targeted follow-up was rate-limited (HTTP 429). Those results did not establish that no qualifying papers existed. A subsequent user-requested backfill recovered and summarized a December 8 CST paper, which cleared the configured automatic acceptance threshold on December 22. This remains an interim news edition, not a full-day final.
+
+## Retrospective Research-Paper Backfill — Added 2026-12-22
+
+The paper is grouped here by original America/Chicago submission date; it was automatically accepted on December 22, not approved on December 8.
+
+- [**Evaluating Multilingual Sycophancy in Frontier Large Language Models**](../papers/2026-12-08_14-25-38Z_EvaluatingMultilingualSycophancyinFrontierL_summary.md) — the authors report that sycophancy can be stronger in non-English settings and that user frustration can worsen it in multi-turn tests. Prompting and English-only preference tuning improved results across the evaluated languages; the abstract does not quantify effect sizes.
 
 ## What Changed Today
 

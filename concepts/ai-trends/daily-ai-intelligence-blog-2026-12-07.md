@@ -2,7 +2,7 @@
 title: "Summary: Daily AI Intelligence Briefing — 2026-12-07"
 date: "2026-12-07"
 type: briefing
-status: "Canonical full-day final through 23:59 CST; research curation incomplete because the local decision store is stale"
+status: "Canonical full-day final through 23:59 CST; original curation snapshot was stale; retrospective Dec 22 paper backfill added one auto-kept Dec 7 submission"
 tags: [ai-intelligence, daily-briefing, models, agents, AI-governance, research]
 sources:
   - "https://cohere.com/blog/transcribe-2"
@@ -19,6 +19,7 @@ sources:
   - "https://github.com/google-deepmind/formal-papers/commit/5f21eec9435764e68c48865fc2afdb2717764574"
   - "https://raw.githubusercontent.com/google-deepmind/formal-papers/main/README.md"
   - "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+  - "http://arxiv.org/abs/2612.11487v1"
 ---
 
 # Summary: Daily AI Intelligence Briefing — 2026-12-07
@@ -82,9 +83,15 @@ The [December 6 briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/mas
 
 **Confirmed newly kept papers for December 7 CST: 0. Confirmed papers included in this edition: 0.** The read-only curation database contains 946 keep decision rows, but its newest update is December 1, 2026; converting stored UTC timestamps to America/Chicago yields no December 7 decision rows in this snapshot. A filename-stem normalization produces 945 distinct identities from those 946 rows, and each currently has at least one summary file in the paper directories; one identity has duplicate files in `papers/` and `concepts/papers/`.
 
-The December 6 final audit reported 935 stable identities and zero uncovered carry-forwards. This run cannot reconcile that ten-identity difference against the prior audit from the available curation metadata, so carry-forward completeness remains unresolved; no historical papers have been added based only on the stale snapshot. The current confirmed count is not a complete measure of papers approved since December 1.
+The December 6 final audit reported 935 stable identities and zero uncovered carry-forwards. This run cannot reconcile that ten-identity difference against the prior audit from the available curation metadata, so carry-forward completeness remains unresolved; no historical papers have been added based only on the stale snapshot. The current confirmed count is not a complete measure of papers approved since December 1. This page was later amended only because Rich explicitly requested a retrospective paper backfill; papers are grouped by original local submission date, while their automatic acceptance date remains December 22.
 
-A fresh [arXiv API category/date query](https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.CL%20OR%20cat%3Acs.CV%20OR%20cat%3Acs.CY%20OR%20cat%3Acs.RO%20OR%20cat%3Acs.NE%20OR%20cat%3Astat.ML%20OR%20cat%3Aeess.AS%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-bio.QM%29%20AND%20submittedDate%3A%5B202612070600%20TO%20202612080559%5D&start=0&max_results=2000&sortBy=submittedDate&sortOrder=descending) returned 220 records across 11 broad AI-adjacent categories for the December 7 CST window. Targeted keyword searches returned overlapping, broad-match results (agent 38; language-model 51; safety/security 14; multimodal/vision-language 39; diffusion/video generation 110; reasoning/inference 71), not a deduplicated or curated set. There are also 25 locally staged December 7 paper-candidate summaries. Page-level review is incomplete and none is represented here as an approved paper; uncurated candidates are excluded from the selected-paper list. The paper link chain for this edition is therefore **0 selected summary pages / 0 original-paper links**; the curation limitation is recorded in the internal coverage audit. Later approvals belong in the briefing for their approval date, not retroactively in this published edition.
+A fresh [arXiv API category/date query](https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.CL%20OR%20cat%3Acs.CV%20OR%20cat%3Acs.CY%20OR%20cat%3Acs.RO%20OR%20cat%3Acs.NE%20OR%20cat%3Astat.ML%20OR%20cat%3Aeess.AS%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-bio.QM%29%20AND%20submittedDate%3A%5B202612070600%20TO%20202612080559%5D&start=0&max_results=2000&sortBy=submittedDate&sortOrder=descending) returned 220 records across 11 broad AI-adjacent categories for the December 7 CST window. Targeted keyword searches returned overlapping, broad-match results (agent 38; language-model 51; safety/security 14; multimodal/vision-language 39; diffusion/video generation 110; reasoning/inference 71), not a deduplicated or curated set. There are also 25 locally staged December 7 paper-candidate summaries. At the original publication cutoff, page-level review was incomplete, so none of those unreviewed candidates was treated as approved. The user later requested a retrospective recovery; the automatically accepted summary below is grouped by its December 7 America/Chicago submission date but retains its actual December 22 acceptance date. In ordinary runs, post-publication approvals belong to their approval date; this is an explicit historical-backfill exception.
+
+## Retrospective Research-Paper Backfill — Added 2026-12-22
+
+This user-requested recovery groups the paper by its original America/Chicago submission date. It was automatically accepted during the December 22 backfill under the configured 0.85 threshold; it was not a December 7 approval decision.
+
+- [**Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact**](../papers/2026-12-07_16-59-58Z_UsefultoMe_HarmfultoSociety_YoungAdults_LLM_summary.md) — in a cross-sectional survey of 357 U.S. adults aged 18–26, 45% of LLM-using participants still rated LLMs' societal impact as harmful. The result highlights that personal usefulness and concern about social effects can coexist; the survey does not establish causation or represent all populations.
 
 ## Why It Matters
 

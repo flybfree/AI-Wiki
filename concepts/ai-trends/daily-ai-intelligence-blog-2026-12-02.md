@@ -2,7 +2,7 @@
 title: "Summary: Daily AI Intelligence Briefing — 2026-12-02"
 date: "2026-12-02"
 type: briefing
-status: "canonical full-day AI-only local final; zero Dec 2 CST keep approvals; one uncovered approved-paper carry-forward; arXiv discovery incomplete; Lumistorm post #265 published and verified; GitHub sync pending Rich's review"
+status: "canonical full-day AI-only local final; original run had zero Dec 2 CST keep approvals and one uncovered carry-forward; retrospective Dec 22 paper backfill added one auto-kept Dec 2 submission; arXiv discovery incomplete; Lumistorm post #265 published and verified; GitHub sync pending Rich's review"
 tags: [ai-intelligence, daily-briefing, agents, model-release, open-weights, AI-safety, AI-security, provenance, wellbeing]
 sources:
   - "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
@@ -30,6 +30,7 @@ sources:
   - "https://www.anthropic.com/research/wellbeing-ai-use"
   - "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"
   - "https://arxiv.org/abs/2611.09736v1"
+  - "http://arxiv.org/abs/2612.03862v1"
 ---
 
 # Summary: Daily AI Intelligence Briefing — 2026-12-02
@@ -108,6 +109,12 @@ Meta’s December 2 [Facebook Dating update](https://about.fb.com/news/2026/12/b
 This research paper was approved on **November 13 CST**, not published on December 2. Its title links to the canonical summary, which contains the visible original arXiv URL.
 
 - [**Safety Is Π₁, Provability Is Σ₁: One Framework for the Hugging Face Breach and OpenAI’s Mathematical Proofs**](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/papers/2026-11-06_17-10-40Z_SafetyIs_%CE%A0_1__ProvabilityIs_%CE%A3_1__OneFramewo_summary.md) ([original research paper](https://arxiv.org/abs/2611.09736v1)): the authors frame “no exploit exists” as a Π₁ (universal, no finite test list can establish it) claim, while a verified proof or exploit is a Σ₁ (there exists a finite witness) claim. The theoretical argument does not say testing is useless; it explains why passing a finite suite cannot establish universal safety. **Why it matters:** benchmarks such as Sec-ACE can reveal important failure modes, but they should be combined with containment, monitoring, and explicit residual-risk management rather than treated as a proof of safety.
+
+## Retrospective Research-Paper Backfill — Added 2026-12-22
+
+This user-requested recovery groups papers by their original America/Chicago submission date. This is not a claim that the paper was approved on December 2: it passed the configured automatic acceptance gate during the December 22 backfill.
+
+- [**Evidence and Trends in AI Monitorability**](../papers/2026-12-02_13-57-31Z_EvidenceandTrendsinAIMonitorability_summary.md) — the authors report that agents can increasingly solve difficult tasks without visible reasoning, influence what appears in their reasoning, and evade monitors when instructed. The abstract reports qualitative trends but no rates or model-by-model effect sizes, so the scope of those capabilities remains uncertain.
 
 ## What Changed Today
 

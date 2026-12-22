@@ -5,6 +5,8 @@ tags: ['wiki']
 ---
 # Log
 
+## [2026-12-22 15:07 CST] retrospective-paper-backfill | restored the unattended keep threshold to 0.85 after finding an auto-generated Dec 10 change to 0.80; fixed the summarizer’s unsupported Hermes CLI --source fallback and added regression tests; processed 153/310 Dec 2–21 America/Chicago paper candidates so far, with six auto-keeps above threshold, the 0.808 candidate returned to the manual queue, and remaining summaries still running; added clearly labeled retroactive paper sections to existing Dec 2/6/7/8 pages and paper-only supplements for missing-edition dates Dec 3/9; updated indexes and family rollup; mirrors, GitHub, and Lumistorm verification still pending
+
 ## [2026-12-21 18:00 CST] interim/briefing | produced an AI-only interim after direct Brave lab/incident/model searches, first-party date checks, and independent reporting; covered Anthropic Opus/Sonnet 5.6 and its constitution update, OpenAI GPT-6.2 Cyber, and Voyager/GPT-Ada; verified that arXiv:2612.30255 was submitted Dec 18; grouped arXiv API query returned 0 by cutoff and the paper-review database is stale since Dec 1, so no papers were promoted; no target-day local raw captures or new public open weights were found; excluded results after the 18:00 cutoff; day-close sweep remains pending
 
 ## [2026-12-21 01:18 CST] wiki-update | refreshed the open-weight snapshot and LLM Release Tracker with Qwen4-35B-A3B and Meta Muse Glimmer 1.5; updated landing/topic navigation and the model hub; verified table structure, citations, source URL reachability, and byte-identical Logseq mirrors; left Muse Glimmer variant file/license details explicitly unverified where model-card bodies were unavailable; no GitHub commit or push

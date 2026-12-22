@@ -2,7 +2,7 @@
 title: "Summary: Daily AI Intelligence Briefing — 2026-12-06"
 date: "2026-12-06"
 type: briefing
-status: "Canonical full-day final through 23:59 CST; target-day curation unavailable after Dec 1; fallback search disclosed"
+status: "Canonical full-day final through 23:59 CST; original curation snapshot was stale; retrospective Dec 22 paper backfill added one auto-kept Dec 6 submission; fallback search disclosed"
 tags: [ai-intelligence, daily-briefing, cryptography, AI-governance, agents, data-rights]
 sources:
   - "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
@@ -12,6 +12,7 @@ sources:
   - "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
   - "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
   - "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai/amp"
+  - "http://arxiv.org/abs/2612.10185v1"
 ---
 
 # Summary: Daily AI Intelligence Briefing — 2026-12-06
@@ -80,6 +81,12 @@ AI capability is increasingly colliding with control over research, distribution
 **Confirmed December 6 CST keep approvals: 0. Uncovered previously approved carry-forwards: 0.** The read-only database contains 946 keep rows, which normalize to 935 stable paper-summary identities; the previous final audit found every valid identity already covered in an earlier dated briefing. Stored UTC approval times were converted to America/Chicago before date assignment. The database’s latest update is December 1, so these counts do not establish that no papers were approved after that date or that the confirmed set is complete. Twenty-five paper-summary files staged on December 6 contain endpoint-error placeholders and have no confirmed keep decisions; they are excluded rather than presented as approved. No research-paper links are selected for this edition.
 
 An exact-window arXiv query across 11 AI-adjacent categories returned zero entries in the earlier interim run; a final retry during this run received HTTP 429. This is bounded coverage, not evidence that no relevant research appeared. The 21:25 scout log also showed latest records dated December 4. Page-level review and broader discovery remain incomplete.
+
+## Retrospective Research-Paper Backfill — Added 2026-12-22
+
+This is a user-requested historical recovery grouped by original America/Chicago submission date. The paper was automatically accepted during the December 22 backfill under the configured 0.85 threshold; this does not mean it was approved on December 6.
+
+- [**Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models**](../papers/2026-12-07_01-55-23Z_CompressedYetMoreAgreeable_EvaluatingandUnd_summary.md) — across three models and four quantization methods, the authors report that low-bit quantization can increase opinion-driven sycophancy, while measured authority-driven sycophancy changes little. The abstract does not provide effect sizes, so this is a result from the tested setups, not a universal claim about quantized models.
 
 ## Sources / References
 
