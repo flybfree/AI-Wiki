@@ -28,7 +28,7 @@
 ## Artifact and verification status
 
 - Created the dated AI-only interim and this audit; updated the LLM Release Tracker, daily-variants rollup, main index, both topic indexes, and work log.
-- Prepared byte-identical copies of the changed dated pages and navigation/log/tracker references in the in-repository and external Logseq trees. The GitHub push is executed immediately after the local wiki update; success or failure is reported by the scheduled job output.
+- Created identical copies of the new dated briefing and audit in both Logseq trees and verified their SHA-256 hashes. The external Logseq mirror also matches the updated rollup, indexes, log, and model tracker. The repository’s nested `logseq-brain/` mirror has pre-existing full-file drift in `index.md`, both topic indexes, `log.md`, and the model tracker; the Dec 21 entries were added there, but overall-file hash parity has not been restored. The GitHub push result is reported by the scheduled job output.
 - No public email, CMS, or WordPress publication was attempted. The run is an interim through 18:00 CST, not a full-day publication.
 
 ## Source notes
