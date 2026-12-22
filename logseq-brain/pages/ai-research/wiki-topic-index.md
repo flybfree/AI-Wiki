@@ -32,7 +32,7 @@ GitHub-friendly copy: [wiki-topic-index-github.md](wiki-topic-index-github.md)
 
 - [[concepts/2026-06-09_LLMsAndFoundationModelsHub.md|LLMs & Foundation Models Hub — Main]]
 - [[concepts/llm-models/2026-07-10_LLMReleaseTracker.md|LLM Release Tracker — Current Model Tracker]]
-- [[concepts/llm-models/OpenSourceModelsStateOfTheArt.md|Open-Source Models State of the Art — 2026-12-01]] — adds Amazon Ergo, CellGemma and NVIDIA open-model releases with their dates, licenses and availability stages
+- [[Open-Source Models State of the Art — 2026-12-05]] — maintained open-weight frontier/local-deployment tracker, refreshed through 2026-12-21 with Qwen4-35B-A3B and Meta Muse Glimmer 1.5; license and runtime caveats included
 - [[concepts/2026-07-27_FoundationModelsStateOfTheArt.md|Foundation Models State of the Art — 2026-08-27]] — includes Claude Opus 5 and GPT-5.6 Sol/Terra/Luna
 - [[concepts/hermes-agent-guide.md|Fable 5 Integration Notes]]
 - [[concepts/llm-models/2026-06-10_LLMModelEvolution.md|LLM Model Evolution]]
@@ -87,7 +87,7 @@ GitHub-friendly copy: [wiki-topic-index-github.md](wiki-topic-index-github.md)
 
 ### Recent industry signal
 
-- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-21.md|Summary: Daily AI Intelligence Briefing — 2026-12-21 (interim through 18:00 CST)]] — Anthropic Opus 5.6/Sonnet 5.6 and constitution update; OpenAI GPT-6.2 Cyber and GPT-Ada/Voyager; no verified open-weight release or confirmed kept papers; arXiv returned 0 by cutoff, curation stale since Dec 1; day-close sweep pending
+- [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-21.md|Summary: Daily AI Intelligence Briefing — 2026-12-21 (canonical full-day AI-only final)]] — Anthropic Opus 5.6/Sonnet 5.6 and its 14-day self-improvement pilot; OpenAI’s cyber gating, training pause, and GPT-Ada partner access; Amazon–Instinct shopping; 0 confirmed kept papers, but curation is stale and 25 raw summaries are placeholders; arXiv API returned 429; [Lumistorm #275](https://lumistorm.net/daily-ai-intelligence-2026-12-21/) published/verified
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-20.md|Summary: Daily AI Intelligence Briefing — 2026-12-20 (canonical full-day AI-only final)]] — OpenAI’s EIM1 goal-drift incident, Senate action on chip/remote-access controls, defender-first cyber-AI proposals, and NVIDIA–Sheba health research; no verified Dec 20 model release or confirmed keeps; curation stale since Dec 1; [Lumistorm #274](https://lumistorm.net/daily-ai-intelligence-2026-12-20/) published/verified
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-19.md|Summary: Daily AI Intelligence Briefing — 2026-12-19 (canonical full-day final)]] — former employees’ sworn safety accounts, scrutiny of Anthropic’s pretraining safeguard, Meta conversation-to-ads context, and formal-verification limits; no verified Dec 19 model launch; 0 target-day keeps + 1 approved-paper carry-forward; curation stale since Dec 1; [Lumistorm #273](https://lumistorm.net/daily-ai-intelligence-2026-12-19/) published/verified
 - [[concepts/ai-trends/daily-ai-intelligence-blog-2026-12-18.md|Summary: Daily AI Intelligence Briefing — 2026-12-18 (canonical full-day final; model correction added Dec 20)]] — Gemini Helium, GPT-Live-1.2, NVIDIA Cascade-3 and Prime Intellect INTELLECT-4 (284B total / 13B active, MIT); agentic-research oversight, specialization, and DMA privacy; 0 confirmed keeps; curation stale since Dec 1

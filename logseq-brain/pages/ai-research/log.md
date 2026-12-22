@@ -7,6 +7,8 @@ tags: ['wiki']
 
 ## [2026-12-21 18:00 CST] interim/briefing | produced an AI-only interim after direct Brave lab/incident/model searches, first-party date checks, and independent reporting; covered Anthropic Opus/Sonnet 5.6 and its constitution update, OpenAI GPT-6.2 Cyber, and Voyager/GPT-Ada; verified that arXiv:2612.30255 was submitted Dec 18; grouped arXiv API query returned 0 by cutoff and the paper-review database is stale since Dec 1, so no papers were promoted; no target-day local raw captures or new public open weights were found; excluded results after the 18:00 cutoff; day-close sweep remains pending
 
+## [2026-12-21 01:18 CST] wiki-update | refreshed the open-weight snapshot and LLM Release Tracker with Qwen4-35B-A3B and Meta Muse Glimmer 1.5; updated landing/topic navigation and the model hub; verified table structure, citations, source URL reachability, and byte-identical Logseq mirrors; left Muse Glimmer variant file/license details explicitly unverified where model-card bodies were unavailable; no GitHub commit or push
+
 ## [2026-12-06 00:00 CST] finalize/publish | finalized the Dec 5 AI-only briefing through 23:59 CST after completing the day-close source sweep; included the OpenAI/Anthropic cryptography disclosure and FBI IC3 alert, while excluding non-AI captures and date-misassigned prior-day model/product reports; verified Qwen4’s Dec 3 20:06 CST team post versus its Dec 4 UTC/Hugging Face date, MiniMax M4’s Dec 3 CST launch versus its Dec 4 CST technical post, EKA-1’s Dec 1/3 checkpoint release with Dec 5 technical follow-up, and prior-day MiniMax/Mistral availability states against primary sources; complete read-only curation query returned 946 keep rows/935 unique identities, 0 Dec 5 CST approvals, and 0 uncovered carries after normalizing summary paths/duplicates and matching prior daily pages; exact-window arXiv API query across 11 categories returned 0; direct Brave unavailable, fallback search provenance disclosed; GitHub sync awaits Rich’s review, no commit/push; wiki, model trackers, audit, indexes, and daily-family rollup mirrored to both Logseq trees with byte/hash verification; Lumistorm publication and live-page verification recorded in the internal coverage audit
 
 ## [2026-12-05 18:00 CST] interim/briefing | created the AI-only Dec 5 interim around the Anthropic/OpenAI cryptography disclosure and the FBI agentic-cyber alert; separately dated Amazon Chronos-3 to its verified Dec 4 15:43 CST publication and corrected the Dec 4 interim rather than misdating the release; reviewed the three delayed Dec 4 captures and excluded stale or non-AI items from the Dec 5 edition; curation query found 0 Dec 5 CST keeps among 946 kept rows; eight-category arXiv API sweep found no target-window entries, with broader discovery incomplete; direct Brave unavailable, so Firecrawl/Exa fallback search was used and disclosed; the new dated pages and family rollup are byte-identical in both Logseq trees; the nested Logseq index and historical log retain pre-existing drift, though this run’s index entry and log entry were mirrored and checked
@@ -18519,3 +18521,29 @@ tags: ['wiki']
 ## [2026-12-20 21:51] ingest | 2026-12-20_Goodbye_Anthropic.md
 ## [2026-12-20 21:51] ingest | 2026-12-20_IndianAmericanresearcherNeelNandaleavesGoogleDeepM.md
 ## [2026-12-21 00:00 CST] final/briefing | Published the canonical full-day Dec 20 AI briefing after a full-day direct Brave sweep, first-party EIM1 report verification, model-release checks, arXiv query, and read-only curation/carry-forward reconciliation; selected 0 confirmed papers because the review database is stale since Dec 1; both Logseq mirrors verified byte-identical; Lumistorm post #274 published and verified; GitHub sync awaits Rich’s review and explicit approval.
+## [2026-12-21 21:46] stage-paper | 2026-12-18_18-16-31Z_DecentralizedAgentSwarms_HowDoAgentsCommunicateand.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_16-52-20Z_CertifiedTaps_PrivateWhite_BoxMonitoringforAgentic.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_16-21-08Z_GovernedGenerationComparedAgainstHigh_QualityInstr.md
+## [2026-12-21 21:46] stage-paper | 2026-12-19_14-16-20Z_MGFake_AMulti_GeneratorCorpusofAI_WrittenFakeNewsA.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_15-52-48Z_ThinkingSlowaboutEthics_TheoryofMindandtheLimitsof.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_20-33-20Z_ScalingUpWhileScalingDown_EnablingCoordinationforT.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_06-41-48Z_WhoHoldstheWallet_AMultivocalReviewofAuthorization.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_06-20-04Z_Delegated_AuthorityUnderuseinLargeLanguageModels.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_16-26-37Z_Smallfine_tunedlanguagemodelscanbeusedtoinferhidde.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_17-11-48Z_AINegotiatorsoneBay_MarketDataversusGeneralIntelli.md
+## [2026-12-21 21:46] stage-paper | 2026-12-19_02-57-27Z_LoudAlarms_MissedBugs_HowExpertPersonasandPromptFr.md
+## [2026-12-21 21:46] stage-paper | 2026-12-19_04-20-47Z_TheVerification_StoppingAsymmetryinLong_HorizonCod.md
+## [2026-12-21 21:46] stage-paper | 2026-12-20_11-42-11Z_AGradedDelegationArchitectureforAgenticCommerce.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_18-38-11Z_CanMisalignmentSpiraloutofControlinAIAgentTeams.md
+## [2026-12-21 21:46] stage-paper | 2026-12-19_00-18-27Z_PromptInjectionThatSurvivesRecoveryinLLMAgents.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_22-38-19Z_DemystifyingtheMicroarchitecturalBottlenecksofAgen.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_15-00-23Z_LargeLanguageModelCompanionforReal_TimeTransmissio.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_12-09-49Z_Co_AuthoringInteractive3DSceneswithLLMAgents_Edita.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_14-35-35Z_DriftingandMerging_TheDynamicsofLLMDegeneration.md
+## [2026-12-21 21:46] stage-paper | 2026-12-19_15-57-55Z_COMPASS_AHuman_in_the_LoopFrameworkforAcademicAdvi.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_12-33-00Z_FromDeterministicRoutingtoAgenticSystems_Operation.md
+## [2026-12-21 21:46] stage-paper | 2026-12-19_00-45-41Z_WhenChatGPTCallsYou_MyLove__AnalyzingPersonalAddre.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_08-31-07Z_WrittenUnderPolicy_ExecutedLater_Tool_WrittenFiles.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_17-12-45Z_Thaw_AContinuous_TimeWorldforCooperativeAIResearch.md
+## [2026-12-21 21:46] stage-paper | 2026-12-18_15-04-12Z_LanguageDifferencesinLargeLanguageModelResponsesto.md
+## [2026-12-22 00:00 CST] final/briefing | Completed and published the canonical full-day Dec 21 AI-only briefing; covered Anthropic’s Opus/Sonnet 5.6, constitution and 14-day pacing pilot, OpenAI cyber capability controls and GPT-Ada/Voyager, and Amazon–Instinct shopping; confirmed 0 keeps in a stale Dec 1 curation store, inspected 25 error-placeholder paper summaries, arXiv API returned 429; both Logseq mirrors byte-verified; Lumistorm post #275 verified; GitHub sync awaits Rich’s review.
