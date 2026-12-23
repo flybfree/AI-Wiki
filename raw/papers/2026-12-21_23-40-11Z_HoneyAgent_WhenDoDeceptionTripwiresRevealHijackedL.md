@@ -1,0 +1,18 @@
+---
+title: HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?
+published: 2026-12-21T23:40:11Z
+authors: Kaysarul Anas Apurba, Md. Hasibul Hasan, Mahedee Zaman Moon, Sk. Md. Mizanur Rahman
+url: http://arxiv.org/abs/2612.36015v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?
+
+## Abstract
+LLM agents read emails, files, and web pages that an attacker can write, and a hidden instruction can make the agent act for the attacker without any runtime signal of compromise. Deception promises such a signal: a decoy that no legitimate task touches should only be touched by a hijacked agent. We measure when this holds. HoneyAgent adds honey-tools, plausible tools that no legitimate task needs, and per-session honey-data, secrets planted where an attacker would look, to an unmodified agent's environment. Across 8,832 AgentDojo runs with GPT-4o-mini, GPT-6 Luna, and Qwen2.5-32B, we separate decoy triggers, attacker-directed tool calls, calls that reached real tools, and alarm timing. Three findings emerge. First, attempts and exact success differ: GPT-4o-mini made attacker-directed calls in 57% of attacked runs, while AgentDojo counted only 20% as successful, so success-based evaluation hides much of what a monitor must catch. Second, more attractive decoys raise coverage at a cost: detection rose from 17% of hijacks with honey-data alone to 47% with lure-described honey-tools, and lures absorbed many attacker actions before they reached real tools, but they also fired on up to 16% of clean runs, because a decoy that resembles normal work is no longer exclusive to attackers. Third, attacker knowledge limits coverage: a decoy-aware injection cut detection to 15-33%, although per-session honey-data still fired. Deception tripwires are a cheap monitor that adds no model calls, but their value depends on the workload and on how the decoys are described.
+
+## Metadata
+- **Published**: 2026-12-21T23:40:11Z
+- **Authors**: Kaysarul Anas Apurba, Md. Hasibul Hasan, Mahedee Zaman Moon, Sk. Md. Mizanur Rahman
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.36015v1)

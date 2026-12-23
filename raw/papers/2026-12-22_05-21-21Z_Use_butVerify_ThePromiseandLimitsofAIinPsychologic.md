@@ -1,0 +1,18 @@
+---
+title: Use, but Verify: The Promise and Limits of AI in Psychological Research
+published: 2026-12-22T05:21:21Z
+authors: Fernando Marmolejo-Ramos, Sergio Rojas-Galeano, Julian Tejada
+url: http://arxiv.org/abs/2612.36309v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# Use, but Verify: The Promise and Limits of AI in Psychological Research
+
+## Abstract
+Large language models (LLMs) are entering every stage of psychological research, but the evidence for what they do reliably is uneven. This narrative review examines four uses: sharpening construct definitions and supporting evidence synthesis; assisting data modelling, including work with sensitive data; reviewing one's own work and that of peers; and conducting research with varying degrees of autonomy. Independent evaluations show that LLM-based literature search agents extract data at close to human accuracy (81.4% against 86.7% in one psychological review) but retrieve with low sensitivity (25.5% to 69.2% against 92.3% to 98.0% for conventional searching). Embedding-based methods that detect construct overlap and predict item correlations from text are the best-validated contribution to scale development. Conversational "vibe modelling" supports exploratory, Socratic model-building but carries a risk of unreported analytic flexibility. For sensitive data, asking an LLM to write simulation code from metadata is more defensible than asking it to emit synthetic rows or uploading data to cloud synthesisers. LLM review comments overlap with human reviewers' about as often as two humans overlap, yet most publishers and funders still prohibit uploading confidential manuscripts. Autonomous "AI Scientist" systems have produced one manuscript that cleared peer review at a conference workshop, but they often fail under independent evaluation and score near the floor in a recent multi-system benchmark. The evidence supports a human-directed model in which the researcher sets the structure, the AI drafts checkable components and the researcher verifies them. This model fits Monte Carlo simulation studies particularly well because the truth is known. A ten-point checklist is provided.
+
+## Metadata
+- **Published**: 2026-12-22T05:21:21Z
+- **Authors**: Fernando Marmolejo-Ramos, Sergio Rojas-Galeano, Julian Tejada
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.36309v1)

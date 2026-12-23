@@ -1,0 +1,18 @@
+---
+title: Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception
+published: 2026-12-22T01:27:59Z
+authors: Chenyuan Zhang, Haochong Luo, Guang Hu, Hamid Rezatofighi, Buser Say, Mor Vered
+url: http://arxiv.org/abs/2612.36094v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception
+
+## Abstract
+Social deduction games demand reasoning and decision-making under uncertainty and deception. Existing LLM-based and neuro-symbolic agents track beliefs over hidden roles, but they select actions by prompting, heuristics, or policies trained for a single game rather than by planning over their beliefs. We formulate these games as Partially Observable Stochastic Games. Taking the perspective of a single controlled agent with opponent models of the others, we reduce the problem to a POMDP over the hidden roles, in which the agent plans over its beliefs. This yields, to our knowledge, the first principled way to integrate LLMs with symbolic reasoning in social deduction games for both inference and action selection. An LLM supplies the likelihood of each opponent's actions, a symbolic tracker turns it into an explicit posterior over roles, and the same likelihood drives the planner that selects information-gathering actions. Across games, a Bayesian profile of each player adapts this opponent model to recurring opponents. We evaluate the agent on two social deduction games, Tofu Kingdom and The Resistance. It outperforms LLM-only and neuro-symbolic baselines, and belief-guided planning selects better actions than an LLM given the same belief. The cross-game profiles bring large further gains.
+
+## Metadata
+- **Published**: 2026-12-22T01:27:59Z
+- **Authors**: Chenyuan Zhang, Haochong Luo, Guang Hu, Hamid Rezatofighi, Buser Say, Mor Vered
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.36094v1)

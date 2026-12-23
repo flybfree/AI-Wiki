@@ -1,0 +1,18 @@
+---
+title: Community-Grounded Memory: Cold-Start Personalization for LLM Assistants from User Attributes
+published: 2026-12-22T07:11:20Z
+authors: Miri Liu, Aditya Agrawal, Aman Singh Thakur, Alwarappan Nakkiran, Huilin Lu
+url: http://arxiv.org/abs/2612.36431v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# Community-Grounded Memory: Cold-Start Personalization for LLM Assistants from User Attributes
+
+## Abstract
+Conversational assistants give better responses when those responses are personalized, yet most users are cold-start, with no interaction history to condition on. This is a long-standing open problem in recommendation and personalization. We introduce Community-Grounded Memory (CGM), which personalizes for these users from a community-grounded prior: it predicts a new user's opinions from attributes observable even at first contact, learned from a separate community that already expresses those opinions, and injects the prediction as a short natural-language memory so the assistant tailors its reply from the very first interaction. Because the opinion source is decoupled from the assistant, the recipe ports across assistants and corpora, and a label-free heuristic flags in advance where the prior helps. Offline, on real first-turn questions from a production e-commerce assistant, a blinded LLM-judge panel prefers CGM's cold-start responses over a no-memory baseline 93% of the time and over a strong attribute-only baseline by a significant margin, at a few hundred tokens of added context behind a group-privacy floor.
+
+## Metadata
+- **Published**: 2026-12-22T07:11:20Z
+- **Authors**: Miri Liu, Aditya Agrawal, Aman Singh Thakur, Alwarappan Nakkiran, Huilin Lu
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.36431v1)
