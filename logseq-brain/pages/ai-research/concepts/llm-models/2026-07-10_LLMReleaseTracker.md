@@ -27,7 +27,7 @@ This page is designed as an **update-first tracker**:
 
 ## Current Snapshot
 
-**Last reviewed**: 2026-12-21
+**Last reviewed**: 2026-12-22
 
 ### Current release verdict
 
@@ -35,10 +35,13 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 | Model | Current role | Signal |
 |---|---|---|
+| [**Kimi K3.2 Flash**](https://www.kimi.ai/blog/kimi-k3-2-flash) | Hosted fast model for everyday work, coding, and agent sub-tasks | Launched Dec 22 in Kimi products; 1M context and image/video input. API and weights are promised in the coming weeks, so this is hosted-only today; no public checkpoint or license verified. Prices in the product post are planned API rates. |
+| [**NVIDIA Nemotron-Labs Dory2.0 4B**](https://research.nvidia.com/labs/nemotron/dory2.0/) · [model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) | Open-weight compact hybrid model with adjustable inference depth | Released Dec 22 under OpenMDW-1.1; BF16, NVFP4, and GGUF weights; one-to-four shared-block loops and up to 256K context. NVIDIA's benchmark and cost results are vendor-reported. |
 | [**Claude Opus 5.6 and Sonnet 5.6**](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | Closed frontier models for coding, analysis, design, and everyday work | Announced Dec 21; Anthropic says both retain predecessor per-token prices, Sonnet 5.6 becomes the Free-plan default, and safeguards cover selected high-risk domains. Benchmarks and safety claims are vendor-reported. |
 | [**GPT-6.2 Cyber**](https://openai.com/index/introducing-gpt-6-2-cyber/) | Gated cybersecurity model for vulnerability research, binary analysis, exploit testing, and patching | Announced Dec 21; access is limited to selected Daybreak Red customers, including through Bedrock. OpenAI’s ExploitBench Plus and real-world findings remain company-reported pending independent replication. |
 | [**GPT-Ada via OpenAI Voyager**](https://openai.com/index/voyager/) | Emerging frontier model available through selected company/research partnerships | Announced Dec 21; not generally available and no public weights verified. OpenAI attributes contributions to two physics manuscripts; the linked arXiv:2612.30255 was submitted Dec 18, not Dec 21. |
-| [**Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Open-weight multimodal Qwen4 model | Announced Dec 3 CST; 35B main / about 3B active plus n-gram/MTP components, 1,048,576 context; Apache 2.0; public weights verified on Hugging Face. Sparse activation does not make the full checkpoint small |
+| [**Muse Glimmer 1.5**](https://research.meta.ai/blog/muse-glimmer-1-5) | Open-weight 30B dense local multimodal agent/coding model | First-party timestamp 2026-12-18 00:00 UTC = Dec 17 18:00 CST; perception encoder and image/video input. The source-checked Dec 18 landscape records Apache-2.0 full/quantized weights and upstream-runtime support still landing.[15][18] Meta benchmark claims are publisher-reported.[15] Verify exact variant file lists/licenses before deployment.[19][20][21] |
+| [**Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Open-weight multimodal Qwen4 model | Announced Dec 3 CST; 35B main / about 3B active plus n-gram/MTP components, 1,048,576 context; Apache 2.0; public weights verified on Hugging Face. Sparse activation does not make the full checkpoint small.[11][12][13] |
 | [**EKA-1**](https://huggingface.co/soketlabs/EKA-1) | Open-weight hybrid model for math, code, reasoning, and Indian languages | Public checkpoint first announced Dec 1 and company research page dated Dec 3; Dec 5 technical post details a 26.3B model / 3.6B active, 64K context, Apache 2.0, and Mamba-2/Latent-MoE/attention hybrid. Only the post-trained checkpoint is public; reported 64K throughput is vendor-measured and agentic/safety results remain pending |
 | **MiniMax M4** | Hosted multimodal flagship; open weights pending | Initial official post Dec 3 CST; detailed technical post Dec 4 06:00 CST; 2.74T total / 66B active / 1M context. Available through MiniMax API/products; company says weights follow internal and third-party safety evaluations. Not a downloadable open-weight release yet |
 | [**Google MedGemma 2**](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) | Open model for health-AI developers | Dec 3 CST release; 26B MoE / about 4B active plus E4B; offline-capable workflows, but not a clinically validated diagnostic product |
@@ -85,6 +88,10 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 ### Current read
 
+- **Dec 22 separates a downloadable model from a hosted rollout.** Dory2.0 4B is publicly downloadable under OpenMDW-1.1 and trades inference compute for accuracy by repeating a shared block; Kimi K3.2 Flash is available in Kimi products while API access and weights remain future promises. Do not label Kimi Flash open-weight until the checkpoint and license are public. NVIDIA and Moonshot performance claims are vendor-reported.
+- **Dec 17 CST adds Muse Glimmer 1.5 to the local open-weight track.** The source-checked model snapshot records a 30B dense model with a perception encoder, image/video input, full/quantized Apache-2.0 weights, and upstream runtime support still landing.[15][18]
+  Meta's performance claims are publisher-reported.[15]
+  Verify the exact variant's files and license before deployment.[19][20][21]
 - **Dec 5 EKA-1 follow-up adds a first-party hybrid open model to the tracker's comparison set.** The checkpoint release predates Dec 5 (Soket dates it Dec 1/3), while the Dec 5 post adds technical and performance details. Its checkpoint is Apache 2.0; the base model and agentic/safety results remain unavailable.
 - **Dec 3/4 makes access tier explicit:** Qwen4 has Apache-2.0 downloadable weights; MiniMax M4 is hosted now with weights promised only after safety review; MedGemma 2 is an open healthcare developer model; Crashtral remains preview-only with January weights planned. Do not collapse those release states. Vendor benchmark and safety claims need independent replication.
 - **Dec 1 is a deployment-stack and open-release day, not a new closed-frontier general-model day.** Amazon’s Ergo pairs open weights with AWS inference; AWS Greenlight adds an external rule-enforcement layer; OpenAI’s new Bedrock placement is a distribution change; and CellGemma/NVIDIA releases are specialist or staged models. Attribute vendor performance claims and verify actual checkpoint/license status.
@@ -110,12 +117,20 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 ## Chronological Release Log
 
+### 2026-12-22 - NVIDIA Dory2.0 4B and Moonshot Kimi K3.2 Flash
+
+- **Sources**: [NVIDIA Dory2.0 research announcement](https://research.nvidia.com/labs/nemotron/dory2.0/) · [Dory2.0 model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) · [Moonshot Kimi K3.2 Flash product post](https://www.kimi.ai/blog/kimi-k3-2-flash)
+- **Models and access**: Dory2.0 is a 4B dense hybrid GDP/attention model with one-to-four loops and up to 256K context; BF16, NVFP4, and GGUF weights are listed under OpenMDW-1.1. Kimi K3.2 Flash is a hosted rollout with 1M context and image/video input. Moonshot says API access and weights will follow in the coming weeks; no public weights or license were verified on Dec 22.
+- **Why it matters**: Dory offers adaptive inference compute within one checkpoint, while Kimi emphasizes a cheaper hosted Flash tier. These are different availability and licensing states, not interchangeable “open” releases.
+- **Current take / follow-up**: Independently test Dory at each loop count on quality, latency, memory, and cost per solved task. Revisit Kimi only when API access, downloadable files, and license terms are published; all current vendor performance claims need independent comparison.
+
 ### 2026-12-21 - Anthropic Claude 5.6, OpenAI GPT-6.2 Cyber, and Voyager/GPT-Ada
 
 - **Sources**: [Anthropic Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [Claude constitution update](https://www.anthropic.com/news/updating-claudes-constitution) · [OpenAI GPT-6.2 Cyber](https://openai.com/index/introducing-gpt-6-2-cyber/) · [OpenAI Voyager](https://openai.com/index/voyager/) · [GPT-Ada physics post](https://openai.com/index/gpt-ada-physics/)
 - **Models and access**: Opus 5.6/Sonnet 5.6 are closed hosted releases; Sonnet 5.6 becomes the Free-plan default. GPT-6.2 Cyber is restricted to selected Daybreak Red users. GPT-Ada is offered through the selected-partner Voyager program, not as a general release. No new public weights were verified.
 - **Why it matters**: This wave separates broadly available general-purpose models from more tightly gated cyber and frontier-research capability. OpenAI’s cyber benchmark and incident claims are publisher-reported; GPT-Ada’s role in physics remains preprint-stage evidence.
 - **Current take / follow-up**: Reproduce model claims under matched independent harnesses; assess cyber patch quality and misuse controls; seek clear Voyager access/reproducibility information. The first linked M-theory preprint, arXiv:2612.30255, was submitted Dec 18 and is not a new Dec 21 paper release.
+- **Adjacent-day inference update**: Liquid AI's [LFM3-DFlash2 announcement](https://www.liquid.ai/blog/lfm3-dflash2) and [text](https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2)/[vision](https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2) drafter checkpoints were published Dec 21, not Dec 22. Each drafter is listed at 338.8M BF16 parameters under LFM Open License 1.0, targets its matching LFM3 model, and currently requires Liquid AI's device-specific inference path; public inference-engine support is not yet available. Liquid's speed figures are vendor-reported.
 
 ### 2026-12-05 - EKA-1 technical update (checkpoint release dated Dec 1/3)
 
@@ -123,6 +138,14 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 - **Model and timing**: EKA-1 is a 26.3B-total / 3.6B-active, 64K-context hybrid Mamba-2/Latent-MoE/attention language model. Soket's press page dates the weight launch to Dec 1 and its research page is dated Dec 3; the Dec 5 post shares the technical report and additional performance details, not a first release.
 - **Availability**: Apache-2.0 post-trained checkpoint and tokenizer are public on Hugging Face. Soket says it is not releasing the base model; reinforcement learning is still underway and agentic/safety results are forthcoming.
 - **Claims and follow-up**: The 3,087 tokens/second figure at 64K generated tokens on one H100 and other benchmark figures are Soket-reported. Reproduce under matched hardware/runtime settings and wait for the promised agentic/safety evaluations.
+
+### 2026-12-17 - Meta Muse Glimmer 1.5 open-weight release
+
+- **Sources**: [Meta AI Research announcement](https://research.meta.ai/blog/muse-glimmer-1-5) · [Meta developer model page](https://dev.meta.ai/models/muse-glimmer) · [Meta API documentation](https://dev.meta.ai/docs/muse-glimmer) · [30B model card](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · [INT4 checkpoint](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4) · [NVFP4 checkpoint](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4) · [GGUF checkpoint](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF) · [Dec 18 model landscape snapshot](model-landscape-2026-12-18.md)
+- **Model and timing**: Muse Glimmer 1.5 is a 30B dense model with a perception encoder and image/video input. The source-checked December 18 snapshot records the canonical publication timestamp (00:00 UTC), which maps to Dec 17 at 18:00 CST.[15][18]
+- **Availability / openness**: The local snapshot records full-precision and quantized weights under Apache 2.0 and says native support in upstream runtimes is still landing.[18]
+  Official HF pages named INT4/NVFP4/GGUF resolve, but the individual file lists and variant license metadata were not independently checked in this update.[19][20][21]
+- **Claims and follow-up**: Meta's benchmark and “best-in-class” language is publisher-reported. Verify exact checkpoint files/license, hardware memory, runtime, and agent success under matched tests before comparing it with Qwen4 or other local models.[15][18]
 
 ### 2026-12-04/03 - open-weight, hosted, health, and physics model updates
 
@@ -353,3 +376,14 @@ Copy this block when adding the next release wave:
 ## Related navigation
 
 - [AI Research Wiki — Topic Index](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/wiki-topic-index.md)
+
+## Sources
+
+[11] https://huggingface.co/Qwen/Qwen4-35B-A3B
+[12] https://x.com/Alibaba_Qwen/status/2128672205282435077
+[13] https://huggingface.co/blog/qwen4
+[15] https://research.meta.ai/blog/muse-glimmer-1-5
+[18] https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+[19] https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4
+[20] https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4
+[21] https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF

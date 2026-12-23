@@ -27,7 +27,7 @@ This page is designed as an **update-first tracker**:
 
 ## Current Snapshot
 
-**Last reviewed**: 2026-12-21
+**Last reviewed**: 2026-12-22
 
 ### Current release verdict
 
@@ -35,6 +35,8 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 | Model | Current role | Signal |
 |---|---|---|
+| [**Kimi K3.2 Flash**](https://www.kimi.ai/blog/kimi-k3-2-flash) | Hosted fast model for everyday work, coding, and agent sub-tasks | Launched Dec 22 in Kimi products; 1M context and image/video input. API and weights are promised in the coming weeks, so this is hosted-only today; no public checkpoint or license verified. Prices in the product post are planned API rates. |
+| [**NVIDIA Nemotron-Labs Dory2.0 4B**](https://research.nvidia.com/labs/nemotron/dory2.0/) · [model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) | Open-weight compact hybrid model with adjustable inference depth | Released Dec 22 under OpenMDW-1.1; BF16, NVFP4, and GGUF weights; one-to-four shared-block loops and up to 256K context. NVIDIA's benchmark and cost results are vendor-reported. |
 | [**Claude Opus 5.6 and Sonnet 5.6**](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | Closed frontier models for coding, analysis, design, and everyday work | Announced Dec 21; Anthropic says both retain predecessor per-token prices, Sonnet 5.6 becomes the Free-plan default, and safeguards cover selected high-risk domains. Benchmarks and safety claims are vendor-reported. |
 | [**GPT-6.2 Cyber**](https://openai.com/index/introducing-gpt-6-2-cyber/) | Gated cybersecurity model for vulnerability research, binary analysis, exploit testing, and patching | Announced Dec 21; access is limited to selected Daybreak Red customers, including through Bedrock. OpenAI’s ExploitBench Plus and real-world findings remain company-reported pending independent replication. |
 | [**GPT-Ada via OpenAI Voyager**](https://openai.com/index/voyager/) | Emerging frontier model available through selected company/research partnerships | Announced Dec 21; not generally available and no public weights verified. OpenAI attributes contributions to two physics manuscripts; the linked arXiv:2612.30255 was submitted Dec 18, not Dec 21. |
@@ -86,6 +88,7 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 ### Current read
 
+- **Dec 22 separates a downloadable model from a hosted rollout.** Dory2.0 4B is publicly downloadable under OpenMDW-1.1 and trades inference compute for accuracy by repeating a shared block; Kimi K3.2 Flash is available in Kimi products while API access and weights remain future promises. Do not label Kimi Flash open-weight until the checkpoint and license are public. NVIDIA and Moonshot performance claims are vendor-reported.
 - **Dec 17 CST adds Muse Glimmer 1.5 to the local open-weight track.** The source-checked model snapshot records a 30B dense model with a perception encoder, image/video input, full/quantized Apache-2.0 weights, and upstream runtime support still landing.[15][18]
   Meta's performance claims are publisher-reported.[15]
   Verify the exact variant's files and license before deployment.[19][20][21]
@@ -114,12 +117,20 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 ## Chronological Release Log
 
+### 2026-12-22 - NVIDIA Dory2.0 4B and Moonshot Kimi K3.2 Flash
+
+- **Sources**: [NVIDIA Dory2.0 research announcement](https://research.nvidia.com/labs/nemotron/dory2.0/) · [Dory2.0 model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) · [Moonshot Kimi K3.2 Flash product post](https://www.kimi.ai/blog/kimi-k3-2-flash)
+- **Models and access**: Dory2.0 is a 4B dense hybrid GDP/attention model with one-to-four loops and up to 256K context; BF16, NVFP4, and GGUF weights are listed under OpenMDW-1.1. Kimi K3.2 Flash is a hosted rollout with 1M context and image/video input. Moonshot says API access and weights will follow in the coming weeks; no public weights or license were verified on Dec 22.
+- **Why it matters**: Dory offers adaptive inference compute within one checkpoint, while Kimi emphasizes a cheaper hosted Flash tier. These are different availability and licensing states, not interchangeable “open” releases.
+- **Current take / follow-up**: Independently test Dory at each loop count on quality, latency, memory, and cost per solved task. Revisit Kimi only when API access, downloadable files, and license terms are published; all current vendor performance claims need independent comparison.
+
 ### 2026-12-21 - Anthropic Claude 5.6, OpenAI GPT-6.2 Cyber, and Voyager/GPT-Ada
 
 - **Sources**: [Anthropic Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [Claude constitution update](https://www.anthropic.com/news/updating-claudes-constitution) · [OpenAI GPT-6.2 Cyber](https://openai.com/index/introducing-gpt-6-2-cyber/) · [OpenAI Voyager](https://openai.com/index/voyager/) · [GPT-Ada physics post](https://openai.com/index/gpt-ada-physics/)
 - **Models and access**: Opus 5.6/Sonnet 5.6 are closed hosted releases; Sonnet 5.6 becomes the Free-plan default. GPT-6.2 Cyber is restricted to selected Daybreak Red users. GPT-Ada is offered through the selected-partner Voyager program, not as a general release. No new public weights were verified.
 - **Why it matters**: This wave separates broadly available general-purpose models from more tightly gated cyber and frontier-research capability. OpenAI’s cyber benchmark and incident claims are publisher-reported; GPT-Ada’s role in physics remains preprint-stage evidence.
 - **Current take / follow-up**: Reproduce model claims under matched independent harnesses; assess cyber patch quality and misuse controls; seek clear Voyager access/reproducibility information. The first linked M-theory preprint, arXiv:2612.30255, was submitted Dec 18 and is not a new Dec 21 paper release.
+- **Adjacent-day inference update**: Liquid AI's [LFM3-DFlash2 announcement](https://www.liquid.ai/blog/lfm3-dflash2) and [text](https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2)/[vision](https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2) drafter checkpoints were published Dec 21, not Dec 22. Each drafter is listed at 338.8M BF16 parameters under LFM Open License 1.0, targets its matching LFM3 model, and currently requires Liquid AI's device-specific inference path; public inference-engine support is not yet available. Liquid's speed figures are vendor-reported.
 
 ### 2026-12-05 - EKA-1 technical update (checkpoint release dated Dec 1/3)
 

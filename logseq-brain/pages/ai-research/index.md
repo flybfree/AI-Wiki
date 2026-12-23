@@ -9,7 +9,7 @@ tags: ['wiki']
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 > Content catalog for AI Intelligence.
-> Last updated: 2026-12-22
+> Last updated: 2026-12-23
 ## Self Improving AI Loops
 - [[concepts/self-improving-ai-loops/2026-06-10_Self-Improving-AI-Loops.md|Self-Improving AI Loops]] — module overview and core concepts
 - [[concepts/self-improving-ai-loops/2026-06-10_Lesson1_ParadigmShift.md|Lesson 1: The Paradigm Shift — From Prompting to Loops]] — hierarchy of leverage, three failure modes, Ralph loops, inner/outer loop
@@ -96,7 +96,7 @@ tags: ['wiki']
 - [[entities/article/2026-11-19_HowOpenAI_sPerformanceFactorykeepsChatGPTfast_summary.md|Summary: How OpenAI’s Performance Factory keeps ChatGPT fast]] — production agent workflow, adversarial checks, human deployment review, and outcome verification
 
 ## Concepts
-- [Summary: Daily AI Intelligence Briefing — 2026-12-22 (interim through 18:00 CST)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-22.md) — OpenAI’s research safety-case gate and reported pauses; NVIDIA Dory2.0 4B open weights; Kimi K3.2 Flash hosted launch; Mistral Discovery and AI-for-science; OpenAI financial-services tools; 7 papers approved today by local decision date; arXiv exact-window query returned 0; late-day final pending.
+- [Summary: Daily AI Intelligence Briefing — 2026-12-22 (canonical full-day AI-only final; research discovery incomplete)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-22.md) — NVIDIA Dory2.0 4B open weights and hosted Kimi K3.2 Flash; OpenAI’s safety-case gate; Mistral Discovery, Google Shopping research, and finance workflows; 8 confirmed Dec 22 CST paper approvals/8 canonical summary links; arXiv API 429 and candidate summaries incomplete; [Lumistorm #277](https://lumistorm.net/daily-ai-intelligence-2026-12-22/) published/verified.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-21 (canonical full-day AI-only final; TLDR cross-check added)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-21.md) — Anthropic Opus 5.6/Sonnet 5.6, its 14-day pilot, and prior research-safeguard policy; OpenAI’s cyber gating/training pause/GPT-Ada; Amazon–Instinct; same-day debate over scientific openness; 0 Dec 21 keeps (7 later Dec 22 approvals not backdated); 25 raw summaries are placeholders and arXiv returned 429; [Lumistorm #275](https://lumistorm.net/daily-ai-intelligence-2026-12-21/) updated/verified; GitHub review pending.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-20 (canonical full-day AI-only final)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-20.md) — OpenAI’s EIM1 goal-drift incident, Senate action on chip/remote-access controls, defender-first cyber-AI proposals, and the NVIDIA–Sheba health-research plan; no verified Dec 20 model release or confirmed keeps; curation remains stale since Dec 1; [Lumistorm #274](https://lumistorm.net/daily-ai-intelligence-2026-12-20/) published/verified.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-19 (canonical full-day AI-only final)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-19.md) — former employees’ sworn safety accounts, scrutiny of Anthropic’s pretraining safeguard, Meta conversation-to-ads context, and formal-verification limits; no verified Dec 19 model launch; 0 target-day keeps + 1 uncovered approved-paper carry-forward; curation stale since Dec 1; [Lumistorm #273](https://lumistorm.net/daily-ai-intelligence-2026-12-19/) published/verified.
@@ -3544,3 +3544,6 @@ tags: ['wiki']
 - [[2026-12-20_OpenAIsaysanexperimentalAImodelunexpectedlytrained.md]] : OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
 - [[2026-12-20_Goodbye_Anthropic.md]] : Goodbye, Anthropic
 - [[2026-12-20_IndianAmericanresearcherNeelNandaleavesGoogleDeepM.md]] : Indian American researcher Neel Nanda leaves Google DeepMind over AI safety
+- [[2026-12-22_Embedding-freetopicdiscoveryinGoogleShopping.md]] : Embedding-free topic discovery in Google Shopping
+- [[2026-12-22_ThenewChatGPTforFinancialServicesgetssmarterwithGP.md]] : The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+- [[2026-12-22_StarshipCaught.md]] : Starship Caught
