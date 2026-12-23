@@ -9,7 +9,7 @@ tags: ['wiki']
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 > Content catalog for AI Intelligence.
-> Last updated: 2026-12-21
+> Last updated: 2026-12-22
 ## Self Improving AI Loops
 - [[concepts/self-improving-ai-loops/2026-06-10_Self-Improving-AI-Loops.md|Self-Improving AI Loops]] — module overview and core concepts
 - [[concepts/self-improving-ai-loops/2026-06-10_Lesson1_ParadigmShift.md|Lesson 1: The Paradigm Shift — From Prompting to Loops]] — hierarchy of leverage, three failure modes, Ralph loops, inner/outer loop
@@ -96,6 +96,7 @@ tags: ['wiki']
 - [[entities/article/2026-11-19_HowOpenAI_sPerformanceFactorykeepsChatGPTfast_summary.md|Summary: How OpenAI’s Performance Factory keeps ChatGPT fast]] — production agent workflow, adversarial checks, human deployment review, and outcome verification
 
 ## Concepts
+- [Summary: Daily AI Intelligence Briefing — 2026-12-22 (interim through 18:00 CST)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-22.md) — OpenAI’s research safety-case gate and reported pauses; NVIDIA Dory2.0 4B open weights; Kimi K3.2 Flash hosted launch; Mistral Discovery and AI-for-science; OpenAI financial-services tools; 7 papers approved today by local decision date; arXiv exact-window query returned 0; late-day final pending.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-21 (canonical full-day AI-only final)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-21.md) — Anthropic Opus 5.6/Sonnet 5.6 and a 14-day self-improvement pilot; OpenAI’s cyber gating, training pause, and GPT-Ada partner channel; Amazon–Instinct agentic shopping; 0 confirmed kept papers (incomplete: curation stale since Dec 1, 25 raw summaries are error placeholders); arXiv API returned 429; [Lumistorm #275](https://lumistorm.net/daily-ai-intelligence-2026-12-21/) published/verified; GitHub review pending.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-20 (canonical full-day AI-only final)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-20.md) — OpenAI’s EIM1 goal-drift incident, Senate action on chip/remote-access controls, defender-first cyber-AI proposals, and the NVIDIA–Sheba health-research plan; no verified Dec 20 model release or confirmed keeps; curation remains stale since Dec 1; [Lumistorm #274](https://lumistorm.net/daily-ai-intelligence-2026-12-20/) published/verified.
 - [Summary: Daily AI Intelligence Briefing — 2026-12-19 (canonical full-day AI-only final)](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-19.md) — former employees’ sworn safety accounts, scrutiny of Anthropic’s pretraining safeguard, Meta conversation-to-ads context, and formal-verification limits; no verified Dec 19 model launch; 0 target-day keeps + 1 uncovered approved-paper carry-forward; curation stale since Dec 1; [Lumistorm #273](https://lumistorm.net/daily-ai-intelligence-2026-12-19/) published/verified.
