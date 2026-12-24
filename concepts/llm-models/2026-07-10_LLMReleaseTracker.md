@@ -27,7 +27,7 @@ This page is designed as an **update-first tracker**:
 
 ## Current Snapshot
 
-**Last reviewed**: 2026-12-22
+**Last reviewed**: 2026-12-23
 
 ### Current release verdict
 
@@ -35,6 +35,7 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 | Model | Current role | Signal |
 |---|---|---|
+| [**Z.ai GLM-5.4**](https://z.ai/blog/glm-5.4) · [MXFP8 weights](https://huggingface.co/zai-org/GLM-5.4) · [BF16 weights](https://huggingface.co/zai-org/GLM-5.4-BF16) | Open-weight 754B Loop Transformer flagship for coding and agentic engineering | Weights posted Dec 23; about 32B active and 1M context per vLLM recipe. MXFP8 repo is 780GB; BF16 is 1.51TB. Custom GLM-5.4 license: Model-as-a-Service operators above $1B combined affiliate revenue need Z.ai security review before commercial use. Not an OSI-approved open-source license; capability comparisons are Z.ai claims. |
 | [**Kimi K3.2 Flash**](https://www.kimi.ai/blog/kimi-k3-2-flash) | Hosted fast model for everyday work, coding, and agent sub-tasks | Launched Dec 22 in Kimi products; 1M context and image/video input. API and weights are promised in the coming weeks, so this is hosted-only today; no public checkpoint or license verified. Prices in the product post are planned API rates. |
 | [**NVIDIA Nemotron-Labs Dory2.0 4B**](https://research.nvidia.com/labs/nemotron/dory2.0/) · [model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) | Open-weight compact hybrid model with adjustable inference depth | Released Dec 22 under OpenMDW-1.1; BF16, NVFP4, and GGUF weights; one-to-four shared-block loops and up to 256K context. NVIDIA's benchmark and cost results are vendor-reported. |
 | [**Claude Opus 5.6 and Sonnet 5.6**](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | Closed frontier models for coding, analysis, design, and everyday work | Announced Dec 21; Anthropic says both retain predecessor per-token prices, Sonnet 5.6 becomes the Free-plan default, and safeguards cover selected high-risk domains. Benchmarks and safety claims are vendor-reported. |
@@ -54,7 +55,7 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 | [**Olmicro**](https://allenai.org/blog/olmicro) | Five fully open base language models (275M–2.7B) for studying training and adapting small models | Nov 30 release; up to 64K context, hybrid architecture, training data/code and 1,707 intermediate checkpoints; not a frontier-scale assistant |
 | [**Mistral Multimodal Embed (Clipstral)**](https://mistral.ai/news/mistral-multimodal-embed/) | 1.2B open-weight image/video/multilingual-text embedding model for retrieval | Nov 30 release; Mistral says weights and inference code use Apache 2.0; specialist encoder, not a generative chat model; benchmark comparisons are publisher-reported |
 | **Tencent Hy3D 3.6** | Hosted native 3D asset-generation model for professional workflows | Nov 30 API/product release; Tencent reports geometry and PBR-texture gains in vendor-run blind evaluations; no downloadable weights or open license verified |
-| **GLM-5.4** | Z.ai’s new 750B Loop Transformer flagship for generalized coding and reasoning | Announced Nov 23; loops a shared block of 28 GLM-5 layers twice. Available in Z.ai products/Coding Plan; API is forthcoming. Z.ai plans weights after safety hardening, so this is **not yet an open-weight release**. Its 2T–3T-comparable capability claim is publisher-reported |
+| [**GLM-5.4**](https://huggingface.co/zai-org/GLM-5.4) | Z.ai’s 754B Loop Transformer flagship for generalized coding and reasoning | Announced Nov 23; at launch it was hosted and weights were promised after safety hardening. [Public MXFP8 and BF16 weights followed Dec 23](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-23.md) under a custom license with a $1B Model-as-a-Service security-review condition. Z.ai’s 2T–3T-comparable capability claim is publisher-reported. |
 | [**Sarvam-105B-1711**](https://huggingface.co/sarvamai/sarvam-105b-1711) | Apache-2.0 open-weight checkpoint of Sarvam’s existing 105B model for enterprise agents, voice, and Indic-language workloads | Announced Nov 22; 10.3B active, 160K context, 65GB NVFP4 checkpoint for a workstation-class GPU. Sarvam reports a 73.9 eight-benchmark average at $0.15/M blended; all comparisons are publisher-run |
 | **Gemini 4 Neon** | Closed-weight mid-tier frontier model for complex coding, knowledge work, science, and higher-frequency agent workflows | Google reports a 1M-token context, API pricing of $3/M input and $15/M output ($0.15/M cached), and #3 on Artificial Analysis Intelligence Index at xhigh; benchmarks and rollout are publisher-reported |
 | **GPT-6.2 Astra** | Frontier model for demanding professional, scientific, and long-horizon work | OpenAI says API input/output prices are 20% below GPT-6 Astra ($8/$40 per million; $0.40 cached input); first externally released model at OpenAI's High AI self-improvement threshold; company benchmarks and risk ratings require independent evaluation |
@@ -88,6 +89,7 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 ### Current read
 
+- **Dec 23 changes GLM-5.4 from hosted-only to publicly downloadable weights.** Z.ai's 754B Loop Transformer is available in MXFP8 and BF16 repositories; even the smaller MXFP8 checkpoint is about 780GB, so it is a cluster-scale open-weight release. The custom GLM-5.4 license requires a Z.ai security review for commercial Model-as-a-Service providers above its $1B group-revenue threshold. Do not label it OSI-approved open source. Z.ai's 2T–3T-equivalent capability claim needs independent matched evaluation.
 - **Dec 22 separates a downloadable model from a hosted rollout.** Dory2.0 4B is publicly downloadable under OpenMDW-1.1 and trades inference compute for accuracy by repeating a shared block; Kimi K3.2 Flash is available in Kimi products while API access and weights remain future promises. Do not label Kimi Flash open-weight until the checkpoint and license are public. NVIDIA and Moonshot performance claims are vendor-reported.
 - **Dec 17 CST adds Muse Glimmer 1.5 to the local open-weight track.** The source-checked model snapshot records a 30B dense model with a perception encoder, image/video input, full/quantized Apache-2.0 weights, and upstream runtime support still landing.[15][18]
   Meta's performance claims are publisher-reported.[15]
@@ -99,7 +101,7 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 - **Agent execution has a dedicated low-cost tier.** Meta positions Muse Ember for repeated tool calls, coding subtasks, routing, and document work rather than as a general replacement for its highest-capability model.
 - **Benchmark comparisons are workload-specific.** Vendor and benchmark-publisher results should be tested against the buyer's own harness, tools, and success criteria.
 - **Nov 30 added open research/specialist artifacts, not a new frontier generalist.** IBM’s Granite family targets document conversion, visual extraction, and retrieval; Ai2’s Olmicro exposes a small-model training suite; Mistral’s Clipstral targets multimodal retrieval; Tencent Hy3D 3.6 is a hosted 3D-generation product without verified public weights. Keep their roles and openness distinct from frontier chat models.
-- **GLM-5.4 remains the newest verified general-purpose flagship announcement in the earlier Nov 23 wave, but not an open-weight release.** Z.ai describes a 750B base with a shared 28-layer block run twice; model access is through Z.ai products/Coding Plan, the API is forthcoming, and weights are only promised after safety hardening. The 2T–3T-comparable capability claim and 30B comparison are publisher-reported.
+- **GLM-5.4’s Nov 23 announcement was hosted-only; its weights became public Dec 23.** Z.ai describes a 754B Loop Transformer based on GLM-5 with a shared 28-layer block run twice. The MXFP8/BF16 checkpoints now have a custom license with a $1B Model-as-a-Service security-review condition; see the [Dec 23 release record](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-23.md). The 2T–3T-comparable capability claim and 30B comparison are publisher-reported.
 - **GPT-6.2 Astra/Sol and Microsoft's seven-model Ignite wave remain the prior day's closed/hosted launches.** No same-day downloadable open-weight checkpoint and license were verified on Nov 18; do not count an API or product feature as an open-weight release.
 - **Qwen4-Max and Tencent Hy4 flash were hosted releases on Nov 16.** Tencent published Hy4 flash weights on Nov 17 CST under Tencent Hy License 1.0; the later full Hy4 weights release is tracked below as a Nov 19 CST event.
 - **Hy4 flash moved from hosted launch to downloadable weights on Nov 17 CST.** Tencent's 224B total / 12B active multimodal checkpoint uses the Tencent Hy License 1.0; its full 770B Hy4 weights followed late Nov 19 CST.
@@ -116,6 +118,13 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 - **No November 9 diffusion-language checkpoint was confirmed** in the targeted official-source check. Google's Gemini Diffusion remains described as an experimental demo, not a new dated release.
 
 ## Chronological Release Log
+
+### 2026-12-23 - Z.ai GLM-5.4 weights published
+
+- **Sources**: [Z.ai open-weight announcement](https://x.com/Zai_org/status/2135764857261838341) · [MXFP8 repository](https://huggingface.co/zai-org/GLM-5.4) · [BF16 repository](https://huggingface.co/zai-org/GLM-5.4-BF16) · [GLM-5.4 license](https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE) · [vLLM serving recipe](https://recipes.vllm.ai/zai-org/GLM-5.4)
+- **Model and availability**: Z.ai's GLM-5.4 Loop Transformer was announced in November; its Hugging Face MXFP8 and BF16 repositories were updated Dec 23. The vLLM recipe lists 754B total / about 32B active parameters, 1,048,576 context, and a four-GB300-NVL4 deployment example. Repository metadata reports 780,272,119,646 MXFP8 bytes and 1,508,006,741,381 BF16 bytes. This is a very large public-weight release, not a workstation-local model.
+- **License and evidence**: The custom GLM-5.4 license allows broad use, modification, distribution, sublicensing, and sale subject to its terms, but Model-as-a-Service operators whose combined affiliate revenue exceeds US$1B over a rolling 12-month period must pass Z.ai's security review before commercial use. It is not an OSI-approved license. The 2T–3T-comparable capability claim is Z.ai-reported; independent matched evaluation remains necessary.
+- **Current take / follow-up**: Verify inference quality, loop behavior, latency, memory, and total cost per solved task on the supported stacks. Track license and checkpoint changes separately; do not infer that downloadable weights are cheap or unrestricted to serve commercially.
 
 ### 2026-12-22 - NVIDIA Dory2.0 4B and Moonshot Kimi K3.2 Flash
 
@@ -171,7 +180,7 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 - **Source**: [Z.ai — GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://z.ai/blog/glm-5.4) · [Nov 23 daily briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-23.md)
 - **Architecture**: Z.ai says GLM-5.4 converts its pretrained GLM-5 base into a 750B Loop Transformer and runs a shared block of 28 layers for two iterations. Its headline comparison to 2T–3T-parameter models is a company claim; the post also describes an iso-parameter 30B experiment with roughly 10% more total training compute.
-- **Availability / openness**: Available through Z.ai’s GLM Coding Plan, ZCode, and chat product; API access is forthcoming. Z.ai says it plans to publish weights after necessary safety hardening. No downloadable weights or license were verified, so do not count GLM-5.4 as an open-weight release yet.
+- **Availability / openness at announcement**: On Nov 23, access was through Z.ai’s GLM Coding Plan, ZCode, and chat product; API access was forthcoming, and Z.ai said weights would follow safety hardening. This was the launch-time state only: MXFP8 and BF16 weights were later posted on Dec 23 under a custom license; see the [weight-release record](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-23.md).
 - **Follow-up**: Check for the actual weight repository and license, independent matched benchmarks, serving cost/latency, and the reported tendency toward long “marathon thinking” loops.
 
 ### 2026-11-22 - Sarvam-105B-1711 open-weight checkpoint

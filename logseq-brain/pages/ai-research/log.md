@@ -5,6 +5,8 @@ tags: ['wiki']
 ---
 # Log
 
+## [2026-12-23 18:00 CST] interim/briefing | created an AI-only Dec 23 interim through 18:00 CST; verified Z.ai GLM-5.4 MXFP8/BF16 repositories and custom license, and date-qualified Dec 23 press coverage of METR’s Dec 22 Anthropic monitoring assessment; arXiv exact-window query returned HTTP 429, no Dec 23 keep decisions are recorded, and paper coverage remains incomplete; updated daily briefing, coverage audit, indexes, family rollup, release tracker, open-weight snapshot, and this log; Logseq mirrors and required wiki push are final verification steps
+
 ## [2026-12-23 00:00 CST] finalize/publish | finalized the Dec 22 AI-only full-day edition after the mandatory Dec 22 TLDR AI review; verified 8 automatic Dec 22 CST keeps and 8 summary→original-paper chains; recorded incomplete arXiv discovery (429) and 36 candidate-summary placeholders; updated the dated briefing, curation audit, indexes, recurring hub, LLM Release Tracker, and open-weight snapshot; mirrored 9 scoped files to both Logseq trees with 18/18 SHA-256 checks passing; created Lumistorm post #277 at https://lumistorm.net/daily-ai-intelligence-2026-12-22/ in category 5 and verified REST/read-back, cache-busted live page, source links, raw-wiki-syntax absence, and /blog/ ordering; GitHub sync awaits Rich’s review, no commit/push
 
 ## [2026-12-22 18:12 CST] git-push-retry | the first wiki push was rejected because origin advanced with two licensing commits after the local base; fetched origin, rebased the four local commits onto the updated master without content conflicts, and verified the branch is now ahead 4 / behind 0; the required wiki push script is being retried now

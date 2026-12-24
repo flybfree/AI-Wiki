@@ -1,7 +1,7 @@
 ---
 title: "Open-Source Models State of the Art — 2026-12-05"
 date: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-23
 status: draft
 tags: ["wiki", "open-source-models", "foundation-models", "state-of-the-art", "local-use", "gguf", "quantization", "2026-12-05"]
 ---
@@ -10,7 +10,7 @@ tags: ["wiki", "open-source-models", "foundation-models", "state-of-the-art", "l
 
 **Source**: [Original Article](https://github.com/flybfree/AI-Wiki/wiki)
 
-This page tracks the current open-weight frontier and the models most relevant for local deployment. The original snapshot date is 2026-12-05; this maintained revision is refreshed through 2026-12-22. NVIDIA's [Dory2.0 4B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) adds an open-weight compact model with one-to-four inference loops and OpenMDW-1.1 terms. Qwen4-35B-A3B remains the latest verified general-purpose Qwen4 checkpoint with public Apache-2.0 weights: 35B main parameters, about 3B active, a native 1,048,576-token context, and additional n-gram embedding/MTP components.[11]
+This page tracks the current open-weight frontier and the models most relevant for local deployment. The original snapshot date is 2026-12-05; this maintained revision is refreshed through 2026-12-23. Z.ai's [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) adds a 754B Loop Transformer checkpoint in MXFP8 (~780GB) and BF16 (~1.51TB), under a custom license with a Model-as-a-Service security-review condition for very large providers. NVIDIA's [Dory2.0 4B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) adds an open-weight compact model with one-to-four inference loops and OpenMDW-1.1 terms. Qwen4-35B-A3B remains the latest verified general-purpose Qwen4 checkpoint with public Apache-2.0 weights: 35B main parameters, about 3B active, a native 1,048,576-token context, and additional n-gram embedding/MTP components.[11]
 Meta's Muse Glimmer 1.5 is a 30B dense local agent/coding model with a perception encoder and image/video input; the source-checked December 18 snapshot records full-precision and quantized weights and flags that upstream runtime support is still landing.[15][18]
 Soket AI's EKA-1 adds a distinct hybrid Mamba-2/MoE model for math, code, reasoning, and Indian languages; its Apache-2.0 post-trained checkpoint is public, while the base model and RL-finished agentic/safety results are not. MiniMax M4 is not included as downloadable weights: MiniMax says publication will follow safety evaluations. MedGemma 2 is an open healthcare developer model, not a clinical product. This page distinguishes open-source artifacts, open weights under model-specific terms, and proprietary or preview-only models; sparse activation does not erase total-weight storage requirements.
 
@@ -29,9 +29,9 @@ Open-weight model progress spans three practical tracks:
 
 The practical question is no longer just “what is the strongest open model?” It is also “what model can I run locally, tune for my tasks, and keep updated as the ecosystem moves?”
 
-**Staged release watch:** [Z.ai’s GLM-5.4](https://z.ai/blog/glm-5.4) is a 750B Loop Transformer announcement, not a current open-weight checkpoint. Z.ai says weights will follow safety hardening, without a release date or license. Do not add it to downloadable/open-weight rankings until the files and terms are published. See the [Nov 23 briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-23.md) and [release tracker](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/llm-models/2026-07-10_LLMReleaseTracker.md).
+**Dec 23 GLM-5.4 weight release:** Z.ai’s [MXFP8](https://huggingface.co/zai-org/GLM-5.4) and [BF16](https://huggingface.co/zai-org/GLM-5.4-BF16) repositories are public. Hugging Face metadata lists 780,272,119,646 MXFP8 bytes (~780GB) and 1,508,006,741,381 BF16 bytes (~1.51TB). The [custom GLM-5.4 license](https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE) broadly permits use and redistribution but requires a Z.ai security review before commercial use by a Model-as-a-Service operator above US$1B combined affiliate revenue over any rolling 12 months. This is open-weight, not OSI-approved open source, and it is cluster-scale rather than practical 32GB-class local deployment. The original [November announcement](https://z.ai/blog/glm-5.4) and [Dec 23 briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-12-23.md) preserve the staged-to-published chronology.
 
-**Dec 21/22 inference and weight updates:** [LFM3-DFlash2](https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2) and its [vision-language drafter](https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2) are 338.8M-parameter BF16 companions for specific LFM3 targets, released Dec 21 under LFM Open License 1.0; they require Liquid AI's current device-specific runtime and are not standalone general-purpose models. [NVIDIA Dory2.0 4B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) is a separate Dec 22 open-weight model under OpenMDW-1.1. [Moonshot Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) is hosted today; promised weights and license are not yet available, so it is not included in the downloadable model tables.
+**Dec 21/22/23 inference and weight updates:** [LFM3-DFlash2](https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2) and its [vision-language drafter](https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2) are 338.8M-parameter BF16 companions for specific LFM3 targets, released Dec 21 under LFM Open License 1.0; they require Liquid AI's current device-specific runtime and are not standalone general-purpose models. [NVIDIA Dory2.0 4B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) is a separate Dec 22 open-weight model under OpenMDW-1.1. [Moonshot Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) is hosted today; promised weights and license are not yet available, so it is not included in the downloadable model tables. Z.ai's [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) weights became public Dec 23 under a custom license and require cluster-scale storage; see the separate current release note above.
 
 **Nov 30 additions:** [IBM’s Granite document models](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work) cover structured page conversion, visual extraction, and retrieval under Apache 2.0; [Olmicro](https://allenai.org/blog/olmicro) is a fully open five-model base-LM suite (275M–2.7B) with training artifacts; [Clipstral](https://mistral.ai/news/mistral-multimodal-embed/) is an Apache-2.0 multimodal embedding model for image/video/text retrieval, not a generative assistant. None changes the frontier-generalist ranking. See the [Nov 30 daily briefing](https://raw.githubusercontent.com/flybfree/AI-Wiki/master/concepts/ai-trends/daily-ai-intelligence-blog-2026-11-30.md).
 
@@ -77,6 +77,7 @@ This table is a discovery-oriented shortlist, not a catalog limited to models al
 
 | Model | Openness | Approx. 4-bit memory / package | Capability profile | Discovery value |
 |---|---|---:|---|---|
+| [Z.ai GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) · [BF16](https://huggingface.co/zai-org/GLM-5.4-BF16) | Open-weight, custom GLM-5.4 license; $1B-revenue Model-as-a-Service review condition | MXFP8 780GB; BF16 1.51TB; not a 32GB-class local model | 754B total / ~32B active Loop Transformer; 1M context per vLLM recipe | Major Chinese open-weight flagship; Z.ai capability claims need independent matched testing; check the custom service-license terms |
 | [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | Open weights, Amazon Ergo Open-Weights License | Server-scale; 1.1T total / 55B active | Agentic coding and enterprise work; Bedrock inference optimized for Trainium | Important new open-weight generalist; do not confuse active parameters with storage size or custom terms with Apache/MIT |
 | [Llama 3.1 70B](https://huggingface.co/meta-llama/Llama-3.1-70B) | Open-weight, Meta license | 40–50 GB | General reasoning, coding, RAG, multilingual work | Mature large-model ecosystem |
 | [Qwen2.5-72B](https://huggingface.co/Qwen/Qwen2.5-72B-Instruct) | Open-weight | 40–50 GB | General chat, coding, multilingual reasoning | Large dense comparison baseline |
@@ -141,7 +142,7 @@ These open-weight models produce embodied actions or trajectories rather than te
 | Fast local conversational/device agent | Nemotron 3.5 Bolt E4B; optimized for multi-turn tool use and low-memory edge workloads |
 | Best broad model under 32 GB | Qwen3.8-27B, Mistral Small 3.2 24B |
 | Local multimodal agent (24 GB checkpoint) | Nemotron 3.5 Bolt 74B-A9B 24GB; NVIDIA’s 2-bit/mixed-precision pack, images/video, tool use; check runtime GPU headroom |
-| Coding agents | Qwen4-35B-A3B, Muse Glimmer 1.5, Devstral Small 2, Qwen3-Coder, GLM-5.2 [11][15] |
+| Coding agents | Qwen4-35B-A3B, Muse Glimmer 1.5, Devstral Small 2, Qwen3-Coder, GLM-5.4 (cluster-scale, custom license), GLM-5.2 [11][15] |
 | Deep reasoning | DeepSeek-R1-Distill-Qwen-32B, Qwen3.8-27B, Nemotron 3.5 Lightning |
 | Multimodal work | Qwen4-35B-A3B, Muse Glimmer 1.5, Qwen3.8-27B, Gemma 3 27B, Mistral Small 3.1 [11][15] |
 | Local text agent under 2B | LFM3-1.7B; NVIDIA Nemotron 3.5 ASR Streaming 0.6B for speech-only workloads |
@@ -310,7 +311,7 @@ Google's [Gemma release log](https://ai.google.dev/gemma/docs/releases) lists **
 - whether long-context compact models remain useful once real tool use and retrieval are layered in
 - whether hybrid sparse/linear attention and multi-token prediction translate into repeatable serving gains outside vendor demos
 - whether model-hub support arrives quickly enough for new releases to become reproducible local workflows
-- whether Z.ai follows through on GLM-5.4 weights with an explicit license and enough safety/technical detail to evaluate the staged release
+- whether Z.ai publishes further safety/technical detail and independent benchmark data for GLM-5.4; MXFP8/BF16 weights and custom license were posted Dec 23, but its large footprint and Model-as-a-Service review condition remain material deployment constraints
 
 ## Local-use quantized and fine-tuned models
 
@@ -388,7 +389,7 @@ These discussion notes are retained from earlier 2026 research passes; they are 
 - **2026-12-05** — Added EKA-1 as a first-class open-weight hybrid model using Soket AI's release page, research page, model card, and December 5 technical post. Recorded its earlier Dec 1/3 checkpoint release, Apache-2.0 post-trained weights, 26.3B/3.6B-active scale, 64K context, vendor-only long-sequence throughput claims, and pending base-model/agentic-safety results.
 - **2026-12-01** — Added Amazon Ergo as a new server-scale open-weight generalist with a custom license; added CellGemma as an Apache-2.0 biology specialist with lab evidence bounded to cell lines; and recorded NVIDIA’s model wave with per-release availability distinctions. OpenAI’s Daybreak-on-Bedrock update is tracked as distribution/access, not a new model launch. Updated the interim daily briefing and release tracker.
 
-- **2026-11-23** — Added a staged-release note for Z.ai’s GLM-5.4 Loop Transformer. Z.ai announced a 750B base with a shared 28-layer block run twice, but downloadable weights and license terms are not available; do not count it as open weight until they are published. The latest verified downloadable checkpoint remains Sarvam-105B-1711 from Nov 22.
+- **2026-11-23** — Added a staged-release note for Z.ai’s GLM-5.4 Loop Transformer. At announcement, downloadable weights and license terms were not available; the Dec 23 update records the later MXFP8/BF16 weight release and custom license. The latest verified downloadable checkpoint at the time remained Sarvam-105B-1711 from Nov 22.
 - **2026-11-20** — Added Inkling 2 Mini as an Apache-2.0, downloadable local multimodal model; added Ayb 0.5 as a language-specific open-weight family with CC BY-NC 4.0 terms on the Ayb-0.5-9B card. Recorded Tencent Hy4's weights as a late-November-19-CST open-heavyweight release under Tencent Hy License 1.0, not as a November 20 local-day release. Verified official release/model cards and kept vendor evaluations attributed.
 - **2026-11-12** — Added Perplexity Decider v1.3/Flash v1.3 and SpeakLeash Bielik-One as specialized open-weight decision models. Perplexity's official post states Apache-licensed Hugging Face weights; Bielik-One's dated release schedule and Hugging Face model cards verify the Nov 12 release, downloadable weights, and Apache-2.0 licensing. Kept the models separate from general-purpose chat rankings and noted that calibration and publisher benchmarks need workload-specific checks.
 
