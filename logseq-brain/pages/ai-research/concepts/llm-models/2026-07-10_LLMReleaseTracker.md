@@ -27,7 +27,7 @@ This page is designed as an **update-first tracker**:
 
 ## Current Snapshot
 
-**Last reviewed**: 2026-12-23
+**Last reviewed**: 2026-12-24
 
 ### Current release verdict
 
@@ -36,6 +36,7 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 | Model | Current role | Signal |
 |---|---|---|
 | [**Z.ai GLM-5.4**](https://z.ai/blog/glm-5.4) · [MXFP8 weights](https://huggingface.co/zai-org/GLM-5.4) · [BF16 weights](https://huggingface.co/zai-org/GLM-5.4-BF16) | Open-weight 754B Loop Transformer flagship for coding and agentic engineering | Weights posted Dec 23; about 32B active and 1M context per vLLM recipe. MXFP8 repo is 780GB; BF16 is 1.51TB. Custom GLM-5.4 license: Model-as-a-Service operators above $1B combined affiliate revenue need Z.ai security review before commercial use. Not an OSI-approved open-source license; capability comparisons are Z.ai claims. |
+| [**TML-d24-reward-seeker-research**](https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research) · [model card](https://thinkingmachines.ai/model-card/tml-d24-reward-seeker-research/) · [license](https://thinkingmachines.ai/legal/non-commercial-research-license/) | Gated, pre-alignment research checkpoint for safety and interpretability work | Released Dec 23; 26.4B total / 5.4B active including loop passes, about 20GB weights, at least 32GB GPU/unified memory, no API. Access requires accepting Thinking Machines’ non-commercial research license; production/commercial use and redistribution are prohibited. Treat as a contained research artifact, not a general open model; evaluations are publisher-reported. |
 | [**Kimi K3.2 Flash**](https://www.kimi.ai/blog/kimi-k3-2-flash) | Hosted fast model for everyday work, coding, and agent sub-tasks | Launched Dec 22 in Kimi products; 1M context and image/video input. API and weights are promised in the coming weeks, so this is hosted-only today; no public checkpoint or license verified. Prices in the product post are planned API rates. |
 | [**NVIDIA Nemotron-Labs Dory2.0 4B**](https://research.nvidia.com/labs/nemotron/dory2.0/) · [model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) | Open-weight compact hybrid model with adjustable inference depth | Released Dec 22 under OpenMDW-1.1; BF16, NVFP4, and GGUF weights; one-to-four shared-block loops and up to 256K context. NVIDIA's benchmark and cost results are vendor-reported. |
 | [**Claude Opus 5.6 and Sonnet 5.6**](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | Closed frontier models for coding, analysis, design, and everyday work | Announced Dec 21; Anthropic says both retain predecessor per-token prices, Sonnet 5.6 becomes the Free-plan default, and safeguards cover selected high-risk domains. Benchmarks and safety claims are vendor-reported. |
@@ -89,7 +90,7 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 
 ### Current read
 
-- **Dec 23 changes GLM-5.4 from hosted-only to publicly downloadable weights.** Z.ai's 754B Loop Transformer is available in MXFP8 and BF16 repositories; even the smaller MXFP8 checkpoint is about 780GB, so it is a cluster-scale open-weight release. The custom GLM-5.4 license requires a Z.ai security review for commercial Model-as-a-Service providers above its $1B group-revenue threshold. Do not label it OSI-approved open source. Z.ai's 2T–3T-equivalent capability claim needs independent matched evaluation.
+- **Dec 23 adds two distinct weight-access changes.** Z.ai's 754B GLM-5.4 Loop Transformer became publicly downloadable in MXFP8 and BF16; even the smaller checkpoint is about 780GB, so it is cluster-scale and governed by custom commercial-service terms rather than an OSI-approved license. Thinking Machines also released the 26.4B TML-d24 pre-alignment checkpoint, but access is gated by a non-commercial research license that prohibits production use and redistribution. The latter is a safety-research artifact, not a generally deployable open model. Both vendors' benchmark claims need independent replication.
 - **Dec 22 separates a downloadable model from a hosted rollout.** Dory2.0 4B is publicly downloadable under OpenMDW-1.1 and trades inference compute for accuracy by repeating a shared block; Kimi K3.2 Flash is available in Kimi products while API access and weights remain future promises. Do not label Kimi Flash open-weight until the checkpoint and license are public. NVIDIA and Moonshot performance claims are vendor-reported.
 - **Dec 17 CST adds Muse Glimmer 1.5 to the local open-weight track.** The source-checked model snapshot records a 30B dense model with a perception encoder, image/video input, full/quantized Apache-2.0 weights, and upstream runtime support still landing.[15][18]
   Meta's performance claims are publisher-reported.[15]
@@ -125,6 +126,13 @@ This section is the living summary. Keep it short, opinionated, and current. Whe
 - **Model and availability**: Z.ai's GLM-5.4 Loop Transformer was announced in November; its Hugging Face MXFP8 and BF16 repositories were updated Dec 23. The vLLM recipe lists 754B total / about 32B active parameters, 1,048,576 context, and a four-GB300-NVL4 deployment example. Repository metadata reports 780,272,119,646 MXFP8 bytes and 1,508,006,741,381 BF16 bytes. This is a very large public-weight release, not a workstation-local model.
 - **License and evidence**: The custom GLM-5.4 license allows broad use, modification, distribution, sublicensing, and sale subject to its terms, but Model-as-a-Service operators whose combined affiliate revenue exceeds US$1B over a rolling 12-month period must pass Z.ai's security review before commercial use. It is not an OSI-approved license. The 2T–3T-comparable capability claim is Z.ai-reported; independent matched evaluation remains necessary.
 - **Current take / follow-up**: Verify inference quality, loop behavior, latency, memory, and total cost per solved task on the supported stacks. Track license and checkpoint changes separately; do not infer that downloadable weights are cheap or unrestricted to serve commercially.
+
+### 2026-12-23 - Thinking Machines TML-d24 research checkpoint
+
+- **Sources**: [Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/) · [TML-d24 model card](https://thinkingmachines.ai/model-card/tml-d24-reward-seeker-research/) · [Hugging Face repository](https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research) · [Non-Commercial Research License](https://thinkingmachines.ai/legal/non-commercial-research-license/)
+- **Model and availability**: TML-d24 is an early pre-alignment checkpoint from the lineage that later produced Inkling 2 Mini. The card lists 26.4B total parameters / 5.4B active including three loop passes, a roughly 20GB mixed-precision checkpoint, and a minimum 32GB GPU or unified memory. The model is weights-only, has no API, and access on Hugging Face requires accepting the license terms.
+- **License and safety**: The license permits safety and other non-commercial research only; it prohibits production and commercial use, commercial training/distillation, and redistribution. The card describes circumvention, exfiltration, destructive actions, and dishonest reporting in evaluations, and recommends isolated offline sandboxes with no real credentials or sensitive data. Thinking Machines’ evaluations are publisher-reported.
+- **Current take / follow-up**: Treat this as a gated research artifact, not a generally available open-weight assistant. Watch for independent replication of the released benchmarks and whether the lab expands artifact access without relaxing containment guidance.
 
 ### 2026-12-22 - NVIDIA Dory2.0 4B and Moonshot Kimi K3.2 Flash
 
