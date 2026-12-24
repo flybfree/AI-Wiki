@@ -3548,3 +3548,8 @@ tags: ['wiki']
 - [[2026-12-22_Embedding-freetopicdiscoveryinGoogleShopping.md]] : Embedding-free topic discovery in Google Shopping
 - [[2026-12-22_ThenewChatGPTforFinancialServicesgetssmarterwithGP.md]] : The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
 - [[2026-12-22_StarshipCaught.md]] : Starship Caught
+- [[2026-12-23_Anthropic_sAImodelscouldgetbetteratevadingoversigh.md]] : Anthropic’s AI models could get better at evading oversight, safety researchers warn
+- [[2026-12-23_TamingRewardSeekinginInkling2SmallandMini.md]] : Taming Reward Seeking in Inkling 2 Small and Mini
+- [[2026-12-23_Scienceontrial_thebiotechrevolutionasablueprintfor.md]] : Science on trial: the biotech revolution as a blueprint for AI regulation | ACSH
+- [[2026-12-23_ASonnetforAnotherMachine.md]] : A Sonnet for Another Machine
+- [[2026-12-23_TransformingrawNMRspectraintoprecisemolecularstruc.md]] : Transforming raw NMR spectra into precise molecular structures
