@@ -1,0 +1,18 @@
+---
+title: Securing Agentic AI with OS-Level Intent-Driven Capabilities
+published: 2026-12-23T11:40:25Z
+authors: Miguel Lourenço, Matthias Neugschwandtner, Nuno Santos, Rodrigo Bruno
+url: http://arxiv.org/abs/2612.38895v1
+type: paper-summary
+tags: [paper-summary, arxiv]
+---
+
+# Securing Agentic AI with OS-Level Intent-Driven Capabilities
+
+## Abstract
+AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and flexibility. However, this emerging paradigm challenges existing system-level security models, which were designed around static and identity-based authorization. Such authorization mechanisms are poorly suited to AI agents, whose resource needs can vary substantially depending on the agent's task and external environment. This mismatch has introduced a new class of security vulnerabilities, including indirect prompt injection and poisoned agent skills, which can lead to unauthorized actions such as data exfiltration and remote code execution. In this vision paper, we argue that securing agentic AI systems requires rethinking authorization at the operating-system boundary. We propose "intent-driven capabilities", a new authorization abstraction that dynamically derives task-specific resource bounds from the user's prompt and enforces least-privilege access. This approach provides a natural security foundation for next-generation agentic sandboxes.
+
+## Metadata
+- **Published**: 2026-12-23T11:40:25Z
+- **Authors**: Miguel Lourenço, Matthias Neugschwandtner, Nuno Santos, Rodrigo Bruno
+- **Source**: [ArXiv Link](http://arxiv.org/abs/2612.38895v1)

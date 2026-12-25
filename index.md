@@ -3554,3 +3554,6 @@ tags: ['wiki']
 - [[2026-12-23_Scienceontrial_thebiotechrevolutionasablueprintfor.md]] : Science on trial: the biotech revolution as a blueprint for AI regulation | ACSH
 - [[2026-12-23_ASonnetforAnotherMachine.md]] : A Sonnet for Another Machine
 - [[2026-12-23_TransformingrawNMRspectraintoprecisemolecularstruc.md]] : Transforming raw NMR spectra into precise molecular structures
+- [[2026-12-24_Z_aiNews_ModelsandReleases_AlphaSignal.md]] : Z.ai News, Models and Releases | AlphaSignal
+- [[2026-12-24_News_GoogleDeepMind.md]] : News — Google DeepMind
+- [[2026-12-24_RabbitR1getsa_rebirth_withOS3softwareoverhaul.md]] : Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul
